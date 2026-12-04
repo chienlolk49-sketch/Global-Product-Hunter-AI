@@ -1,6 +1,1640 @@
 {
-  "updated_at": "2026-12-04T17:08:51.381878+00:00",
+  "updated_at": "2026-12-04T23:58:32.174441+00:00",
   "ads": [
+    {
+      "ad_id": "821447430751066",
+      "product_name": "bộ sưu tập sắc son tinh hoa áo dài cưới nam nữ việt",
+      "product_key": "unverified:821447430751066",
+      "category": "other",
+      "advertiser": "MEO STORE",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=821447430751066",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/571236883_1511517939975625_6389381319962315911_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=t9rWwPAddYwQ7kNvwEuCEAH&_nc_oc=AdppquQpGLpAcNHUk7FTJdove66P5dEdAnkjxSZQEdXaaWW-wA0Nd4MvgF2NmWvNL8E&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQUT9koR9pbXa5tHtvLQ8PADFbTlsQhtDojqn4uuNTyAig&oe=6B192F3D",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2329714724197296",
+      "product_name": "gửi hàng từ nhật về việt nam",
+      "product_key": "unverified:2329714724197296",
+      "category": "other",
+      "advertiser": "Vận Tải Biển Nhật-Việt TOM Express",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2329714724197296",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/616610029_897360202733492_1348180074893441236_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sXr02NlivgIQ7kNvwGLFCxz&_nc_oc=AdoGdXJ2XEvEUPiI98GDMpj6Pd8odnlV1U1gPvvceG3pCdXA60KdNY9H7mNPgLkGlTY&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQXcGc4llrmxSwxiNVr9dQG8l-fpSk83qWEEtVV6tikDPA&oe=6B191873",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1389463839226945",
+      "product_name": "gửi hàng từ nhật về việt nam",
+      "product_key": "unverified:1389463839226945",
+      "category": "other",
+      "advertiser": "Vận Tải Biển Nhật-Việt TOM Express",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1389463839226945",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/616585442_1200197968388871_2642865775076936770_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kQ7k4xQZVI0Q7kNvwFsBZnH&_nc_oc=Adpvyx7m0F4C5t7cywsXITodop3RVIgbt2ayOUX2h6dJPkkHiFipp-72453-WodNA0g&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQUN_BZyyxA0M6X5Jc8RH67GA14tGUqiQsX15x7HdmH8Iw&oe=6B193369",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "909188405368744",
+      "product_name": "search 2 9m active nutra ads",
+      "product_key": "unverified:909188405368744",
+      "category": "other",
+      "advertiser": "Vizor Ad Library - Nutra",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=909188405368744",
+      "landing_url": "https://nutra.vizor.blog/x-d",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/797229490_1415277584118083_2788457033483987070_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=98I18qEzH40Q7kNvwGkihcN&_nc_oc=AdrylCGzHMefke36LkM8B34gIIrOYACJWRKcC98lNU-nmh5_X0AYac8p3lLhjo1yB3U&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQUH81Yw_zKzpwzoGJvwVxmkoSkTOItMld5CyKVLuxuEKA&oe=6B191162",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1171701691794406",
+      "product_name": "tạo kiểu hoàn hảo tự tin rạng ngời tại tóc 1990 amagasaki hair - salon tóc chuyên nghiệp tại amag",
+      "product_key": "title:tạo kiểu hoàn hảo tự tin rạng ngời tại tóc 1990 amagasaki hair - salon tóc chuyên nghiệp tại amag",
+      "category": "beauty",
+      "advertiser": "TÓC 1990 Amagasaki",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1171701691794406",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/623427619_26322637140653142_2672192590253024256_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=W9EiDBrJM1kQ7kNvwH5VGWa&_nc_oc=Adq6tL0BfCzadT51LFOV-Lm7cHqKtyOBVaOvDDITchaPI3mHsj4H-5C-cXBAt_DcP_A&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQXmD1dDI3zRjoltsC6e7Ord4N7zuAhzo7esWgWYwRZ2cw&oe=6B192358",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1767150058023375",
+      "product_name": "combo hack não kanji freeship toàn nhật bản",
+      "product_key": "unverified:1767150058023375",
+      "category": "other",
+      "advertiser": "Sách 100 - Sách tiếng Nhật dịch 100% tiếng Việt",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1767150058023375",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMcfJ64Jl2LS5NTpeCOp0AZ6ZhQFu5u8-krdWvGNEhT1Ke0dvBO7ZeInvwY8MrW-4_SNpTvxFK2RyL_dQVajzLqTFCev1dMKIjhj2lZC-jrqQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=xZeTxSVNrIYQ7kNvwEl5w3p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTUxNzk0MTk1Mjc3NDUsImFzc2V0X2FnZV9kYXlzIjoyNzMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=8ce223bf52ceafae&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EMTQ2QzVGNUFBQ0JEMUM3RUE2REY2QjgwNDZDRjZBRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUyNDVGNjBGQkY5NTkxQkU2OUJGM0MxMUVCMDU0OUE5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCqeW46L_eBRUCKAJDMywXQDa8rAgxJukYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwzEuIVgJUQO0xBSAlmHi3B6Hy6OyZVNoUKZxoVw55NN9-Hqfo8AxY2LTyR4oNE1GfpP7TlcwyzZiNK1HmyQaxOJahL21qD4jqDffhNBukkn8dfP4ZVpcxXqKqE&oh=00_AQXX1HPQiYXNk4d4qLVApLLvx__EFHxqkzDQPIYBYYpdsw&oe=6B191ACB",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1816622142260636",
+      "product_name": "muốn ăn món lạ đến việt foods otsuka",
+      "product_key": "title:muốn ăn món lạ đến việt foods otsuka",
+      "category": "food",
+      "advertiser": "Việt Foods Otsuka",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1816622142260636",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/550240057_751213234448093_3265761177203645562_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GhQ65zLd244Q7kNvwFCNzBQ&_nc_oc=AdraZJd680sMIPW8Hy2j11IyMDgcln6EpfPZdbXDRMf7c0S1V21xfC0bc5Z5LeQxtGU&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQWdtjnMTjlcDVW9-c46aSuP82FrQaRh6-tHGWWzPCnzbQ&oe=6B19233F",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "828279389205770",
+      "product_name": "mỹ phẩm chính hãng tại nhật",
+      "product_key": "unverified:828279389205770",
+      "category": "other",
+      "advertiser": "Lan Nhi cosmetics",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=828279389205770",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/445418756_7913542185333563_8207519024620586780_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TJ-vMIILmv4Q7kNvwHBY8mE&_nc_oc=AdpUR7UkoB85orpdC7qsLZg8rFJC9eLqOEvWbTzEoGaguCMPaGhXToHqx8oVqrSf-l4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQVhfGgh8XF5BR4oAHbhY9h00idx3hspQOu2zFbvxIrUbw&oe=6B192D45",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2976908292690170",
+      "product_name": "bộ đôi tranh đồng thuận buồm xuôi gió mã đáo thành công sự kết hợp hoàn hảo gửi trọn lời chú",
+      "product_key": "unverified:2976908292690170",
+      "category": "other",
+      "advertiser": "Xưởng Tranh Đồng Nam Định - 0373.247.222",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2976908292690170",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO2doD5AKO-WH53615ktPJAKeiNoALWNnOKqsUYWqMv-SbPiOV3nnTgQouGo5rXJTOG3-EyzNNZVb11DOddX3e_4j6UOtMQGWGpEA3HjjWXkw.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=UDGzJuPZigEQ7kNvwHYA3tr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ3MDA0ODk0NjM1NjM4OTUsImFzc2V0X2FnZV9kYXlzIjo1MiwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjE5MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4e7d8f50bc22bbbf&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNThEMTAxQzVERjg0ODU0OUM2NjhEMkEyRTMyNTEyRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVCOEY4NzYxQzI1QTQxOTg5NjlGQjgyQjI2MDhDNTI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbumfjLv8TZEBUCKAJDMywXQGfCHKwIMScYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz2G_YZXQC3gdCeNTRQiuz2vn9U8b9ThHEDVPjHbQ3SBikTCYfasMOYcSU9VqZ4-BUQ3EnG9tleNm8najQkYIiGEd1rlTSJmxGlYvQeQGIwnOkEtY6wubvOKfNQ&oh=00_AQU0AD1kGBpJebX6xC0GjouT9v-9HCywpPIS8jYVFpVKOg&oe=6B193430",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1445994627483287",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1445994627483287",
+      "category": "other",
+      "advertiser": "Annetta Maggio",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1445994627483287",
+      "landing_url": "http://itunes.apple.com/app/id6810490991",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOAy1fS2FDvQacLDeuyq-eg3BPqwdFJ-Nr2zgDTRv0F4aL1qtWTjd0MWxpf02RgFCCwxAIffxvpcvJCdwxiLcv0zwMlD_WYf1Yw9bxTjLj5ug.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=JlM15a_mnWQQ7kNvwHVU1zp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjMyMTAwNjg1NDI0OTY3MTEsImFzc2V0X2FnZV9kYXlzIjo3NywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b43b6d143f432644&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80MzQwNERFRTIzOTk4RkRGRDk3MjlGN0MyN0NCMDhBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M2NDVCMTM2NzU2MzM2OTk3NUI3RDMyQUUzQ0MxOEFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO__CyyuKzCxUCKAJDMywXQC4qfvnbItEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9CyFXSHdBaaOYzYCasscqSa1FOnLMPpe24NxV0XV9HdjjSkO6X2JoRZr9UjqKFrDJTO9tnf7ql8_kNz0f-VECHmEMN-UBkDrUg740OOcdCAz0rW7fwTe-vR9Io&oh=00_AQW7g115gFnWWido3OA5oaJ1pE6yvT4DROZ692X_HewbIg&oe=6B192C0E",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1873949690269739",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1873949690269739",
+      "category": "other",
+      "advertiser": "Nexus - AI Video Generator",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1873949690269739",
+      "landing_url": "https://play.google.com/store/apps/details?id=ai.photogenerator.aivideo.aivideogenerator.aiart&hl=vi",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNRyRGg53UkCwZrf9HJyDIqsBMW7SI74Gsgxufr-xZ1o4Y5Wm3GAhvLsoX0WlydgMzzlenzrAagir2mlGZTP1y5hLJi7owkXuEPreQtHakbbA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=NBim3wSasgIQ7kNvwE0-z2o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjE4NzI0MzA0ODI4MTMsImFzc2V0X2FnZV9kYXlzIjoxMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1b1b1a88efa7c2b6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81QzE0NDQyNThCM0M0NDk5QkI4QTFENzMyRTg3RDM0MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M1OTdENkFCMjYzQzQ5MTBBMkFFNEE0MUZFRTI0RjRDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6lZ77yJX-AxUCKAJDMywXQDWAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwf4sVQl8Y56oYDuAYD7wvHtsMUbQ_Wo9h0pvKtvTeJF57bbrCt7R-1ZMUr4u8QhjMU9WPKlxQaSE-IjV1Zr5l_C7532vA7VMSMdeIm3P3r0DpsfcAU0jcknp20&oh=00_AQVi4nQ6-KMHIpchHM_81ThCVvEa43r19TKQaxOov_r58w&oe=6B193573",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1705127997615717",
+      "product_name": "liên tục cập nhật bảng giá vé cho mọi người tham khảo",
+      "product_key": "unverified:1705127997615717",
+      "category": "other",
+      "advertiser": "Xe Bus JAPAN 24H",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1705127997615717",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/890412993_2226071934918716_6766593763278848119_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nb6SZ1b1w5wQ7kNvwH7OiYQ&_nc_oc=Adp7x2W9lQ0hK_CYZ-tVS9DpJQg1Suok-tR3fo6RiFJr4bvcgPWlPYT-au8QKw_Xc6M&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQXs1javfKs3gnBlQOY74O7NXMijj9pmaOQixltTp2JgMw&oe=6B193973",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1493030726213831",
+      "product_name": "nguyên nhân tóc bạc sớm ở đây",
+      "product_key": "title:nguyên nhân tóc bạc sớm ở đây",
+      "category": "beauty",
+      "advertiser": "Dầu Gội Hà Thủ Ô - Cỏ Xanh",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1493030726213831",
+      "landing_url": "https://www.coxanh.asia/hto",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMkZVYgA1SUYUa4lhPQSRbx5lfpB-UKeWYdgFG3V_1vbF2DkUOaONVFTnY-JvAM7g6cy_G1iOEpIgwnSfCgoRyoydmsv-Kh-UUc4fkbH_I2eg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=aavYNagtTKIQ7kNvwEKMu0o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1ODA0NzQ5MjM1NTk1ODgsImFzc2V0X2FnZV9kYXlzIjo1MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjUwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a59b3757d8210a68&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjVGQTc5QTUwNzI0MjBEQkI0QkM3NTc4NDdBMjZDMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0ZCQ0U0QTBEODFBMzRFQkY4RkI5RUI1QkI3QzQ2QUIzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIqqnm39vOBRUCKAJDMywXQEkAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9jgO8xlpAirdRyUgkDC-Jirg6s8i1nOAf34renPoeYPbL9umSylukKQFrzkh8UB_kzDJ-3g_wOuOeur_mNnbaMuqbX-fg35asv60ZwZFSvim7kDgrqPJU3zzU4&oh=00_AQVRoRHjTFC-Q8_ysMpwctuBiont3nBuvLAd22wjWLl0pw&oe=6B193252",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1930289111685325",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1930289111685325",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1930289111685325",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM80dug-ZxjFKROEHHjvh1jVoEDPSApZjZ-I-FIWzQiIvZNistA_yyY0dVrln7c-onFL1l40SgUvo85gZ95oSZ0hSAtR7AgjeW_jBdwCANxjw.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=P_UZMVbPVTUQ7kNvwG9Jbpe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4ODk0NDc4Mzg3Mzg4ODAsImFzc2V0X2FnZV9kYXlzIjoxMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1MzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7498b2d646e422ff&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82MjczM0JGNTE4NjE0RUYwQjEyMTlBMTczRUQ4NjI0Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMzMUQ3ODE0MDIxQTQ4OTJCQ0EyNUFGMTAyMDdDOEIzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAp_-zq5zbBhUCKAJDMywXQJf6iDEm6XkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-7UoasFAmSmFigvmPx1VF8G9saC79qWSMfXyugZ_LuX9rwISTOiiHqtFQJjcHlEv9r0VYChnhOMbXjMYg3evhPCp9UiTwZFlrBGjM54iYUTUZwU-P678lC6f1I&oh=00_AQWk8Ck5ilG_FTupZQO2IkmZ44DKrHkiMBilC6ne5l36Jw&oe=6B191CAF",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1046657735113404",
+      "product_name": "không bao giờ lạc làn",
+      "product_key": "unverified:1046657735113404",
+      "category": "other",
+      "advertiser": "Radar GO-X",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1046657735113404",
+      "landing_url": "http://itunes.apple.com/app/id6771405651",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP9iyd6bTQl6LLLHOq3S6Ucp_IgqVuSG5f2E8s7LWjqZGAGl-ctFCss-Sce7imspEqLRwqpZX4CgLe7enBkgq5zKNDsBIYcM0NXBHvDU3_cDQ.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=PIwSzh5U-H8Q7kNvwHpw9wP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwMDEyMDU5MjA4MzkxNTksImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=85887c9d61aaa907&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQTg1MTZBMTEzMDY0QTFGQjJCOUE4REU3QzIwMkQwOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg4REVEQTUyMDJERjQ3NkNCRkMwRUVGRTdGMEM2ODU4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu18WAwoWOBxUCKAJDMywXQDxKfvnbItEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzz0odvbPEvm5JJZoZe7PYuebdV5mUxLZCDCwOTsYydzZLRB1QGE2S6XmCJ9eRmCwbMUcET0XuRhPwLulNN0fpXt7A1eCC_9AAgKbSsrPKAEvGd8Vqv3PLZ8yAo&oh=00_AQWkVJAgK0ZaZ4NZ5_fYROXjaGU6dM6VMRloQEM3ZZi7eA&oe=6B191D97",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "935354079423163",
+      "product_name": "trải nghiệm dịch vụ cao cấp từ vedeus",
+      "product_key": "unverified:935354079423163",
+      "category": "other",
+      "advertiser": "Vedeus Shop - Vedeus.com",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=935354079423163",
+      "landing_url": "https://vedeus.com/",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/661387054_2140469410109191_4291990351633244798_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=JlSvLoyQ_KQQ7kNvwHenpd7&_nc_oc=AdqF6ZJyLmo76zHzhD-tIdY-ijYx7u6TMrHNLHD2hYqRgW2mj2GUckGS13JTDzGZWo8&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQX46hte47EeMLa8EWYquSkIWNs9SZsdk3VvVHtQO3fASg&oe=6B1919BA",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2321168858781567",
+      "product_name": "tình như lửa đèn không thổi cũng tàn",
+      "product_key": "unverified:2321168858781567",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2321168858781567",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6aec245393f07bc509045914&chapterId=uizs3wd8ec&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b0c71a8d54475249e879d9d",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZUwaJ2oooJt4e_W1fwTa8qNm0smq3OJW9LaBsgD3gfdGfsr6rH7HgvtecFp4QtFO6nJdsWyL8APPwgiuDPiIW8PsuVcsLbqShXjtNKkGySg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=rum7FbdPDkIQ7kNvwFTpX2M&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5MTYyMTU3OTk3Mjk5ODIsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTg4NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=36b36376380747fb&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ERDFBQ0YzQTM2QTg0MDIzODVCRUUxMDREOEY0RjhEMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMxMUQ3RUQzNzBFMzRCODg5M0VFQzc1N0U2M0I5ODFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8vPKguLLnBhUCKAJDMywXQJ16IcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzeSSyHecDDK0cf-gfIa3MFMQtzfd_RWauh-hk5yWoFaNi2WkB92sofMscOXo3g3VgWauQ6qJWi-1u4s6VDf7rnNihu4sa_47Pi_rC9dU1x7MTP0zfnszPXPGKc&oh=00_AQVEcBLH0pUnPYqYalu-CSXtNl3c3FG_KTpd9Wi-q2AwTw&oe=6B193955",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1862512955118552",
+      "product_name": "từ bỏ ngay phương pháp xịt bưởi serum kích thích mọc tóc nếu bạn muốn tóc ngày càng hói nặng hơn",
+      "product_key": "title:từ bỏ ngay phương pháp xịt bưởi serum kích thích mọc tóc nếu bạn muốn tóc ngày càng hói nặng hơn",
+      "category": "beauty",
+      "advertiser": "ThS.BS Ngô Thế Liêm - Điều Trị Rụng Tóc Chuẩn Y Khoa",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1862512955118552",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOfAf79698QhmEvVhcmvrco1Z-hKDbgFN_E27HuPgfGS15SalvrRp8OcrlEfPI8ne22txOS11vgodQGMg_aMSvpN0YjZAZR9gxFAzhqhADFMA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=5DwJkw3xTt8Q7kNvwGaEA1f&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MzAzMTI2ODE0OTU4MTMsImFzc2V0X2FnZV9kYXlzIjoxMjEsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d3ff8ba960f23cf7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMTREQzhENzhGQ0M0NThFMDJEODZDNEIxRDE5NEU4RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MzNDI5MkNBNDMwQkZDMzY0MzEyQzgyNkYzQ0MyNkIwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaK9LT89fO3BRUCKAJDMywXQEX3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0-9z1H0FFyAOOvg_YMzXa6l-s3n53FI34MVRyITKtvkRC1U87GDgkaoFOzpI5D_ym7J3jps9ET3eS_6uYlvXKICcaZVJi-M5GWlMNrvL4ixZDe5OX8tf3pr9n0&oh=00_AQVlnUFcG2gXfutIktfuIq4ZNmco1KKY56w4FsGi9UTBeg&oe=6B190B09",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1519246672408105",
+      "product_name": "cẩn thận lừa đảo nâng ngực harmonic",
+      "product_key": "unverified:1519246672408105",
+      "category": "other",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1519246672408105",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPbbSFdfM4T0DL9bciJqLlog-pb3rZ9Sutdfoiu0xlGJNPdAIZh3WDtKL2kCscSvxLbG8PBuZY3v9ntzvnwdfwcxv8TUbaWs2mFxQ5kecOLAg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=biSwrUKZnsIQ7kNvwFGs7PY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3Nzk1NjgxMDI1NDQwMjUsImFzc2V0X2FnZV9kYXlzIjoxMDU3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTgzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=fc377b6649b8c736&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DMTREQTA3QzdERjBBRTlDQzIwQ0M0ODU1MzE0NEJCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfZXBoZW1lcmFsL0M4NDM0MzIyMUJCMUY4RkVFODdGQjdGMDNBRTNBMzgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACayytjJv6CpBhUCKAJDMywXQGb1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U34MOdBr-ytMJ30aec7HfWA4PdHqj6eMrx01QQq6PNHwPdsdZt4hh6dT-oCh7RlmKTdbA6TmQHW7tvaGuoWFOs5UIO7SGCISYVI2n6YWLCaPL-mFM-ZeV_uGij8&oh=00_AQWcAq3s25eqqvCUOLTfSotAfSucMny6WX-y8F0BpxcsIA&oe=6B193BCA",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1775490170396033",
+      "product_name": "cậu bé b ị h-iv đến gặp hải",
+      "product_key": "unverified:1775490170396033",
+      "category": "other",
+      "advertiser": "Hồ Thanh Hải",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1775490170396033",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM3dy-1iIwK_YVu0zMLI4XTqiqwO01cv2EnLPVZREYo1khO93amP-ZYgsvoqIApCOAYbGD8jVsF_hj03T0dgubHVKnxWRkTmGmoiqrHDevO9A.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=pRUyGlAlwvYQ7kNvwETchXV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM0NTAzOTU5NDE4MzM2OTYsImFzc2V0X2FnZV9kYXlzIjo1OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjc0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f45ac7dbb5754809&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wOURERkVCQkQ0ODQ0QUVFQjgxMEUyNkIyRDI1RTQ0Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FFNzU1OEI0MjJGNDQ5MkU5QTk0OTExNDlBQUMyNEU0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAr5SHvYehDBUCKAJDMywXQIdRmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_bQ7CpKdxn9xm0M6qMxA_PKqqLre2CjKCcqu6rRMCqAyKY_IaKVEEngZkWOMm_weGPDWILf3KKL8yhT9EUbxvfqEDnv9Xyfec842HgEC4l6nRUKfIIAcc0avRM&oh=00_AQVy7B2wRpREfoc6b_6NkZ8xvl0Obru3vNibFfXeFM02UA&oe=6B190E2F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "3100999816917767",
+      "product_name": "dưỡng da đón tết ạ",
+      "product_key": "unverified:3100999816917767",
+      "category": "other",
+      "advertiser": "Thuỳ Linh",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3100999816917767",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/927679735_1788979625539921_7404292518501687715_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=u4OtARyJqL0Q7kNvwHbNpWV&_nc_oc=AdrbPrNWSG1nTcsFwwApNCVv_wDXqecCLETzxkOtlyLml61Wrsvynz7NG3LhN5WCLhw&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQUxvxu1qXeoIec2BDgc-PaIwnFoiINMHjC3vrmuEUC7_g&oe=6B193C6D",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "29525240277164794",
+      "product_name": "tin vui cho bà con xa xứ bị đau nhức xương khớp",
+      "product_key": "unverified:29525240277164794",
+      "category": "other",
+      "advertiser": "Lương Y Lục Văn Bảy - Xương Khớp - HC3",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29525240277164794",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMuG1bnR5hjrDJmHexsQzyXUwCdjOYbc2OpXwdinJI_FzbuqW863s1JKRyHOmeYguFCj0cvNbgsNuVIdTA6lqNnOy126_69k0Fhm6CpuLu5fQ.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=WbmVAmjAoKgQ7kNvwHjwgcX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1ODE0Mjk1NDk3NTA1NzcsImFzc2V0X2FnZV9kYXlzIjoyNjQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3ab55ab4672ff9ce&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85RjRDRkVGN0NEOEI2OTc5RjRDMzc3MzUyN0E5RDQ4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQzNDk1QUZFRUQ5NzZFMkFGMTMwMDNBNkI2NjkwQkExX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi5OaoqJPPBRUCKAJDMywXQGIe6XjU_fQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzoP8bwH6SZ17R3C2K_-3RNqONZe_zWivMbfWl8zzmRNP_zDMQViBs8U8rFeXywDe7ph4G7FUkQoPNnMD7jRKDVPPFdIBZvYkk7K6Rv1AWN5wiEbae5xHKN09E0&oh=00_AQViY27wPnus_Qpc7JLrwqUiT1HaIbkbHB3lR4CvZic7mg&oe=6B1913FE",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2096700824522574",
+      "product_name": "trọn vẹn quy trình cùng công nghệ vaer ultrasonic thế hệ mới nhất by dr bùi văn cường",
+      "product_key": "unverified:2096700824522574",
+      "category": "other",
+      "advertiser": "Ths.bs Bùi Văn Cường - Thẩm mỹ viện Hương Giang",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2096700824522574",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMX5qtTIDuJJ9YZ63BS_PSUzAodeiUJzRhpxhZhHQt5JE7jYQXIPmOxvTe51yrx2jKBswCJATNn8Q7TE2dRVRwRTvCNijOykQqaDcGE1wiw4Q.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=a9pRW9iybY4Q7kNvwHYdI50&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODQ3NTg5MjU4Nzk4NjYsImFzc2V0X2FnZV9kYXlzIjoyMDMsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjoxMjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ff6063dad57021a0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MjQzRTk3RUI1NDJGRUQ1MkMyODg0MDEwNzM3QjlCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNBNDE1QkVFNTQ5QjI2MDUzM0UwODAxQzdCRDE1NTlEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0qPmU8JH-BRUCKAJDMywXQF-qn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCIIPev4EqXiwDFTi8szwr5_2ygdOgVZsoFeaAwGRbXxQZvgb9haERm1ZakM47YWdsNnJzPVxnol2EV6eJXlr9xciDPfZbeQI7T11mBFXTqIVHX28qNctgZ1oY&oh=00_AQXNtf7UXVgAS0JXc13R-7_thQh3DV9RcspKpa2J4UtiPw&oe=6B1911BD",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1479084527602497",
+      "product_name": "bác sĩ sẵn sàng tư vấn để lại sđt ngay",
+      "product_key": "unverified:1479084527602497",
+      "category": "other",
+      "advertiser": "Mr. Minh Hiếu - Trẻ Hóa Sinh Học Seryn Clinic",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1479084527602497",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGAywjiyGrC3f-bHdnBQToBtX6NCewB5pJOEWRH2LVv1KUENHFiXsTOnggGZjBIFCocWVdACs-hCKdWzhORIGfGlSknWc-wtQPCogR3RBSug.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=Ycs4iCx2TBYQ7kNvwFnJCFr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MTQyOTk3MzY3NjA4MTcsImFzc2V0X2FnZV9kYXlzIjoxODMsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjozMzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c32c28bcc7e943ba&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MjRFRjg5NDRDNkQyRDgwRTYwODBEREQ0RDlCQUZBNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlCNDNGMzA4MDkwNjg1NURFNEQ1QzgzMUQxRUUzRDlCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbih6We7M-wBRUCKAJDMywXQHUDul41P30YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5U5iMUXzv52yAyvo7ZIoMru9W-kQFa8fY6tBm6BOehXDrSJLrsOtc_2aKR6UT3VAXlLjYD-CIOzz2sJLinmsnBYL9D0ZtC6IiuPqCcqv7EwXitn7eF_PqsMrsg&oh=00_AQX1I3I8sk9_tMPuayGpk9EZJRRgxpyBBlw_Ekc5vjwuRQ&oe=6B191D14",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1262192419335240",
+      "product_name": "trải nghiệm dịch vụ cao cấp từ vedeus",
+      "product_key": "unverified:1262192419335240",
+      "category": "other",
+      "advertiser": "Vedeus Shop - Vedeus.com",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1262192419335240",
+      "landing_url": "https://fb.com/canvas_doc/1299858838657333",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/658827788_2830360947315057_3797594636605378962_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SHx4EKWvj2QQ7kNvwEq3Nho&_nc_oc=Adp64X2XDCUToll07MlPUGzWCbohDDrad_rB3neWdD0DT26LJkvlRfvRiTRKdQmdrbk&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_ss=79389&oh=00_AQU7J30wSj97VMU9rHIkWWGq3P3M9ic5kx97RaCXxFFXkQ&oe=6B1941A5",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1071360715978327",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1071360715978327",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1071360715978327",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b0d4614d54475249e9e694e",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOVIJH2CclwGDOBn3ZzlEUc8NR0ezePvfF_H9I2O4zUvs5QdRh8eI3XqtBrfEjvi817myegmLdGDKGi7UjO_4MUqzaCAEhFSSS8mUEU0kaENQ.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=GsufeIECVKYQ7kNvwH2Q5JT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyODY4ODIwMDAzMDQxMTgsImFzc2V0X2FnZV9kYXlzIjoxMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE0NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d57c5cd8a2bc7edd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yM0Q4QUZBNjUwNTY0NzJDODAxNjA1RjY2REREREE2Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM4OTFERDhDQ0VCOTQzODZBNjNFNDFEMzMyNTY2MDVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs3_eHsprJBBUCKAJDMywXQJbgIcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=3JCtpS5zPiQrn4SpFPIImg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5UDcbmlK1Kvz3Nya50nI-gq1Wnw26sXfFmBKC3nJ2Bh-WTjej40WzsU8jxnTx5QzFjnnQDIsyGJm-0_TdKwCxCAS-4sWVziogAcCUbi5ThlrQURI6GB6pag08U&oh=00_AQX2RQOFRvLlTjtrm0bxgPGzpTPHaJvQcmDPy6FU0x86lw&oe=6B1929B3",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1846833773146085",
+      "product_name": "cùng unbox thùng hàng cùng khách hàng bên thiên long logistics nha",
+      "product_key": "unverified:1846833773146085",
+      "category": "other",
+      "advertiser": "Thiên Long Logistics",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1846833773146085",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMT3ZjLwmqNQE3HsXZnpNB2VRRg35lDJRPRS8RsYthxl6aCs0nypvyVz5X7N4NGMoz58kDxRnsgIPI8FlChSuAYud5arg6WeynTNj2iBvvX_Q.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Q3kDppQn_10Q7kNvwHN7lr6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNTc2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDk2MDk1NTI2NjcyMDQsImFzc2V0X2FnZV9kYXlzIjoxMzQsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjo0ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f80c0c596775de55&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENTQ3NTVFMzMwNDVGMUI4N0M4REJFODJGOTEzQzc4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M2NDVEN0NCRUEwNTJGMTdFRjZCQkE2QTE1OTRFRDgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaIieGFuY3JBhUCKAJDMywXQH5fdLxqfvoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U03188TzimG9piObptdaQuLUJtCO8NnIO6t5nwa_4ZMJ9NF8XWsfbok_DdU4ApKAPPWQXQDnRdQksR2U5VFow2NMz2CZjz-JS127pppHVymY365P-fG2gudEKxQ&oh=00_AQV1Q-T-0jMmePK44ZFGqhLYqoFVXW87TY4Ffl4YnufMEw&oe=6B1928D9",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1675590007444243",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:1675590007444243",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1675590007444243",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dacc275387b5b1689975",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKY8ptdFdOVxgZfbZPy9U-ZE2Ue5_PGpKf15V6-wLpT0XfEIE_lIQoByMK59hQLnaxmTAZBr0dEV7wxMExYIrdaNl7XBljibst-yFPllaPxw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BPV_wo1Ly2sQ7kNvwFDTPjN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzE2NDAyNjUwOTkzMTAsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQ3NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d4d3104370b5a43f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRjAwRkU3RjIwRTQ0MkZCOEJBMEEzMjQ5QTg3NTMyNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5MzQ1REY1RDRBODQ2ODY4OTFENDFFQjg0NjBGMDQ1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbcoOiz3pydBRUCKAJDMywXQJcN3S8an74YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ZV48v8Wazl6ECm2uaSZ2fzAvOl58h-cqB0tTTPLBSb_Q7_A4zhaQz-1WiVabJnMrCKIVJNd5ZdXYJw4-0QXVp_BbEyeuT8fPCzYKv0VHGIKpjy3e0HqXyImvE&oh=00_AQW9pcYS6MqDI3baZOLOb14tKq-KdI67CglEBPTc_pfjig&oe=6B1933F2",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "2640811429730666",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:2640811429730666",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2640811429730666",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dacc275387b5b1689951",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKY8ptdFdOVxgZfbZPy9U-ZE2Ue5_PGpKf15V6-wLpT0XfEIE_lIQoByMK59hQLnaxmTAZBr0dEV7wxMExYIrdaNl7XBljibst-yFPllaPxw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BPV_wo1Ly2sQ7kNvwFDTPjN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzE2NDAyNjUwOTkzMTAsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQ3NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d4d3104370b5a43f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRjAwRkU3RjIwRTQ0MkZCOEJBMEEzMjQ5QTg3NTMyNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5MzQ1REY1RDRBODQ2ODY4OTFENDFFQjg0NjBGMDQ1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbcoOiz3pydBRUCKAJDMywXQJcN3S8an74YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzxjJHp4LR-Qv2dnWwnl9sZoGcWCWtzwp1uYI89AmL62W1E37nzESyWkPcfZy3mY7anlcOXVvDDcb72gU3t1QhrRnFXE4CZNRfov9Z3iNtoDV4wACgpCJqi1LYY&oh=00_AQVIjTTl5w2KpdCsD2hUamBPO_N3AMAkn9PFmOkpwEqVCQ&oe=6B1933F2",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "29550201844611743",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:29550201844611743",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29550201844611743",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10d9f0275387b5b1685d28",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKY8ptdFdOVxgZfbZPy9U-ZE2Ue5_PGpKf15V6-wLpT0XfEIE_lIQoByMK59hQLnaxmTAZBr0dEV7wxMExYIrdaNl7XBljibst-yFPllaPxw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BPV_wo1Ly2sQ7kNvwFDTPjN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzE2NDAyNjUwOTkzMTAsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQ3NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d4d3104370b5a43f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRjAwRkU3RjIwRTQ0MkZCOEJBMEEzMjQ5QTg3NTMyNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5MzQ1REY1RDRBODQ2ODY4OTFENDFFQjg0NjBGMDQ1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbcoOiz3pydBRUCKAJDMywXQJcN3S8an74YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_pmzyI0oUGprOUBUSC4t_7C1ABxUcRuTrP4vkUJe7xHxegfnWK5gLTmBEMbZy4zjg4kVPkOaJtNQDfrwmkbYy4zCCHsWdQ1tip9qP3xBx-Dr0xd_P-1aMLB5iM&oh=00_AQVdOK7vG54BkEVxrSx0emC9z37s3Y_NB9QJe1Q_7QNilg&oe=6B1933F2",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1620483563097105",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:1620483563097105",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1620483563097105",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dacc275387b5b16899c6",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKY8ptdFdOVxgZfbZPy9U-ZE2Ue5_PGpKf15V6-wLpT0XfEIE_lIQoByMK59hQLnaxmTAZBr0dEV7wxMExYIrdaNl7XBljibst-yFPllaPxw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BPV_wo1Ly2sQ7kNvwFDTPjN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzE2NDAyNjUwOTkzMTAsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQ3NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d4d3104370b5a43f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRjAwRkU3RjIwRTQ0MkZCOEJBMEEzMjQ5QTg3NTMyNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5MzQ1REY1RDRBODQ2ODY4OTFENDFFQjg0NjBGMDQ1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbcoOiz3pydBRUCKAJDMywXQJcN3S8an74YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U46mtphbEudH25egP-UzEweWCj1zHdHhwI4r8bm9T8BABI1OqZCAcPRpU4JM0kP6BbAm1i7VyJWX4v-EESpV9lptSxGEbtE9N6u1CCC3DGAFxvZHAVBtAH89Ab4&oh=00_AQWXb2xA5G-jG0MSgiLf1rRSEnEQWM92QZkTSI4aAprEVw&oe=6B1933F2",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "2176768159474938",
+      "product_name": "hẹn lịch thăm khám",
+      "product_key": "unverified:2176768159474938",
+      "category": "other",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2176768159474938",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMUURF8z_ld4H9c8iwVBFoDteg913v4djnyvgTMzjDkZnc-P_N6NTrEV_rBZXgnQ8JM0O3pIDoQclrSYbS3Mzc9GQR2ZP25ILyEK709kngA2A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=vCoviQ17VWIQ7kNvwF06Btk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwNTIzODA4MTg4OTAwNCwiYXNzZXRfYWdlX2RheXMiOjU2MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUwNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dac83a8b0eabe8e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjQxQkRFQ0VGNzc0QTkxRDEyRERBMTIxOEU2NzQ4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJczF5QjB1RmVJT1BOMEVBTFpncHdlTDh5ODlidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYi4GOv52TAhUCKAJDMywXQH-AhysCDEoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKL37vD42i5OIcfER2e7jyMKIjp8pXQwGtA38Xzp6B_xn8jptuDShI0laYb2LTobeVH5WOr2DP7g3xfU-_Wqn1jhUY9EpFIoBcyVf9ifXM6uWVtARNaZS9oSmk&oh=00_AQU7eB7IToidUy6Jcg2617xueRBbUJp1VdiXcgZ0Hlrnng&oe=6B19185B",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1393925892065896",
+      "product_name": "hẹn lịch thăm khám",
+      "product_key": "unverified:1393925892065896",
+      "category": "other",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1393925892065896",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMUURF8z_ld4H9c8iwVBFoDteg913v4djnyvgTMzjDkZnc-P_N6NTrEV_rBZXgnQ8JM0O3pIDoQclrSYbS3Mzc9GQR2ZP25ILyEK709kngA2A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=vCoviQ17VWIQ7kNvwF06Btk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwNTIzODA4MTg4OTAwNCwiYXNzZXRfYWdlX2RheXMiOjU2MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUwNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dac83a8b0eabe8e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjQxQkRFQ0VGNzc0QTkxRDEyRERBMTIxOEU2NzQ4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJczF5QjB1RmVJT1BOMEVBTFpncHdlTDh5ODlidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYi4GOv52TAhUCKAJDMywXQH-AhysCDEoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwKNUSXV27LfQslCWjnJXSyd6OWnCd_PDuhWdNrkpQMBZIzkuSgPSAzw_kL_ywXS1VX-g5VdBjvKRTLHNv0EZuv_7cZkiLyqOmhGKYALFVLQty4Se9VSXlLHpPU&oh=00_AQXYvIA0A07aeW9uYXVtljsMC_BbIp3rmTN6V2C2d4vQAA&oe=6B19185B",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1999786304188059",
+      "product_name": "hẹn lịch thăm khám",
+      "product_key": "unverified:1999786304188059",
+      "category": "other",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1999786304188059",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMUURF8z_ld4H9c8iwVBFoDteg913v4djnyvgTMzjDkZnc-P_N6NTrEV_rBZXgnQ8JM0O3pIDoQclrSYbS3Mzc9GQR2ZP25ILyEK709kngA2A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=vCoviQ17VWIQ7kNvwF06Btk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwNTIzODA4MTg4OTAwNCwiYXNzZXRfYWdlX2RheXMiOjU2MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUwNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dac83a8b0eabe8e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjQxQkRFQ0VGNzc0QTkxRDEyRERBMTIxOEU2NzQ4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJczF5QjB1RmVJT1BOMEVBTFpncHdlTDh5ODlidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYi4GOv52TAhUCKAJDMywXQH-AhysCDEoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-jbdiL-2kjuxkHKZL7cV4K5mj3bZQB4eymFv7kO5TTWYUFWnQ5buL6248s1JYo0_DJEA_b_z3PjKwfuCs0sArcm2Cw79ZEwbJJVHod78WWPhrlvkIhW2_BYrqg&oh=00_AQVftvdSjS-6pF0ed8cOmzGY6_MFIGIIIU3SQoqr_Xo80A&oe=6B19185B",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1299649561403101",
+      "product_name": "hẹn lịch thăm khám",
+      "product_key": "unverified:1299649561403101",
+      "category": "other",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1299649561403101",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMUURF8z_ld4H9c8iwVBFoDteg913v4djnyvgTMzjDkZnc-P_N6NTrEV_rBZXgnQ8JM0O3pIDoQclrSYbS3Mzc9GQR2ZP25ILyEK709kngA2A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=vCoviQ17VWIQ7kNvwF06Btk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwNTIzODA4MTg4OTAwNCwiYXNzZXRfYWdlX2RheXMiOjU2MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUwNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dac83a8b0eabe8e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjQxQkRFQ0VGNzc0QTkxRDEyRERBMTIxOEU2NzQ4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJczF5QjB1RmVJT1BOMEVBTFpncHdlTDh5ODlidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYi4GOv52TAhUCKAJDMywXQH-AhysCDEoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxdQ46TwqBXK-kJMxwzmr2uXcUc-gs5uLsqI20VYCLmsY1iwwY7yf0ZqEjraiQVl2EWSotVC_ozpMsXklgJHDWwVwTGn127BuBO_FZXDJWKCQENimkqlEMhG9AY&oh=00_AQW93uCJbEjHlSW8hRN-Kr_tiYmnbU27FppJBAcq3Yw7sg&oe=6B19185B",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1140580495348622",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1140580495348622",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1140580495348622",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw1h-d1OPtSQ8296vJcWhm_ORP6lZnL8kEcwJTB3G8LP4tboirsuk6pTY8Zqh1lhNqawJJvqkxc4IhClcO9CIRMS8wUo0CL1PbcLeif7A0eXmbZJMpe0eUS-qic&oh=00_AQXBi-caGM2PMVGJW_OQuE3k1oVYKrN7mK4LfAVcbIzWHA&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1740811247392097",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1740811247392097",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1740811247392097",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b0a32088109b3d8a606b448",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-6GZkzlbQ44656BfsVsPxWkwAvVQTRoSxXEk1xEzNrDb6vNSPDx8l8nfTf1NREKfXRKBTseQrixPbCFIZBMEx9jSI3kgJv5fVw1kk1ZtdA21DRdXuzwGIKdYo4&oh=00_AQUoLP87DsswKOzuF4lsVISJlM48ghhResOi2_rM35hTMQ&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1926103171886825",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1926103171886825",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1926103171886825",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=55845652885141%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_MyDO0FD8OGHYHCE0C0PsdRp0TanNH-_GEKuPcEQXWvk-Tx5hLgrhcr0kH-5Mq7ys4shz1CGH13-fSkv_Vad6XhSqC4HhjrykgJ_Pi5QX9Icexdq3p1Luknz7w&oh=00_AQVif6pHmzHUjGdqqKzKDk163H73o7aVP2SJQx3K8QcMYg&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1810832426854079",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1810832426854079",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1810832426854079",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0rNLCfUHuel_jTHZircc0Lar6hu1y7pNkLmXkuLXRbCknQULA25zREmq8j_3NMX8LyIBtpodUhtV7JYBz83XpPG9S969aYeQm77XPoam-RPx3wLlHxKHjjFkhw&oh=00_AQWGC7Hv3jppMmITxi_kphvSmwc7nNn_P_0BFbTYg7S0eQ&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1814115213184982",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1814115213184982",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1814115213184982",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b0b0ebcd54475249e71c285",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-MxuAXPie3H5DAr1OhPW3MxpsXBjHhMRwoRwpUji__DMMKWis6iIcIGqxAWk656H_lOzTVF8H86B4PIGZVSeg0eDxbkpQpOJnMaPeGj0--tZt7wAFirESfCgt0&oh=00_AQVUqr-o0PZ5nVYpJB_Y_wbS9pmPNXoRdqwFosejTjonVA&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1179810814563880",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1179810814563880",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1179810814563880",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b0e93347a661bfe8ec0a088",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz6uyrU6UwO0bKkEzEwPERECUBTGUfHbW0oOnJjH2S3hQvUUyUv9Ef3Nqe2Aku0jSeSmumfI-d0qiR-9vmXizoC6-I5Txajcn6B8lQQMkuoAvdHcCASuPm8g69M&oh=00_AQV2TDSrriz-WQp692awSGXHUqnv9Do7e3jmXIJMpQOKpQ&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1023110920108913",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1023110920108913",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1023110920108913",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=55845652885141%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9QZFZngjJX_1oaws2CnnR6tX95y8U2Cnfci21jUaO6a8KJ0Y3x3q67e5NJ4Py1cNDa6Pa-ekdVN6w6vJfDR1AWz2l2C3NCch_hmdiDESaVGVUvISVjO9NUDbBg&oh=00_AQUEFjTr1qMT0lESykK049cMnXCm3S4uQFIRueRjut03uw&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1639261974181880",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1639261974181880",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1639261974181880",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwiDVDuHEsEGWtmR-gtTkDicgHOTu5G3zdbYdIApW9zRHhaLKJaYapQ94P2LX-z1tgo-rGi4DZTid_wXskz675lZAHqlRdirVm220MrJr_4Qw-av3TIvU5XSKu8&oh=00_AQUV1zIAv0XpRVCd1v9fT959N6hnpeJlC0jU3-Zz6xfezw&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1536501434966806",
+      "product_name": "hải thần ẩn mình thả thính chốn nhân gian",
+      "product_key": "unverified:1536501434966806",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1536501434966806",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6afad2780a3e10083d01198b&chapterId=iv1mb0dpmf&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNeyJcUq7_PQGTT8Z9_XH6V7AXqU9mKAvVeMnN7PxSZ4rEKOKSEbs6S1OTmgEE2x7WdRgLtQrNO4Ci95UNLiSq_tIBu-Sfinw3mfxTWfaxomw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=EqNjvFnYZ7gQ7kNvwFLfVaY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NjIwMjc0NjUwMzc1NTMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e8b9ecd88c43d449&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjc2QTVCMjBEN0E0ODg2QkRCNDlBNkZCMkU1MTRGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA1Q0I4MEJERDIzNjRCREFBNzhDMzAzNTIxQjA2MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi2-zZoeDOBhUCKAJDMywXQHnUQYk3S8cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux2uTyhdHuQPFTWYvJQAPlN4VLhHfNQvodFRtr8ZYen8TYCTRH1bpL2BCEmv8GgQAZ-n4injaLG_TnbRfDMgbBHnr5bhdBM38Myk9HB3Vt_m_tWUpRX2VHdq3Zc&oh=00_AQX9fZDMj36RRbSkWf6F9p8PmnYETAqdPXY_lPgktg2pfA&oe=6B19173F",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1146882128089228",
+      "product_name": "sự hối hận cuối cùng của anh em sinh ba",
+      "product_key": "unverified:1146882128089228",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1146882128089228",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6acc9a50429be7a8760970e9&chapterId=4pphfj6mif&chapterIndex=1&mediaType=fb&px=55845652885141%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b03eccc3e12b5632a53c1b9",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNPAwAUY9KpAjRyfsnaKaaeuTTZ4gXbfLrN9ToOul3awdnpTAK_Osz2SWFoEv2oURvvmA46HOlWR7CGY6XtGae7IwOgZalh8ee1MKV33ph1mg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=50dooQNm4mcQ7kNvwEy3iCY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDE1NDkwNzIyNzczMTksImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIxODYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cda0740847ec46e1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BN0FBNkIwQURBQzc0MDZDQjdFMDM4NkJEMTNDQjY0Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0E1ODBEMjFENDI2MzQ5MkM4QTI1NkM5RDJERDgzNTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO_cCnkdLZAxUCKAJDMywXQKEVqn752yMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxhJMORHaZ-YZO_aODHEWEvWuLIQV1Oy3n7oO6nvyurcunsXuZnfxQRFJ_7uaUjHSjMQau0Gr1IFoWmU1TaSN0eMYDtM45_QCQJpLOBFPSKYfFoCeFdYfKJq8Fs&oh=00_AQWJaYuuAaV2ruQ6kevWFLGFDxMjNU4byvWFdF3J5jTJ1g&oe=6B190BA9",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1005806062598719",
+      "product_name": "sự hối hận cuối cùng của anh em sinh ba",
+      "product_key": "unverified:1005806062598719",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1005806062598719",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6acc9a50429be7a8760970e9&chapterId=4pphfj6mif&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dfe0275387b5b16a2fdf",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNPAwAUY9KpAjRyfsnaKaaeuTTZ4gXbfLrN9ToOul3awdnpTAK_Osz2SWFoEv2oURvvmA46HOlWR7CGY6XtGae7IwOgZalh8ee1MKV33ph1mg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=50dooQNm4mcQ7kNvwEy3iCY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDE1NDkwNzIyNzczMTksImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIxODYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cda0740847ec46e1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BN0FBNkIwQURBQzc0MDZDQjdFMDM4NkJEMTNDQjY0Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0E1ODBEMjFENDI2MzQ5MkM4QTI1NkM5RDJERDgzNTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO_cCnkdLZAxUCKAJDMywXQKEVqn752yMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1ofmjXNmVgi66h8L7JKmOydGXCOVYP5VGlX4kLZkMkniSl0-dDKk30spx3KQJb8fjkYB4wTVWxMs8vRTu-E7_8uEGiuQ_bSZiLrW-ckLy8pCIPlvi2MHaGQgsw&oh=00_AQXeff_WLkduXFmYvLhp3m0Okvw3xa8qlmO5aPcZMmfP_g&oe=6B190BA9",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1130915882769167",
+      "product_name": "châu kỳ tứ luôn tin rằng bùi sơ huyền yêu mình đến mức không thể rời xa anh không hề biết suốt sáu",
+      "product_key": "unverified:1130915882769167",
+      "category": "other",
+      "advertiser": "Dramas For U",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1130915882769167",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.storymatrix.drama",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNHVxkxYNBhOn6itLToFuzhD2H9QWX8b1T3rH8vRY_BWlJ8Z4nC2ke1VympJUAsvmuFqZtBIUgUjos49R513dziYYmjrUIGLZq5S-F-rmQUWA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=nXKAaxlYmqIQ7kNvwGHUllQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMDU5MDM0NTM2OTgzOTIsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjExMzgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3d11f00e578f993&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MjBERjdEMzc5NEQ0QUMyQjNCOTAxQTA2MjIzREY3MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDQzJDNTkwNTg4MzQ3MkU5MkU2NkI4QTAwREMwMDQ0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw5aG8vZDrBxUCKAJDMywXQJHJ_vnbItEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5qAqcElIjUW6W_5PTH0t4H2YwqjRylH8RwVFgp1qQuo9lPHBREMgL21_Xp5S1xFis1ZuWSIInpJhbzFQ-6sGiZMU3tgjOL4Ar6nsjk2YwpsLg25Sxfhbe6rCVk&oh=00_AQX4ZuqgoW9WlBVfwwOBl8rwpy7J6VpTdLjJ-WKwoFRMaA&oe=6B1913FD",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1150205950589576",
+      "product_name": "consultation for a customer with breast implants and areola collection twice at another plastic surg",
+      "product_key": "title:consultation for a customer with breast implants and areola collection twice at another plastic surg",
+      "category": "garden",
+      "advertiser": "Bác sĩ Hồ Cao Vũ - Dr Ho Cao Vu",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1150205950589576",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPlMi8PkjLKIUCje8AEP8om3o7oQlaJeA4gOQ9YBCALv53UWrm5p4b_oLYXBkTzme5VVecnVysv8GH-vUKdIknrMAW1l9myS6xY2C-YLn6C9A.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=dkLenGFSAYAQ7kNvwHOtOP0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjc2NzUzMzM1ODY2NzE4MiwiYXNzZXRfYWdlX2RheXMiOjk4MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=96cf34a9b4d3c7cb&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQTRDRjZENkI4NjhBMjJBQzNBMEFFNDlEMDNDMEY4OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfZXBoZW1lcmFsLzEyNDk1QjIwMzY0Qjg0MTQ3NUMxRENBQjk2QjQwNTg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbc1pKTqYTdAhUCKAJDMywXQH0ohysCDEoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6oSjD3Tzwz8hFMrP7bIJnH21PFXvnFx5gUkIJIRhZnbqjMw0gjsrsFn1d7bQFqZc8Fzp-DUp6Tn9zTrCjOTFr9PA7j86NrFP4wyFlVS3MlBMCxMVS9uDt5F6m4&oh=00_AQWEhg1r977ljeb4NXUMxR20pZ0kNN3MJiFtJifI2JQrqw&oe=6B190A62",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1920514575629268",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:1920514575629268",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1920514575629268",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPageV2/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=251633958816213%3A&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dacc275387b5b1689976",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP54wMr7o-h9ni503TFma3NH6gndq-TRW-dggcdHsUqqLlQ2CuH8KZQliNhehMe1pd5M9OF85beAFzY0-WnWxa6c6kgxh1XXz0azQ3Z3h13uQ.mp4?_nc_cat=1&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=pZFOKBnGDPsQ7kNvwEqXTAo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMTEzNzE0MzgyMDA0NDYsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=45c3d1b77cee91da&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NDU1RTIxNEY5QzI0Mzg0ODFEQTc1Qjg2RjE0OTIzMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUyMUY1MDlFRTE0QTQ4REJCQTYxREE0OTMzQjk4NjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb82fq0yPXLAxUCKAJDMywXQJZi7peNT98YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_zt=28&_nc_enc=UyIffF72xJzqr8HmjjFlpcj0ooAhC8BbmCOIHpBtB70lulJdCkNW3hlpa9dKZVn70K0krsezSNbw7J9NRkgy6Noo09npjE48xy2WaeznO_77wvHuZsFbUyV5jMA&oh=00_AQXtUV7tCi0Wp8RrbKrkEA1WfDDNRFxT_bSmE80RTYyKUw&oe=6B1926C4",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "3055622464806106",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:3055622464806106",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3055622464806106",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10d9f0275387b5b1685d29",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP54wMr7o-h9ni503TFma3NH6gndq-TRW-dggcdHsUqqLlQ2CuH8KZQliNhehMe1pd5M9OF85beAFzY0-WnWxa6c6kgxh1XXz0azQ3Z3h13uQ.mp4?_nc_cat=1&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=pZFOKBnGDPsQ7kNvwEqXTAo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMTEzNzE0MzgyMDA0NDYsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=45c3d1b77cee91da&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NDU1RTIxNEY5QzI0Mzg0ODFEQTc1Qjg2RjE0OTIzMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUyMUY1MDlFRTE0QTQ4REJCQTYxREE0OTMzQjk4NjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb82fq0yPXLAxUCKAJDMywXQJZi7peNT98YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_zt=28&_nc_enc=UxUsSfCzEtuYMeX8ZFhe6UT_lOUGa-U-opGJA3Iu09piYyTwFIuEDw6kZ6Btn9dq5griE6c6sAKA96gmsj289l0dDSnNL_WZt6SVgRfg-z9WzUBEcnmKnLL2UMo&oh=00_AQVUkNRmtGbN-dCC3Iv-DgY8OoUQ0MMYcMvnrtw2o2dIyA&oe=6B1926C4",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1624373638899694",
+      "product_name": "thần sư tử kích hoạt chế độ dã thú",
+      "product_key": "unverified:1624373638899694",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1624373638899694",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6b09229e0998a42790055d2d&chapterId=az08e2eoxq&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dacc275387b5b16899c7",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP54wMr7o-h9ni503TFma3NH6gndq-TRW-dggcdHsUqqLlQ2CuH8KZQliNhehMe1pd5M9OF85beAFzY0-WnWxa6c6kgxh1XXz0azQ3Z3h13uQ.mp4?_nc_cat=1&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=pZFOKBnGDPsQ7kNvwEqXTAo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMTEzNzE0MzgyMDA0NDYsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=45c3d1b77cee91da&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NDU1RTIxNEY5QzI0Mzg0ODFEQTc1Qjg2RjE0OTIzMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUyMUY1MDlFRTE0QTQ4REJCQTYxREE0OTMzQjk4NjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb82fq0yPXLAxUCKAJDMywXQJZi7peNT98YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_zt=28&_nc_enc=UymZzfVOMndspU7lUrrfQDZeqVgDPDMSF3jpwYAqViZOYQD0z0yEoZzibqPvYVIz4jCaabq1cJEs8UHUL58JO93lOMV_sMoSJrnGVJTqTF2IXPb9GSb6AZoHSaM&oh=00_AQU5WvIeeNcKL4kgBpnrxYbaNpRh7cft0LKm48mL-BWEIA&oe=6B1926C4",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "2355964455255380",
+      "product_name": "châu kỳ tứ luôn tin rằng bùi sơ huyền yêu mình đến mức không thể rời xa anh không hề biết suốt sáu",
+      "product_key": "unverified:2355964455255380",
+      "category": "other",
+      "advertiser": "Dramas For U",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2355964455255380",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.storymatrix.drama",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNcNjXNOL133FeCgQydzruDkT-1XOeV9pFXC4RZSKfTeb8gdea9HXG7p9986oTaUEdEnOJjEouJZ-0vfp-J56Hz0AyMhI8z0Qya8OwYsPDAUg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=NAoiAQtBe1kQ7kNvwF23iNi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTQ0Mzk1NzM0OTkxODUsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a8e83eab0d01fe20&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RjcxN0IwNzA3MTQ0NTFBODU1RjFFNTlGMjc3RjNDOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RGQTNFQjAzOThDODQ2RDE5MTJDRDg4RkVDMjRBN0ZFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbitNGU4JTeBRUCKAJDMywXQIZjdLxqfvoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3nVa5GVekXH7H_JlMFx2ENwJAvV2raC5YvTTz2uKWvJjWSAOSDhltiNIOGVAM3S2LIaqblVMs0wyaAW1d4gpuxnw8kexAjpFfODz8okwb5lGdqse0ReTPJXAC0&oh=00_AQUu6bGg_Y9ZSkrSdYaOMOyw0xdW275q39qjQcDXV4yLKw&oe=6B191D70",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1127579193654016",
+      "product_name": "căn hộ tri thức - nhật bản",
+      "product_key": "unverified:1127579193654016",
+      "category": "other",
+      "advertiser": "TT Genesis - Căn Hộ Tinh Tuyển Nhật Bản Bên Sông",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1127579193654016",
+      "landing_url": "http://fb.me/",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPWJ2A5JGx9th97XHDL8rjKla-T1j2dukduTsZg2m_kWhDbqQiIIdvTKPZId7HgPjG0Wjw94KI8zwehhPX28WO984OkkJkUWDw-WeOJctd6dw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=RbEh9cpKpr8Q7kNvwFwLd5q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMzY3MTYxMzM3NzU2NTMsImFzc2V0X2FnZV9kYXlzIjo1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjg3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4d2ddae32fe8266e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82MDlGNDdFNzhFNDQ0NTU4QURBN0NGMUZEMTYzRTc1NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IxMEEwRDFDNjlGNjRFRkFCQzUzRTUxQzJEMzJCNUZBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbK5O_pgZL5BxUCKAJDMywXQFX5mZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzpwOnR6nn5OjMGQhiUSqE0m8rxbXdD1Oqb3YZMk-cRye-khqxhrn1R7gqHKrkX-U9d39Tk89r1gJWlwxg7DKvBLanal3FFtMlDR7jXD1Z0rhkejZwx5kPqZ1TY&oh=00_AQWhsRsULz8WeQc7UjhGDh1F_rIJ7gS5Kx8o1MsVUUExfA&oe=6B1928C3",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1155275353893564",
+      "product_name": "sự hối hận cuối cùng của anh em sinh ba",
+      "product_key": "unverified:1155275353893564",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1155275353893564",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6acc9a50429be7a8760970e9&chapterId=4pphfj6mif&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dfe0275387b5b16a2fe7",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMv2MmdHc4YDNT2dPVkakjCoHdOMAtPVMCZ4aS8EsLzZAlvXaushUZfqpAOEJP8OOs28uaKq80mUh1cHAG3amA-n72EDk1pVjovw5cL9YVFCA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=TJKdpzyegwkQ7kNvwFTpy47&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzY2NTg5ODU1NDY4MDIsImFzc2V0X2FnZV9kYXlzIjo0MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=67ca90c69b9a2811&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQ0FGRUVBODMwMjU0MjEzQjBGQTVBRDZCODQwQjBEQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2ODlBRjZGMEFBQzQ4OEJBQkI1OEI3NzVGQ0QxNkNBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk0IOxofKEBBUCKAJDMywXQJrwiDEm6XkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0nMiqjA5SQJLJ3HefyvP0lciGSgOdQr7Tu5F1aG2vu9s1niLQ1EXYc9gDQAAB5Ua1hcMM2WAyHDuvDdmsrYrm5JqhxKfLDMQ5upoJIoinHKmG5S_bHUarirpAg&oh=00_AQXnHn4h-A1-fDZCWfr-UfyyzyYx11R-U9iAWYUNkeMpmw&oe=6B193DBB",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1135345649127161",
+      "product_name": "sự hối hận cuối cùng của anh em sinh ba",
+      "product_key": "unverified:1135345649127161",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1135345649127161",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6acc9a50429be7a8760970e9&chapterId=4pphfj6mif&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dfe0275387b5b16a2b12",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMg5QzyzHpi0dhlEbY8sRdJDlJp8_UPa8u-unHMdNaXSZOYyKfJKqUs0yY7BAIhYsl5B0w-cyPWFxaMxOOiyOHCiyShtUhCdD6UIJ4bOpuHjA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=eZbDjJw3PDMQ7kNvwHSYs9K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MjI3MTI3OTMxODk3NTgsImFzc2V0X2FnZV9kYXlzIjozOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2ODEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=254a41c2952a0c64&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xREQwNzBBMEU1MTI0QzM3OUU2M0ExOThFM0REMUVEMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U5QjZCQTExODVBMzRGMTM5MjJBNzQ4M0JDMkY4Rjc2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8tbTBirOPBhUCKAJDMywXQJpEiDEm6XkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8HjyjlJevagyYOu9iqzLlPJarBWWhnWOiG2ScvosCB3uULdmkw_v0aWJI6gm2cWpyzXs5KtD9Ebhb3uidRX6-9D53sJQt4wPQcttQy91shKt8HzZunSCq5yHYw&oh=00_AQVQbPuzDqNv_TAAoFGhace1i88bFuCydPtV_2K6-5lVVQ&oe=6B192E49",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "1726838115449393",
+      "product_name": "sự hối hận cuối cùng của anh em sinh ba",
+      "product_key": "unverified:1726838115449393",
+      "category": "other",
+      "advertiser": "A Select",
+      "source_country": "SE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1726838115449393",
+      "landing_url": "https://w2a.reelshort.com/w2a/booksAdvPage/?book_id=6acc9a50429be7a8760970e9&chapterId=4pphfj6mif&chapterIndex=1&mediaType=fb&px=2613838114896164&push_type=2&book_type=1&campaign_id={{campaign.id}}&adset_id={{adset.id}}&ad_id={{ad.id}}&cms_atid=6b10dfe0275387b5b16a26ab",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN13jC3aU5UvjQqoRU5Xuylvycr1buACycfaYpbYWeqL5_-OmXZqzZLerax6VOftPzeR6Eru0_VQa7LGnBGZ9rqQthe8IGB2U2HwKHphkmO0Q.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=X8XkJMeODG8Q7kNvwHmeBv-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MjYwMTYzODUwOTY0NzMsImFzc2V0X2FnZV9kYXlzIjo0MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE5MDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ea789735f838fea9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQzQ0NkYzRURBNzE0QkY1QTc2ODUzMkQ5MzVGOEFCQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZBQkYwQ0Q4MkE3NjQ0OEY4OTRGRTkxQjA4MTM3MzE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACay7OafkrC-BhUCKAJDMywXQJ25EGJN0vIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BnQnVB9p6jvCkLdUsUVvCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzZylIBUf0FK7mJ03S5f0uDHw5ypBbp44urnFYuTRHPfUGOOE513-sIlTZfRYGSK1oDrun0eW3u4y6LpwvsFgphrNxBF2r39PM4CiUEuhVxay2gTLq59BSv48gw&oh=00_AQV0OcoYuOhAElekZiGJ3q2T6Oat2OHmcZCBPXZRsOZ96g&oe=6B194069",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SE"
+      ]
+    },
+    {
+      "ad_id": "27076800845348176",
+      "product_name": "te esperamos",
+      "product_key": "unverified:27076800845348176",
+      "category": "other",
+      "advertiser": "BETH'S Hair Salon & Store",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=27076800845348176",
+      "landing_url": "https://www.bethshair.es/centros/#beths_zaragoza",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOpI63OL8MxUlZ2qXM0NiXDxWYBrYj00qTEoMq_5Eqa1Zjcm-5qb8AWHtEzQvPnVRG0Fu5vDPFttnN8cCq-bi0UZgduI5tfT6Xks00n7CvTZw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=hmgxK7-xxCAQ7kNvwG8HURq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwODA2MTY3MjM2OTAzOCwiYXNzZXRfYWdlX2RheXMiOjQ4OCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjQ3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b505a15139c68059&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NTQ1QzM1MkJGODdFMUY5MDM4QTYwOTA5MDQ1NzJCOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNDIyREJCMTcwNzlDQjkwN0MxNkI0RTMyNkI1OEEwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACacrt2_7MGUAhUCKAJDMywXQEfMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4j7FT_zazPMCIEREoDTCMJneCcG5R7tE_9q19iU5BVWqf_e4EVZgH1lMP7-QEVMoFnNVOdaiteoFPoyfOyWmqc_iFx1xqRXeLXJjQbcNgHB3G0d24gDv3pXZk4&oh=00_AQW5z64YWIKKp4ymrBrrTTvuggLt3kwFHnOLw_MU6G40GA&oe=6B19237D",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1122639510434372",
+      "product_name": "descarga ahora para ver el contenido completo gratis",
+      "product_key": "title:descarga ahora para ver el contenido completo gratis",
+      "category": "vehicle",
+      "advertiser": "Watch Drama Free",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1122639510434372",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.popreel.pop.shortdrama",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPF6V7w8hxSo2txjhzWzebE-rzuefET4FfFKgGvt0e11U2wT3bn1QLsat8eKMFMFbbjcJJIssKULF38xGu2wVlrQYtgdMg21R9hkChirETP4Q.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=FJSCDrrvGsIQ7kNvwFmJoUa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NjI3NDUyOTQzODkzNTIsImFzc2V0X2FnZV9kYXlzIjo5OCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzMzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3bf01f6a47c05cf1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EODQwQTc4QjRDQzJERjEzNzdBREE5OTI1NjU1NzlBNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCNEFCM0FGQzI4QUUyNzcyMDA4Q0M0REQzMEZCOUE3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQgfSA6Mb8BhUCKAJDMywXQJTU9cKPXCkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxC-OvGAoZscWjeYpyWTM6obb0o2evgZTqe0PecLWh9Kmj4A_NpqpfuSUJf8frneSft9sTQOSwdOsL6QeVVVi3L3-C9ZwhQlDVbwrL76ViYyKigRHIrKt9Wy0Lc&oh=00_AQWeXfkwbqYjkt34Fzbbmh2zv-mDhod-p84nxVh05lrsmg&oe=6B193075",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1822754785398156",
+      "product_name": "descarga ahora y mira episodios completos gratis",
+      "product_key": "title:descarga ahora y mira episodios completos gratis",
+      "category": "vehicle",
+      "advertiser": "Free Dramas You Can't Miss",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1822754785398156",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tranquiltmt.plotwist",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOJOIvxep1y-zYkFrtITSaDLVureGQnv-Y20kic2tUwKFmmiHs3bTIVpZwhZOySiuzqCmlW7r8I6pYWlxhyfKYcPXUrUOU8uSXKayLyJG82qw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=AGuTDP_Nam0Q7kNvwHFJIcF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NzczMjE3OTY3OTk5OTIsImFzc2V0X2FnZV9kYXlzIjo3MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjk5OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1d09bc026cd11fa&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRBODIyNTZGMkQ2QUNFQkFFQzJDMDBDOEU0QTVBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y3M0UzNTI3QjlBMzQ4Q0JBQjY5OTMwNjM3OEZCMzM0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwt_C0o5eDBxUCKAJDMywXQI88zMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5h0DbiUpgC7LsC2N1KmTcCfRqH07NNBlPZJXbHnGXrebko2I9n6uZLoOP3JQIzr_ZAfofEIgCXyMeyusARmrClVJVdccCw7sQHDa-6eKohjcEoI9BYXt8Kh3rQ&oh=00_AQVX2O8gYX1bJkkAwEbI6vWarhj2HL2TOoX6Y3md4lS2Vg&oe=6B193039",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "4760064774208282",
+      "product_name": "descarga ahora y mira episodios completos gratis",
+      "product_key": "title:descarga ahora y mira episodios completos gratis",
+      "category": "vehicle",
+      "advertiser": "TitanForge Studio",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4760064774208282",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.vibeflix.miniseries.tv",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOJOIvxep1y-zYkFrtITSaDLVureGQnv-Y20kic2tUwKFmmiHs3bTIVpZwhZOySiuzqCmlW7r8I6pYWlxhyfKYcPXUrUOU8uSXKayLyJG82qw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=AGuTDP_Nam0Q7kNvwHFJIcF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NzczMjE3OTY3OTk5OTIsImFzc2V0X2FnZV9kYXlzIjo3MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjk5OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1d09bc026cd11fa&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNDRBODIyNTZGMkQ2QUNFQkFFQzJDMDBDOEU0QTVBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y3M0UzNTI3QjlBMzQ4Q0JBQjY5OTMwNjM3OEZCMzM0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwt_C0o5eDBxUCKAJDMywXQI88zMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6gxM6qIM_0f-Af8wpgjW__X_KYNSXQfJ4lhWp9D-nR2w-sg2YVrjw_qB9hqS3ijCInydRV2DQD-953lBRYIO75PhKvTEtQ3YtflnO3a7ZmI2t5QBONEd6D6vBw&oh=00_AQV9x6eqXxNZidZm4VW8QLExmAK9xCctZft4qEsz_38o9Q&oe=6B193039",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "2217215968892020",
+      "product_name": "ella los dejó y se convirtió en vampira",
+      "product_key": "unverified:2217215968892020",
+      "category": "other",
+      "advertiser": "William Thomas",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2217215968892020",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6ae2b115ebc3adf297917ab5",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNJtqMiD-vKv-EQCKQut4rDvscKaivD84T9q67c0MRv1L47BFXEjvtGHABcHt6-q2rDWnBLwrhs9BgYywyXKb-hSC9jXyUqmOBLNXHcK9bY1Q.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=sBd2rALZU3YQ7kNvwE8mkS8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDYzMjk2NTgzNTQyOTUsImFzc2V0X2FnZV9kYXlzIjo1MCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3NjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=83b3d8f8d511f475&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNkYxMjhGMTU3OEI0REUxQkE0QTE3M0RDRTI4MTIyQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Q4MTZFRTE0NzM1ODQwODE5RDFBOTlEMkYxOTZBMERBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuqcm7lMP_BBUCKAJDMywXQJuUAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ICr-LBrukNHh7gGAJz03mMH7NergEOEwDvJkhafANT2uTmjcGSnqwdDrRcUwO0wE0plRkiCS_AaPvPOGVJylmhKWkG3opep29bLDm_V5AK7GFXuD2bnVGRA3E&oh=00_AQWjPxyNI3XpWo0gzHXiNvqxV-Q1O0LJoljV-hlhcbh-SA&oe=6B190D75",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1335987615154936",
+      "product_name": "descarga ahora para ver el contenido completo gratis",
+      "product_key": "title:descarga ahora para ver el contenido completo gratis",
+      "category": "vehicle",
+      "advertiser": "Must Watch Free Drama",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1335987615154936",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.dramago.bitedrama.app",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNdps5kDurDpk9D0l0Aug8PyFWCqLBrYZjmWfsKykfL-ybtq2ajF3G-iMH5bKqUB4fPlP3hmGfWUzhfR8jsgj3b-cf3D-V5GkCh75Sx8zjNWg.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=VcucgUPhTgIQ7kNvwH9vEHy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3OTI0ODU4OTIwMzM1NjIsImFzc2V0X2FnZV9kYXlzIjo0OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY2MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=54dc6d43e646e69&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QzIzRjBFQTZGRDc0MDRFQTNBNzMwMjMwRkZFRkM1NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VCMTlDOEIzMEE2MjQ4Rjg5NjNFQURBNkMwQ0Y4NDcwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0sODNtJCvBhUCKAJDMywXQISgQ5WBBiUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3tzsVyeoMW1jOKA8d9p5M3JKAMFkLnWLy_SXeubW4wSd0AxTQmpG3shhModQy2oSPQ1CWvPz2MlF1lK8rhlbiuit0hgiR0RJbjmdQMNhoPT6AgV_3wqj7WYpx4&oh=00_AQVFKXh0rHQYwItX2mcHXKsv8cB8367ULKJkJYEXtGrcWQ&oe=6B19340D",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1866923911407737",
+      "product_name": "disfruta de dramas cortos llenos de romance emoción y giros inesperados",
+      "product_key": "unverified:1866923911407737",
+      "category": "other",
+      "advertiser": "Pulse Mobile",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1866923911407737",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.reelsaga.miniseries.app",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMW2b3kzlS0EosxzTKJAigmOi2B_5bhFfxby7APDSHP1D5ZsaVZSzRC9xVdHWpJUQAp8TWfgnPHyHSThHK7ApgZmR7JArHn2du4_uxF5-zyaQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=q8owI5HNI2MQ7kNvwHGwJNU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2NjkwMTczNDM1MTYwNzEsImFzc2V0X2FnZV9kYXlzIjo1MCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjc4MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6355e1e9abf32054&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84OUJFRDUxQzA3NzA0Q0JEQURDQzZCM0EwMUVBM0E3Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFDN0U0MzkyOTExOTRGOUI4MjkzRDgxMUY4NkFBNkU4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO9sbqoN29CRUCKAJDMywXQIhxl41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyjOHkKFytRLfs5qEuucj4R98qgReQkat3V3wiJS6JU6WvvnTTKEHpgSy9MK4-uFKCncgUQTaiSiFRaNi1A8bNcue_ZsXoyUb6DIQCUG8_WYG2a2wFObAXp8iTU&oh=00_AQVsrntYLq9F20UmaihfN1alZlBt2fWh9Nyu1B_rTo4y-A&oe=6B193559",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1608163328011543",
+      "product_name": "descarga ahora y mira episodios completos gratis",
+      "product_key": "title:descarga ahora y mira episodios completos gratis",
+      "category": "vehicle",
+      "advertiser": "Free Dramas You Can't Miss",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1608163328011543",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tranquiltmt.plotwist",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM61f6I4dTk5sdZKbpfTXohJtkoiBTvK-EKCBR6Ppunj04oUz7E2XxcT2jdUWJvjCYwh8EwKLMNlKQ-Cx2ElIUQgK9QvNBhZxlZC4LbT_3Weg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=vLA5Ldkgg34Q7kNvwGYQNTZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5NjQwNjc3NTM5MDE3MDksImFzc2V0X2FnZV9kYXlzIjo3MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjk2MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ef6b98001e09128&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRDREQTUyNTcyMzg5NUNEMTQ0ODZGNjQyODg1MDlBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzEyNEU1MjJGMUZDNTUxNThBQkJCNTc0OTk2QTAzNDhEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa-rGljtOKDhUCKAJDMywXQI4HCj1wo9cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2oM_sj_WFXz2DKOOT66U6eB_599Uh_umrJHayzGFcdc1FvJy5c4o_-7kRBrEI-A0IacFb038_rUujsLYc21inaJo0PNysKmzi4yz-wnfLLWHVlMOc3LqbQhXpY&oh=00_AQVzqJ77DX1HG4hj4oi54oL67Tr5XKev1bsCBeMblB0v5w&oe=6B194010",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1114090514381144",
+      "product_name": "descarga ahora y mira episodios completos gratis",
+      "product_key": "title:descarga ahora y mira episodios completos gratis",
+      "category": "vehicle",
+      "advertiser": "TitanForge Studio",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1114090514381144",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.vibeflix.miniseries.tv",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM61f6I4dTk5sdZKbpfTXohJtkoiBTvK-EKCBR6Ppunj04oUz7E2XxcT2jdUWJvjCYwh8EwKLMNlKQ-Cx2ElIUQgK9QvNBhZxlZC4LbT_3Weg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=vLA5Ldkgg34Q7kNvwGYQNTZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5NjQwNjc3NTM5MDE3MDksImFzc2V0X2FnZV9kYXlzIjo3MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjk2MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ef6b98001e09128&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRDREQTUyNTcyMzg5NUNEMTQ0ODZGNjQyODg1MDlBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzEyNEU1MjJGMUZDNTUxNThBQkJCNTc0OTk2QTAzNDhEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa-rGljtOKDhUCKAJDMywXQI4HCj1wo9cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-oUhDE4YRfg20Nv1JabBFp9P8GZiXaM5wOyThY2ZUUBdiXA-JYDHaYraeYTChtuZU0Tg6R9trdaEgyLkiCmzhC-9gB844l--SecFVpC9RbEXroBJ4VTBlQpgRU&oh=00_AQXPFA_-Xz8mLYZaACLC4P8WlZ8Fs32K_DyQbcvt9ACaLA&oe=6B194010",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "29497191663245469",
+      "product_name": "tus dramas favoritos te esperan gratis",
+      "product_key": "unverified:29497191663245469",
+      "category": "other",
+      "advertiser": "Cup Box",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29497191663245469",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newreading.goodreels",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNAcEXlR0n7OmlnFARBUc6GlP-VvzTiDeDawz8bH04fO2e6ac11aOUdY4dHyKq3AGMJrzioGFho_loz7vT6HnY6hppRUUgTZvU73c2E1qvc6g.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BEbOqNULXOsQ7kNvwElk0Y2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTEwNzMzMjY0OTYzNDUsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4OTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=18d3a89d9690b763&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84OEM2NTUxOEQ1NTg0OTQ5QUJBODk2OEU2NEJBODZEN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlEMDA5MEE3RDFFRTRCMTZCMDQyMzgyNzM4MTk3MTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACay6f3xjunuBRUCKAJDMywXQJ2Zu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7YSPe1kWbnQTgFdP1G9PbUmSY7PgdOEi8ZxWKPGTdE9lF0xTCaMLmEjJIreVsVnjJLgOfudZ2O6eZDFzMD1En14p6Bj73phW_zzACoyAn_suPkIH_cZR9OqNrE&oh=00_AQVl4YQut0JtAsOOr4jEHSVv0PWFFcNvhUaRuxEoOG-Atg&oe=6B1919CA",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1830914618153067",
+      "product_name": "tus dramas favoritos te esperan gratis",
+      "product_key": "unverified:1830914618153067",
+      "category": "other",
+      "advertiser": "Cup Box",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1830914618153067",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newreading.goodreels",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNAcEXlR0n7OmlnFARBUc6GlP-VvzTiDeDawz8bH04fO2e6ac11aOUdY4dHyKq3AGMJrzioGFho_loz7vT6HnY6hppRUUgTZvU73c2E1qvc6g.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=BEbOqNULXOsQ7kNvwElk0Y2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTEwNzMzMjY0OTYzNDUsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4OTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=18d3a89d9690b763&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84OEM2NTUxOEQ1NTg0OTQ5QUJBODk2OEU2NEJBODZEN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlEMDA5MEE3RDFFRTRCMTZCMDQyMzgyNzM4MTk3MTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACay6f3xjunuBRUCKAJDMywXQJ2Zu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzY5WVVW8QpDLLi12k_N-Vp1zM3GROLNyxxpz5PggtPeZWr3dE2u1gBKFONREPYzCDjrscZT6t1yZ37AzB4D_slmVgMqm95_-IHZJzN2xeflQCFsYnBE3RPxJbU&oh=00_AQV5BMIn5DtKBbRFrjPP_DuKDz8Ina8D5wXiYb5BrzBiwg&oe=6B1919CA",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1428690373670083",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1428690373670083",
+      "category": "other",
+      "advertiser": "Tressy: AI Hairstyle Try On",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1428690373670083",
+      "landing_url": "https://play.google.com/store/apps/details?id=hair.changer.hairstyle.color.ai",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOZ-s-S4m7cd7FMJLu8GnSMwVRRtSmTlFwNTUAtrlC8L1ovbTfCi_qdswvBQKW0Z71x4lmEt-7eVhKX5euipAnpLZY87HOk_5-c0Jufbr29UA.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=N_9iO_jhVEkQ7kNvwFGwN71&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDM2NjEyOTQxMDM0MDMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=477a61e9081a8003&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DRDZBOENGNThCQTI0RUIyQTExNjNGM0I1QkRGNjc0RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQzMDUwQTU2MTJGMDQzOEFCQTA0MzZFM0FBMkRGQTA3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWrePpksCQBRUCKAJDMywXQDs7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-LsfAz4cM4xgKioHs_R78MGzMUQtKqE7CfZRuDdsP92ljQOkIqhLAoJaRQ9cJeGcYMIuCpkSmqIf2DaxFOiwVlmGwGVT3NwPDKGEtvPjPbhWn4IpbfDSu3bwFE&oh=00_AQUyQhn7nX83V0vGgMEl9wrmjdeZVgnmgyeRboMLbM3JXw&oe=6B192416",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "3044362325926858",
+      "product_name": "haz clic para seguir leyendo",
+      "product_key": "unverified:3044362325926858",
+      "category": "other",
+      "advertiser": "Caliente-Romance",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3044362325926858",
+      "landing_url": "https://www.wrgnovel.com/dreame/adlanding/1/1016553728/17441/fb74594/20261111095533882?utm_source=facebook_ads&utm_campaign={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad_id={{ad.id}}&af_ad={{ad.name}}&af_channel={{site_source_name}}&placement={{placement}}&camp_id=120249655568630648&adset_id=120249655569180648&random=MTIwMjQ5NjU1NTY4NjMwNjQ41794807375529986",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/910708721_1146547717745469_2899080016000786241_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6e31IkUC1cQQ7kNvwE1YKYn&_nc_oc=AdoqzeWC8pIW9b1gmy3jmn1agwAzQsKcKFyCwxxJvrks9VsxpCMMP3r5sYbcOQglGKs&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQXeGv-UJDG3DmkJcpMQ5UgE-glj4AGsZ7LFRaiMbtlR6A&oe=6B191A85",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1772201840562802",
+      "product_name": "los colores que usas te hacen lucir menos atractiva",
+      "product_key": "unverified:1772201840562802",
+      "category": "other",
+      "advertiser": "lakilaki.app",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1772201840562802",
+      "landing_url": "https://lakilaki.app/es/color-analysis-v2?angle=save-money",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/902333444_1124608347021573_7626113346207389376_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sxIRdJ9BP_MQ7kNvwEf4j8r&_nc_oc=AdorEL7xCRlB5Rq_PHE_YVuRVWbEgYx2xRs2SL1jaSBQMU9UbRgVnnUjTJfUgSKp_uw&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQX7R6k63gsZjB_uj9nxBiPN3taCsHG2f5zeFGRrqJVhlQ&oe=6B191C65",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "2461326204398162",
+      "product_name": "capsulas de colageno con vitamina c cuidado diario para piel cabello y unas",
+      "product_key": "unverified:2461326204398162",
+      "category": "other",
+      "advertiser": "Oryon",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2461326204398162",
+      "landing_url": "https://tiendaoryon.com/products/capsulas-de-colageno-con-vitamina-c-cuidado-diario-para-piel-cabello-y-unas",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMc32F1NowjUdV9LL6wqKUOfdB6efA46wAb9J8bdFm5yT9LYrL17g-IXcMK0wN1uNyMhdokW7cmL23z2hiFSNvcVLwDej0ZhP_xRLJHfOD5mQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=kdWA-f6cM-kQ7kNvwGD3eyV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1ODE2MDk5OTM3MTcwODcsImFzc2V0X2FnZV9kYXlzIjozOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjc0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=aae153b626518ae8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EREE3NEI5Nzg0REM0MzNFQjc3QzVFRkM1NEIyRTExQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJBODlEQTcyRDkwNjRENDY5RjgzQ0MwRjVFQjQ0MzNCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-lcrd6J3PBRUCKAJDMywXQFKZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-PQo_a0vFK6x9f6uE7hv6qqOwJ04Vd-wsyE79neho1Ug92fEwP6VZwGSw3XCJZ8XvSW7AwTGD5_3F7yjdIIAYI8ntYDqAoaOywtrrzHBr2xzCwWFMu4-QaZBsY&oh=00_AQUv-M7ryEEv9Hyy1yIDAmKjGC5vFHfv28axQedyywQKWw&oe=6B1934F7",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1181894060943349",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1181894060943349",
+      "category": "other",
+      "advertiser": "Amelia Carter",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1181894060943349",
+      "landing_url": "https://secretnovel.me/funnel/book/ceo-plus-size-crush-n1?auth=3&utm_source=FacebookWeb&utm_campaign={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_channel={{placement}}",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/928789050_2256374084939962_5489271440800727015_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6VbF3eujYCsQ7kNvwF0BPgX&_nc_oc=AdqbmEaLtOXSaJCUWUH-8ZWndKSIEL2wT-Lb1Mv24gHePDh349TSTOFpX_ZmD856NQo&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQX1x-nxu3JwfQUe_bZKDIvPGtCqT6JarWkEdUI8gy82hw&oe=6B192FF2",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "4446357235613362",
+      "product_name": "unidentified product",
+      "product_key": "unverified:4446357235613362",
+      "category": "other",
+      "advertiser": "Amelia Carter",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4446357235613362",
+      "landing_url": "https://secretnovel.me/es/funnel/book/ceo-plus-size-crush-n1?auth=3&utm_source=FacebookWeb&utm_campaign={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_channel={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNMTL65teodPYTyoeo4getSZS2gw9FhPe7tH3bwo2f--ogsImDQ8yftRKMGRb3EuzTRIGVoBaZhdOyRIh-mbFr9xRshM_UKIEW3NQnnX6Y4UA.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Da29x-M_pWUQ7kNvwF488oX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NDIwMDM2ODA2OTYyMjgsImFzc2V0X2FnZV9kYXlzIjozOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ea83279a8ffb610a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MkI3QzA5NzZCQTY0RjU0OUY4RDJFOThGM0IwQUFGMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M5N0U2NjE3MzIxMzQ1REU5MTY0Q0UwRTE4QzYzODJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbI3tzhmNnqBRUCKAJDMywXQEaEOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwCZ3EzSNeXcomCM_jkh23VimyawWpXGCXgnQWRVKq8NysCbwu4_qWy0V2jwqyce5-DHSuYxkOtgHChju1Z3Pn-CwvrRund-YxZMp4RnWSP-i434oF5-cwQjm8Y&oh=00_AQXNJLXVPaxlwRwL3rVyJcaf4_6fQNbBrtss4AoMXf2jUA&oe=6B19394D",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "29159771323724088",
+      "product_name": "qué pasa después haz clic aquí para seguir leyendo",
+      "product_key": "unverified:29159771323724088",
+      "category": "other",
+      "advertiser": "NovelSecrets",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29159771323724088",
+      "landing_url": "https://okncloud.com/market/buenovela/3?lpid=55483&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/939605342_1689575002840393_4531907424757521416_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XUeQUH1xXcgQ7kNvwEDf6Kk&_nc_oc=Adq6vCdaGDrGeg7nomWWovAgoYfO-FsFftTOcAA_nevEXfjENw-a0hW_eIuCAEB4BoM&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQWdaVa4mZVVMbL6Y0KEfbA7QXOL8D7f1WhNezNDQX6LMg&oe=6B1924EA",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "30457717143817570",
+      "product_name": "qué pasa después haz clic aquí para seguir leyendo",
+      "product_key": "unverified:30457717143817570",
+      "category": "other",
+      "advertiser": "Steamy Reads",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=30457717143817570",
+      "landing_url": "https://www.cotopnlt.com/market/buenovela/3?lpid=80755&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN8AmCQxqKTKq5dUSqktHxt0nEomFXywafYGVk9zYmBU5V0AZ1KDM7okGjmJnxeFb4FOrkjBYam82iFRq7QCGNQvqHY_6aPhfk0CmGafaRFAQ.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Kbry3oTypCwQ7kNvwFLEYBC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MDU2NTcxNTExNjU4NDAsImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjQ5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cc6b572eeed7a3de&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DOTg0M0RGNkQyNzQ0NThEQkQ0OEJGNTlBMUI5OUJFRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU0MkRCOTdFMEJCQzRERjI4NzAxMjZCNDgwQUUyNzhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACag1tSJqNKHBhUCKAJDMywXQG85mZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzkUtVEpZQ6QvEhGojgmNpyA6YfwpITFAQhUt0voOyDyh5LDHsPDvGNn_8koIByX09eGb1r96cmkeAQnoUlwbhdZHFQLkGa-05Myrs91rhIEDSL-Jec7FL_U88A&oh=00_AQXXz4H-dAwK3LRd0m26P4nx2sh9OuT9To-RkRixnxGCpg&oe=6B192D39",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "2346083746237708",
+      "product_name": "qué pasa después haz clic aquí para seguir leyendo",
+      "product_key": "unverified:2346083746237708",
+      "category": "other",
+      "advertiser": "Historias de amor4",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2346083746237708",
+      "landing_url": "https://www.cotopnlt.com/market/buenovela/3?lpid=80349&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP7DggsWlASWW74-AWpTM5ijZSF8Qu4s2cXXsnDbKkWGsLJTFNUl-46wESlVWPZrqMxWvROlk5_eCca2bF9Be23y7IKV4mo94aIt4MOV75VnA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=3h9Vz2sokTUQ7kNvwEQP5Td&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQxNDI2MDI1NjU4NzUxNjAsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjY2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ad1c256928d90e26&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yMDk1QzlFQTY3NUI0MERFODdBNzQ2QTM0MUE3QzYwOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzgwNjdGNUY4QUM3RTRBN0RCNTc1MzRBM0EzM0E1NTFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw15OmmuvbDhUCKAJDMywXQHCszMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6Z-0oWKEsFzQh1UX6bWUnPs0pUW95eivtg7Tr-tuo3fsVBQW3Sg3OwvzRM2Zqa1WT3PwPqcHoXczOeveMOZd2McOnLtjIeeWRHIo8_Crj3On34870jMCyYCnPg&oh=00_AQX7dBjL1GONVnrF9qB-qYQQD2Je8_2-JirTaqW69219VA&oe=6B19244B",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "989615040496009",
+      "product_name": "lee la versión completa",
+      "product_key": "unverified:989615040496009",
+      "category": "other",
+      "advertiser": "Forbidden Pages",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=989615040496009",
+      "landing_url": "https://huazxc.com/market/goodnovel/1?lpid=73770&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMkx_PnHbCOLuVqe_36AdoX0UWV7AX1ADPs9MeDjEV6Oo1Xro5dfqwWjAC485LVeClqbG1jy28gVe_yBxZex_jVhWzztX2rriCSdQi8sz25Cg.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=nDtLuBZy8QUQ7kNvwF1df3c&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMDg3NDc4MjUxMjI5NTUsImFzc2V0X2FnZV9kYXlzIjoxNywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ffae6bc792f7c93&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yQTRBODFGOTdBNkY0RDUzOTE5MjdCMTRDRTEyMERBM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhENUNCMEQzOUQ4QzQ5NzBBRUUxN0Y5RkVGQjVDNjBEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWupiEz5n4AxUCKAJDMywXQGNgAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw6sKOGmnVOWjTMWNWhpOHqHrotxG10d5Ypt-l40_tomWuhq7dHCsWoyOgW-R1EhFkK4iyP7h45tXaXpS0OdulJRO0PCVwxk-NS5cZEIpUS8_1QHKnoZEvcI38o&oh=00_AQXp4GNrif5hPzgXJ0GKcJBrQGqxgNjASM9YPOffitW9aA&oe=6B192A78",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1119278087594470",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1119278087594470",
+      "category": "other",
+      "advertiser": "Zoe Jenkins",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1119278087594470",
+      "landing_url": "https://secretnovel.me/es/funnel/book/one-night-stand-new?auth=3&utm_source=FacebookWeb&utm_campaign={{campaign.name}}&af_c_id={{campaign.id}}&af_adset={{adset.name}}&af_adset_id={{adset.id}}&af_ad={{ad.name}}&af_ad_id={{ad.id}}&af_channel={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPh4JkXxPj9d5s-ApcEp-g_SoCJs7zm1zVZTAaLvvbafAc_TOUYvk5GwpJYPQ5C0kPak3XONmLkoBNR5Sf6K1Tv862o3tC8xfruKp6Iw0MpqQ.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Xr3cJmDAkUgQ7kNvwGqm7oI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTM4MTY5OTU3NzI0NTEsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6c6f7b3cd4a135e8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMTE0RUFDRUQ0OEU0RTU0ODFDN0M1Q0Q1ODUyNjk1RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0YyMEUxNUI3ODc0MDQzMDY5NEU2NTlGNzdEQjhDMEYwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbG4Jf4rILLBhUCKAJDMywXQExAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-DQNfzxABRGYvegkiDxKLVU_sBPYvUw5hdqgj3r4eyuPpSkohpD_Px3rjoqjEPwDRS5HqtljeawX-OxfIIVRwc19TtQ2UJZ4hXd2TL_PFL7oGF5rJXuggrZ4kc&oh=00_AQWbA3DEAJAmRuptIz_145GKMUDzCAjCz-hrCdPnRN_LTg&oe=6B193AF2",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1405198494714482",
+      "product_name": "origin labs serum para el cabello",
+      "product_key": "sku:origin labs serum para cabello",
+      "category": "beauty",
+      "advertiser": "Origin Hair Labs",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1405198494714482",
+      "landing_url": "https://originhairlabs.com/products/origin-labs™-serum-para-el-cabello",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP5MWPfQT2wMx4S1aFzH3ru6BuKLRlFv-FrQ9oWsZ6uxGLmdxnFAazvvOhHUmsMAKt5IFkuCdJJPFNisFCTyiA3Feiq7yUbArTWJiJ2XXlxNw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=1VcFTT6hv74Q7kNvwE8y7vy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwOTgxMTYxNzMwMzUyMTgsImFzc2V0X2FnZV9kYXlzIjoyOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEwNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=71142be2339744de&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTZBMUE2Qzc2Q0M0OTJDODg1NEM2MDY3NDA2ODcwQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0ZCNzUwQjM0M0UwMzRDRTFBQkNFNDY4ODI5MUVDMkRBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak29OG467zAxUCKAJDMywXQFoIgxJul40YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UywXvRSkilgx_Z2QMdzsxWfnhGaQXPDwry9QSe7gts_4NxUY1yhly4Oi27xKjO8SWQk_HFRn4LK0NAVkN6h5nNjpcF4cHo1jw4ONYANg_lZF19uNuXIRXgAXyz8&oh=00_AQXwPhjOG2BTnAc4BFukKIcO32Murd8cyqiV6TH2TcmZ9A&oe=6B193E84",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1944428416919064",
+      "product_name": "qué pasa después haz clic aquí para seguir leyendo",
+      "product_key": "unverified:1944428416919064",
+      "category": "other",
+      "advertiser": "Steamy Reads",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1944428416919064",
+      "landing_url": "https://www.cotopnlt.com/market/buenovela/3?lpid=80755&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPcw3ZEnnmNGNblGou38-IB3CHxByEOjWK_vh6o7agFmg55vRZU82N3mKK8pywyoajWx8A6-at0EleT3cpDpS2Wr-Eq6zA_Ie22OwXav-KTuA.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=v1YdGUwQWcAQ7kNvwEZ_COH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MjcxNjEwODU5ODY2MTEsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=fd0c897a60fb3ea9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xN0QxNEE3MzI4ODE0RkU2ODQyOTQyQjEzRTFGRUI0RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU1Q0IwOEVFNDJDQTQ1OURBMTQ4RDRBNzQ2RjI5MTgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmnNzgvLy2BRUCKAJDMywXQGwO6XjU_fQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-eV99zX-UsRsTllUk23zpcrs6SsUQvsNaU6bvEQW3BLjhE9-_xcc-eAe7L-fkYNh1sTNjJhrt7aSLy-cWo1JSAzMxovljdy75D6pe5JPsMzD8zSKvElb4aaKpU&oh=00_AQX5GmxZP5nE5ytfGCzvPdE7PcFxeSuTXZ6_E1fYuwU4MQ&oe=6B191121",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1683409687163384",
+      "product_name": "divorcio mientras estoy embarazada bien firmemos",
+      "product_key": "title:divorcio mientras estoy embarazada bien firmemos",
+      "category": "toys",
+      "advertiser": "Velvet Midnight Reads",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1683409687163384",
+      "landing_url": "https://dynamic.lightreader.com/noah-ssg/wn/766754101/37325515208142005+1+3+facebook?xed=469204711872929&utm_source={{campaign.name}}&utm_campaign={{campaign.id}}&utm_adset={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}&sitesource={{site_source_name}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP3AekKuW2awk7NdAFGm4QRq7r3w3j3uCEOTx5YVyo1fOI664KP2EKafVyNS52QMSBt1HIQuLMp3y87jzntH7umrg046erRtXXVNBrHnnP_ew.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=2VcnjLvnUiwQ7kNvwEeWDlQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNDczMDYwMDQ0NDc4ODgsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e60b05c846d98433&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NEE4OTE4Qzc2NkE0NjZCQjQzQzFBM0M0MkMxMDkwNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzgyRTA2NTVCOTA2RTRCQUFBMkVGNUEzQ0I4NUZEMzFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACagisDt_92JBBUCKAJDMywXQC3dsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ooQQqKVVmNeEtBLzUCZkYoD_oB_htK-laVLbnpVliNgh6GnZUSM080HiCa6dHjMpYGclS1mtQu3rBgH5V42WIl8zps6H5sR3FtkkRG4rbzll61XtTz9z9vHmU&oh=00_AQUFB6K59viMG0kF_Rv-9QpG99X0pHcwjBzXLfPi_DpEzw&oe=6B191E04",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1449812083904512",
+      "product_name": "los colores que usas te hacen lucir menos atractiva",
+      "product_key": "unverified:1449812083904512",
+      "category": "other",
+      "advertiser": "lakilaki.app",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1449812083904512",
+      "landing_url": "https://lakilaki.app/es/color-analysis-v2?angle=save-money",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN63esHbVoMOYogvEwDY8cw-UIrDDeSZB0NCewY1KpOjPces1SvkxQ-c_YWGSC2ezsYColHxA1TAB_6globPjnHRnDfpfXhvGk.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=gY_JHAdYoAQQ7kNvwHDikye&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzE1NzkyODYzMjYxMzY0LCJhc3NldF9hZ2VfZGF5cyI6MjIsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzr06EwVHeXzo2i1s3QSs_C49SMi5pj90K_M55YU7QIEyHhUvQP86fNoILIID_lQq-mVGHPiQEcrSnQ61X_HgZd9yUX2cHWQQoos4db8tQfMyJyb1F0THkCSceM&oh=00_AQUk-Iwus38-JA_DxYM00HWtYZr1vdCHL3ocKlvw4jSSvw&oe=6B190F68",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "2632830927190858",
+      "product_name": "los colores que usas te hacen lucir menos atractiva",
+      "product_key": "unverified:2632830927190858",
+      "category": "other",
+      "advertiser": "lakilaki.app",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2632830927190858",
+      "landing_url": "https://lakilaki.app/es/color-analysis-v2?angle=save-money",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPQgTP3pIq3_x415ZVHto3Ab2hmtYOq1XAQ6Px-v7NIcX4KShf_xgr84Boq-1PsKIJULCJWFF0JSVDfTPLy_U8VRcQsauk4ciwLqTzEEBJXPg.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=yphLOWF_m14Q7kNvwEIYyT8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NTU1OTEzNzg4NTAxMzcsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=fbc61440b1e27e5e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OEI4RTgwMjMzQkM0OEM5OEU4OTNFODFEMTlGNUYxQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMzNTI2NkIyM0EwNTQ1Rjg4QzQ2RURFQkZGRUM3OENCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACayxY6I76yeBhUCKAJDMywXQC_dsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwqeb28dZf-wGBKsP7oAlQrCo7u2KCU2Yi5s8idh31xirLQe4l0Dun7te_0kpOcBEbCIqabDmlgB5JOF_L6JKw-xCshYm6fwuCZ4vPUVv4cJr9S3x9g4gTm4JPg&oh=00_AQXhkuXDzwvvJMl3akaPCoR_MkkQXcJU5uwZDghzzR_CHg&oe=6B190BF1",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "2231243074466796",
+      "product_name": "invocando a mujeres de otro mundo que desean escapar de sus vidas",
+      "product_key": "unverified:2231243074466796",
+      "category": "other",
+      "advertiser": "Hedonist Empire",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2231243074466796",
+      "landing_url": "https://dynamic.lightreader.com/noah-ssg/wn/766754101/37445331200298705+1+5+facebook?xed=469204711872929&utm_source={{campaign.name}}&utm_campaign={{campaign.id}}&utm_adset={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}&sitesource={{site_source_name}}",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/928224557_2084598462253508_8441121693961145567_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=60a6jPsP7QYQ7kNvwFLhTF7&_nc_oc=AdrxwSneY_4hDfHLHBc49g4wu9kueqnm2cBS8lSD8eHIQlnMBjEPmmAJkwmmxCyTcig&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQWuDLvsdSy1Gcs4HAEiBQSrGFIz-cZUrLI5vrrqhRNNLw&oe=6B1910D8",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1138137435794525",
+      "product_name": "invocando a mujeres de otro mundo que desean escapar de sus vidas",
+      "product_key": "unverified:1138137435794525",
+      "category": "other",
+      "advertiser": "Hedonist Empire",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1138137435794525",
+      "landing_url": "https://dynamic.lightreader.com/noah-ssg/wn/766754101/37445331200298705+1+5+facebook?xed=469204711872929&utm_source={{campaign.name}}&utm_campaign={{campaign.id}}&utm_adset={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}&sitesource={{site_source_name}}",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/926660485_1801003351124036_8582181527331708433_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zixx8lPpe24Q7kNvwG8NZUH&_nc_oc=Adpej9KuNzFYNQRXDeMCBXX_Coo4enuvOuRo-pqRy51ZmVxq6usXrFE_B2i_wINan94&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_ss=79389&oh=00_AQUD5Z718X-MBNkgqZ23aE-SHcS8bmSN2DyL5I5Lf-G3SQ&oe=6B193F1A",
+      "video_url": null,
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
+    {
+      "ad_id": "1690713306097503",
+      "product_name": "qué pasa después haz clic aquí para seguir leyendo",
+      "product_key": "unverified:1690713306097503",
+      "category": "other",
+      "advertiser": "NovelSecrets",
+      "source_country": "AE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1690713306097503",
+      "landing_url": "https://okncloud.com/market/buenovela/3?lpid=55483&utm_campaign={{campaign.name}}&utm_content={{campaign.id}}&adset_name={{adset.name}}&adset_id={{adset.id}}&ad_id={{ad.id}}&ad_name={{ad.name}}&placement={{placement}}",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMCFjH_p0W9B2vfrFl1gCYhCmD3Fa_KZjpnsbr2VztflVI5CW8MR89UA0wMkryhB4rQUiEjtU2LWE-dSkzDJgPtUEa-atWYX58ovblzMx2NAw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=hZhuB6kQ8PUQ7kNvwFgX6K-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0OTMwMTA4MjI3NTg3MjIsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=dcd2d79e32d5de46&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QzNERTA4MTJDREE0MjNDQUM0RkJCNjk1RUUxMThDQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY4QTE0QTVGRDQxMDRFNEZBMDRBQjZCQzk0RDEzNUVCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEheS71fimBRUCKAJDMywXQCy7ZFocrAgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=o6JQxyAgG_J9y69ImbZ8RA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxmJnq4ieYjm6k5BIjXWvK7JXzKZ6AhwKF6yNM-Qi_rNKzq-IJ4A6XlXAA5S6jJmwzHZaOMA2co8qv8jt8Twh9ZoaBYr05AL57ngfiP9dtKKvwnMtiRfRFXBIys&oh=00_AQVh7k-56UqtQED2z8-CLfAlJ8cOuMxWvr_NOV0CnUPp6Q&oe=6B1923E1",
+      "first_seen": "2026-12-04T23:58:32.174441+00:00",
+      "last_seen": "2026-12-04T23:58:32.174441+00:00",
+      "active_checked_at": "2026-12-04T23:58:32.174441+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AE"
+      ]
+    },
     {
       "ad_id": "3520918301539978",
       "product_name": "24l adventure pack",
