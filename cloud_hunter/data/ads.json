@@ -1,6 +1,1089 @@
 {
-  "updated_at": "2026-12-04T23:58:32.174441+00:00",
+  "updated_at": "2026-12-05T07:30:57.543931+00:00",
   "ads": [
+    {
+      "ad_id": "940939855283285",
+      "product_name": "source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
+      "product_key": "title:source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
+      "category": "home",
+      "advertiser": "Alibaba.com",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=940939855283285",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&cid=201951502",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/370512221_295365286473074_2992959757015402289_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5xvsOhV6H5QQ7kNvwGFyNKg&_nc_oc=AdrwClLlsWMmYahzRci5hNsQsjd4TdA4otierkSsv4ZCkH_8hYyplpbeTXU3HmfaDyI&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQXRDC8dkdJs_VsDEE97OvnYg7mKAaJ4IoPtMm2ww0mtEQ&oe=6B19AC0D",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1758343941863074",
+      "product_name": "shop smarter not harder download the alibaba b2b app to access millions of products connect wit",
+      "product_key": "unverified:1758343941863074",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1758343941863074",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/723600091_1532537868523879_1583965932166288610_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=x3kSQAWGoQwQ7kNvwFb2lFq&_nc_oc=AdpibCKX6WU2TCznk2FLq9CO_E0kpgQY2bw1hHBAy5DvMcWXDYYMQ658HAfqcn4Sz_o&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQXylpijS1F-vPFwlF-TLpnGbAdYare57DvwfBpZ16MZYA&oe=6B198ACC",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1669324368138439",
+      "product_name": "download the discovery bank app",
+      "product_key": "unverified:1669324368138439",
+      "category": "other",
+      "advertiser": "Discovery South Africa",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1669324368138439",
+      "landing_url": "http://play.google.com/store/apps/details?id=bank.discovery.banking.production.release",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/848995702_1768879290897547_9044174492217385032_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=17Z7mMQiR9UQ7kNvwFUN9Pk&_nc_oc=AdrNjhi4dmiMpMn9VrTHRY72k2adJObaBi5Qbbw6FwzH-uWFjEb0gPB7wNreSeVX3cU&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQXZwN6iphdK1uZA4YBBE6qdpNgjw8FflI7gZ379uBkfNQ&oe=6B1978EB",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1515080016691323",
+      "product_name": "shop smarter with the alibaba b2b app access millions of products connect with global suppliers a",
+      "product_key": "unverified:1515080016691323",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1515080016691323",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/638597990_2204281410378866_3739762390262953594_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6JbJu1nBPbEQ7kNvwFGNKAn&_nc_oc=AdoLedmeOmzecbd4IYBfYIcAWVik7Quf3SWAB3ssV80CjRByBfm1MUYTiaJZbFgV9P0&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQX3uALmRilOfsmBPmEeXINBz8CUiYDlODLKI3rVAARBow&oe=6B19771D",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1123153604047695",
+      "product_name": "care that travels to you",
+      "product_key": "unverified:1123153604047695",
+      "category": "vehicle",
+      "advertiser": "Gates Foundation",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1123153604047695",
+      "landing_url": "https://www.gatesfoundation.org/ideas/articles/ai-ultrasound-pocus-kenya?utm_source=facebook&utm_medium=paid&utm_campaign=pohp&utm_content=kenya-pohp_pocus&utm_term=iy_pro",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPgDQ1pozuoqJ-KfcmyzMhDVXoPix-MRXUXR-6M-klYP5skBuR1tOmxvi0yx4AhJtXrCay8wUwcI-DX0fuTD4E3nqIFJtAmiXnEZchjNrqRwA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=00fMOj4BNCYQ7kNvwEK9_ux&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNzEzMzc3NTIxNzIyMzAsImFzc2V0X2FnZV9kYXlzIjo1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cc4c465cb240ad09&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81QURCRkE2REQ4QzU0RDVBOUQ2M0Q5OTI5RDkzNUFGQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxMDNDODk4MTUwMDRBNjc5RDE3QUI4NDAzQUI5MTZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaM27iiiJjnAxUCKAJDMywXQD4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzQIN6XXIBaPO1IlJ2c7ziyCIlyXHp180hnaMDkbyEcKWE-VsK5cEshaiPPrkYLXWbncvK0cBGNqkD2RKX2QJGskU1Zqob3B5N1r2J5IUbeUJHx8EhZBtklQrSM&oh=00_AQUSz8MhG60ow3VV1Gb0Cs4CqdTICsZeWTH1lYcnfBG7NA&oe=6B198667",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1629531362197684",
+      "product_name": "care that travels to you",
+      "product_key": "unverified:1629531362197684",
+      "category": "vehicle",
+      "advertiser": "Gates Foundation",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1629531362197684",
+      "landing_url": "https://www.gatesfoundation.org/ideas/articles/ai-ultrasound-pocus-kenya?utm_source=facebook&utm_medium=paid&utm_campaign=pohp&utm_content=kenya-pohp_pocus&utm_term=cdh_pro",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPgDQ1pozuoqJ-KfcmyzMhDVXoPix-MRXUXR-6M-klYP5skBuR1tOmxvi0yx4AhJtXrCay8wUwcI-DX0fuTD4E3nqIFJtAmiXnEZchjNrqRwA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=00fMOj4BNCYQ7kNvwEK9_ux&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNzEzMzc3NTIxNzIyMzAsImFzc2V0X2FnZV9kYXlzIjo1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cc4c465cb240ad09&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81QURCRkE2REQ4QzU0RDVBOUQ2M0Q5OTI5RDkzNUFGQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYxMDNDODk4MTUwMDRBNjc5RDE3QUI4NDAzQUI5MTZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaM27iiiJjnAxUCKAJDMywXQD4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2GyEsdCHJvg96Q3LToE6BAfkksrf-XFraxj-osS7TcDh182pWA1JBWs-u8QqULwa54w0mAIfvUBw_Mi4GmySlhpxd19ryPq-AC1LJjWBFNiTqxyiq7zsh0fP6g&oh=00_AQVH8V7izsTWPH4aZA0vTnyCNGWzX7bNTNgp5XvZQWHHYQ&oe=6B198667",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "956177785330658",
+      "product_name": "caption this 1 day old otter pup sleeping on mama",
+      "product_key": "unverified:956177785330658",
+      "category": "other",
+      "advertiser": "Sun Gazing",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=956177785330658",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/v/t42.1790-2/10000000_289596022736493_5194184751188218283_n.?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=uGU8PUK-QxUQ7kNvwF39xpi&_nc_oc=Adp7VDX9PFcBFDNADDEe8ES1P05sl_lPJWM_zoduu9_eIa6CKjECTQvHdvX-gUx6PlI&_nc_zt=28&_nc_ht=video-sjc6-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQWRYZKNeAZv2kFSdYN4Jd0sTlWaGvYZaGlIxBESvkJBOw&oe=6B197D0F",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1119460894134710",
+      "product_name": "hours away from a scan",
+      "product_key": "unverified:1119460894134710",
+      "category": "other",
+      "advertiser": "Gates Foundation",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1119460894134710",
+      "landing_url": "https://www.gatesfoundation.org/ideas/articles/ai-ultrasound-pocus-kenya?utm_source=facebook&utm_medium=paid&utm_campaign=pohp&utm_content=kenya-pohp_pocus&utm_term=iy_pro",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMHuBfHHnVhD1bL5fyvv6ehGTMEwH0DAtK3j4HrkBHnTpHW0ISlPBmAKmKnqB0RoWxFhY4hbVJhI_xDr9lb6UXV3PqvGUPbDWKTSn8gwkMM1w.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=-FwkIdwKElQQ7kNvwGMGcnP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NjY5OTI5ODgxMTUzMjcsImFzc2V0X2FnZV9kYXlzIjo1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4c5d7886ca1b8728&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QzRDRTFBODYwRDQ0QTc3ODc1RjIwMUNDQjNGNDE4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA0QTZFQjhGMDYxOTQyNUNBMzNFRkQ3NUY1OEU1MDBEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-xbLO4Yf2BRUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U87ap6QFModjfYiTPmtzvcNno4ggpIw3s5_ug3dW7KwG8AErrRjBm9NdT7q9LvM33AwGtUpsgu_9VvSd4b0hUbTY-L2xQk96D8NER9-xqXgbMhE-HvIwz7lDR2w&oh=00_AQWdEBqSkr6rB-kbYgIrSpzzjzN9hfmvwJKJGrYuLLmY8Q&oe=6B198FDD",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1104983708790911",
+      "product_name": "hours away from a scan",
+      "product_key": "unverified:1104983708790911",
+      "category": "other",
+      "advertiser": "Gates Foundation",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1104983708790911",
+      "landing_url": "https://www.gatesfoundation.org/ideas/articles/ai-ultrasound-pocus-kenya?utm_source=facebook&utm_medium=paid&utm_campaign=pohp&utm_content=kenya-pohp_pocus&utm_term=cdh_pro",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMHuBfHHnVhD1bL5fyvv6ehGTMEwH0DAtK3j4HrkBHnTpHW0ISlPBmAKmKnqB0RoWxFhY4hbVJhI_xDr9lb6UXV3PqvGUPbDWKTSn8gwkMM1w.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=-FwkIdwKElQQ7kNvwGMGcnP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NjY5OTI5ODgxMTUzMjcsImFzc2V0X2FnZV9kYXlzIjo1OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4c5d7886ca1b8728&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QzRDRTFBODYwRDQ0QTc3ODc1RjIwMUNDQjNGNDE4Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA0QTZFQjhGMDYxOTQyNUNBMzNFRkQ3NUY1OEU1MDBEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-xbLO4Yf2BRUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U817WgHk8HX9-xP9eUFuUQb5LTn5mB7q0anjR1v7r2S8h55XM775ZjICglQY3FzLlOBWWFIChmzNxjj2pkWkEfXoEr-M4XrFzHC9khukHzMtP0sn_wv7DSV8Tdo&oh=00_AQV6706mGqIWJIzXJxYiINBXsbZ8V_kAvYJF2BNinzW7KA&oe=6B198FDD",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "3130137273837056",
+      "product_name": "voices in blood health is a series of honest conversations with the doctors nurses researchers and",
+      "product_key": "title:voices in blood health is a series of honest conversations with the doctors nurses researchers and",
+      "category": "wellness",
+      "advertiser": "World Anemia Awareness",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3130137273837056",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQOELx0dnCZoiiDLXuv5o2wbaW_4r9euBdCaYgGkOiV2BWeXJZMUfPBXSj606rPKTif3klXP6V2FxRAbJ2myqS-I3leuZ6pS84Hz2GhRLA.mp4?_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=4XFDIHehSDgQ7kNvwG-2eDi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzkyMTM3MTY2MjM4MTU1MywiYXNzZXRfYWdlX2RheXMiOjE2OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux368FT_X8YuivvDeHcdyC4gcTcDhaCkICVgGmvLiT-fKMnsnfsRp7eJshagp5cgxiqd8j47_N2Yw1guhTTHm7SCiZ4465CWrEItyjl_iCx7c8xWkQm0bqznYMk&oh=00_AQXKolQ0wbBdf1l0AZnbBIzOZ3O8507DzEllDzafQsWuyQ&oe=6B1980B6",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1835938797612524",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1835938797612524",
+      "category": "other",
+      "advertiser": "iHerb",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1835938797612524",
+      "landing_url": "https://www.iherb.com/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMtCm4ppgDJqN8EOfFM8QhHs14fwX306gnWnDpxEhAN5yQnWMHgjdJ-I5O2RuMu8YXlJm25ADzDJAnrqTL9Qa_v1LyTrK1ugyk0uY-UlffXZQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=5nCOWqdsCfAQ7kNvwGcFvQX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODAxOTY5MDI5MjcxMzAsImFzc2V0X2FnZV9kYXlzIjo1MDgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce9d434abc8a384e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RTQ0NUM3NkJCNjUyOEQwRjU5MUY1Qjg2MjU3MTNBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNDhDNEE3QzNEQjRFNjBDMDcyRDI3Q0ZBNkNFMUE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07LvAjMWpBhUCKAJDMywXQCXwIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7l6DQACfwWfskmQja9JbJjwOFwaZihXo3p43tL3eUlFQAr2PGG8L0Afx_oUfb7SaGHv-3PMtLHrumY1xGSyKj6q_57k6-r8CExwcxrxHdRktzJ7ur6kSGmnuzM&oh=00_AQVeUjz4wrVXTL8yVkT53USgsk4QUK0zLgSlPNMM0DqphA&oe=6B197A92",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "2039608263367277",
+      "product_name": "unidentified product",
+      "product_key": "unverified:2039608263367277",
+      "category": "other",
+      "advertiser": "iHerb",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2039608263367277",
+      "landing_url": "https://www.iherb.com/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMtCm4ppgDJqN8EOfFM8QhHs14fwX306gnWnDpxEhAN5yQnWMHgjdJ-I5O2RuMu8YXlJm25ADzDJAnrqTL9Qa_v1LyTrK1ugyk0uY-UlffXZQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=5nCOWqdsCfAQ7kNvwGcFvQX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODAxOTY5MDI5MjcxMzAsImFzc2V0X2FnZV9kYXlzIjo1MDgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce9d434abc8a384e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RTQ0NUM3NkJCNjUyOEQwRjU5MUY1Qjg2MjU3MTNBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNDhDNEE3QzNEQjRFNjBDMDcyRDI3Q0ZBNkNFMUE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07LvAjMWpBhUCKAJDMywXQCXwIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0uJEwNI6MoaMY-0pxW4GXTa-9Pdkc8kfJetDQly-ji2vb5Kxe2gC66Jy05BcnIBHFH_HcxP4x-BEpS_LNLTu7Xqtj_N-0Ai09nkfrhiyxXaSpNJgQ_QfYJTgd8&oh=00_AQVF0saRuru857Ak05Dta0AIWFxgmVydN25U7gD9IGZMjw&oe=6B197A92",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "2120942541857305",
+      "product_name": "shamila s skin is falling off help her",
+      "product_key": "unverified:2120942541857305",
+      "category": "other",
+      "advertiser": "Jesus Daily",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2120942541857305",
+      "landing_url": "https://donate.nobabyblisters.org/please-help-save-baby-shamila-ultraswift-regular-5-gif/",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM5iTr2YY8c9BqlI6Xe9e0fewHD4riR9xLrt-yfG019q8YMuzGpSyslnmo5i5q0-eoLfmtozF-AckxWrmWbShufFpTutsznZNqQ9FrXWIpsyA.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=y1M7KB4ZmdEQ7kNvwGvEeNy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMDYyNDk3OTE5MTYyNjMsImFzc2V0X2FnZV9kYXlzIjo2NCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjYzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2429da31ff9d2ba1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80MTAyMzdEQzE4Rjk0OUY3QUMwRUVCNzE0NTA3MUMzNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc4MDlDRTVGRkY0QzQ3RDVBMDM5NUFFMkUxN0NCNzBGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbOo4qem4j3AxUCKAJDMywXQE_u2RaHKwIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8NgpZTvBzTVLgLcH1YpFOvqCy48wj9tMhJX63RoBg0XJYSyFHyyF_T0h-AhZQnW7llAJZ_Yj6wNs1tAZpxKQJkFXr339NX1fHRS9Tnd90EuF0djaFAyS1bvqao&oh=00_AQU7XgEZKoV14rpGNLd8n0NSn8hnHE9L1Upj-QwUgw9INQ&oe=6B1992C6",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "4447544892227702",
+      "product_name": "shamila s skin is falling off help her",
+      "product_key": "unverified:4447544892227702",
+      "category": "other",
+      "advertiser": "Jesus Daily",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4447544892227702",
+      "landing_url": "https://donate.nobabyblisters.org/please-help-save-baby-shamila-ultraswift-regular-5-gif/",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM2dbJh8w0N9RXUO8hGDlH5-NPH2hfAHZ_GNcoQBGZPMWInulhuFCXCMOdFuMoOopjfyVhEZIaSbRCL2F6yr1HkcqMtw8QtX-b94ZxvKKKu2A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=cMAx61mKNLkQ7kNvwEPYea8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1OTc0NTA3NjUxNzkzNTgsImFzc2V0X2FnZV9kYXlzIjo4NSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjc0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=dab8fdf66512ad68&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yQTRBQUQ5M0RGQTFCRDI1NEI1RUE2QjY1ODBCRjI5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFNDY3OTEzRDU5ODA3N0NCOTExMkEwM0Q2MTM4REFGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa857zW77fWBRUCKAJDMywXQFKd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3fnEBJ5-Y4-0DHWt2Sav7VGCelPNqfx_hQpzSBu1VmwaYhNjEV-FExSbqkdQp0cfR13u7JU-i-N99204O9vWb_6k7OWL4etOBINDzxq0ORGNStWPqB22OfPmA8&oh=00_AQWdh7GVpKm70FKcpk1sDCnDeiwEcTvnZxHt9h3rfNE76Q&oe=6B197A83",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1139362785259643",
+      "product_name": "get ready to battle",
+      "product_key": "unverified:1139362785259643",
+      "category": "other",
+      "advertiser": "Monster Legends Community",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1139362785259643",
+      "landing_url": "http://play.google.com/store/apps/details?id=es.socialpoint.MonsterLegends",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPzHkFra5SweuipVQAYflPj5AubiEAoUj6jl7ayWKzrLc7-7IKVs9DoGJg4uApgybxcquEocKRz_PfXBuEqPA1GEQRThpaO2J20t6lFok2bQw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=yoRUhrEYQUkQ7kNvwHdHde_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMzI5Nzc0MzgzNzcxODgsImFzc2V0X2FnZV9kYXlzIjo1MzMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cf7aa8f4eecf9379&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NTRFMUUzNERGNzQ2NTU1Qzk3NTJEM0RCQzUyNjU4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dDamxUeDc1R1NGbUtaa0NBSzZTVmk4dTRnMDhidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIk9jj3diwBBUCKAJDMywXQD4Yk3S8an8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxV0Bu8oHh3QA5RCjM87pWOBTaCx7qoVsjYCDGq4mUZBTgThejTK4MHqB1bghyCRqP3QXkgh6yrbg4uaOTcoIRMyQWNw-lnsc6Lr_EnjRZfilW4jyOugyIq5cO4&oh=00_AQXPgIVf_wXO9j60pnVziIThAl5vrdg6bIAEDP3Um7iNhQ&oe=6B197F51",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1651194329698010",
+      "product_name": "continue watch",
+      "product_key": "unverified:1651194329698010",
+      "category": "other",
+      "advertiser": "Hayden Arthurocl",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1651194329698010",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.drama.streaming.video.watch.app",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMIL4YC-dvnOS0CTJ7bZ_gldaovjiWqVyrZotBoa5i5NVGTSrhRDWWue7OIUkQwCZ55rrROHETe_ch-RtFfwKCYCRmKdwAmOeRm_-ANNx0QSQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=prBYs02TM_YQ7kNvwG5SMUX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzg5Njk2NDUyMjA0MjcsImFzc2V0X2FnZV9kYXlzIjo4MSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjgzMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e81b12109a34aad7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQxNTU5ODRDMzJCRjI2MThFNTQxQTdBMkZCQUZCQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMwNEVBQjgwQ0RCMUU1QkVCMEMwODNCM0VDQkYyRDg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWieiR4fiFBBUCKAJDMywXQIn5EGJN0vIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7fxMnFk5k9fOGC1kho0yVjrbBtR8nfFBEudplZJEvQWOsy3A3XUFJjv86Buo2EQTkmZfIG5vwkKMkExjWIvCc9PuvKnDY5kCgNl2PoJdwdXOAmD-RVQrAb4avo&oh=00_AQXaf2ABenNGaeih6Ryo8PvOJZ2LPgoDYMAn2nsVcMJ6HQ&oe=6B19A28B",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1634202101585523",
+      "product_name": "download to unlock all",
+      "product_key": "unverified:1634202101585523",
+      "category": "other",
+      "advertiser": "Cinematic Reels",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1634202101585523",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tool.ai.drama.short.movie.watch.series",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOVmlqPK2rg8R8SspeWhTOPHsw3OdTGRWQRCosVUQbTM9WabUnCrDFJEG9cUiJVFXclb9SZMu7J0KaDx8aM0CJJzbc-h1rWRWLEknVsq2Z9Dg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=aQP2_fA68WoQ7kNvwHdDQxq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjQ3MjQyOTAzMDM5MTIsImFzc2V0X2FnZV9kYXlzIjoyNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEzMjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6ec9bf80a5266269&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNjExODkyOTFCQkY0MDJCOEI3OEE1OTZCRDYwNzE5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU1N0U2M0Y2Mzc4RTRGNUI5QTVEMTY0MDEyNjdGOTAzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQ3tn8yLv_AxUCKAJDMywXQJSsIcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7vnVDaITqjP3WBdKA9oBuirhd9dCZa6QBS61-wxoft3DUqMYDm3nZwW_KchiZTOrVxD3hrzxI_55odZ5X49Jibr7z_z_6cSD6sQYyaGWE0oqdw1IZDvfWzffp4&oh=00_AQVBX-g3-RyEnx9QY683YROJUEhT9AAGRTs9bju0G93v7g&oe=6B19894E",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1508021217278352",
+      "product_name": "expert-led content on iron deficiency and anemia trusted by clinicians and patients across 155 coun",
+      "product_key": "unverified:1508021217278352",
+      "category": "other",
+      "advertiser": "World Anemia Awareness",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1508021217278352",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM-SrdkLfmt7zxdCEq3gd8EazItO9ccPf3PaSm1kp41KXAwk-v4DRHEQMk08iGVia_rRYnUhxEzMmAZbfu8M0Y7XYHevOrDbYgwXjKTIZiKBQ.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=QcS4ueCJ_FsQ7kNvwFhuM0O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk4NDU2NDM3NDM2Mjc3MCwiYXNzZXRfYWdlX2RheXMiOjE2OCwidmlfdXNlY2FzZV9pZCI6MTAxMjIsImR1cmF0aW9uX3MiOjEwNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b12a2c0d0eba8b7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMzQzNTFGMDlCOTQ5MTE1MDk0QUZFRDg2N0ZCQUE4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM0NDVFNzk3RTg5QkEwNjYwMUVDOUUyMjZFQzhFMUE5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak6tacmN2_AxUCKAJDMywXQFrEOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZZSeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4SDG-dsWpzinq-OpIQfvLfSyYUixizanmqxVuAS_fEQWJPJDdPNHepnmixzgJFn2sUa6c4byRKIjRedgzjl-NKFY4E0Ls__gT9ckc0J3dnQyNHRSpuIU8-BZeY&oh=00_AQXFGx1lTAefleZ5IA4x_OsQE_4wK2BdhsUUXVXQP8lkuw&oe=6B19908F",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1557039748639756",
+      "product_name": "shamila s skin is falling off help her",
+      "product_key": "unverified:1557039748639756",
+      "category": "other",
+      "advertiser": "Jesus Daily",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1557039748639756",
+      "landing_url": "https://donate.nobabyblisters.org/please-help-save-baby-shamila-ultraswift-regular-5-gif/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO5zz0f273fBtOwP0AxnbYvdhKauUGYLkkZzd2pT-xn27I7POSG1dbx7xbDsev2VAiBidKIldk2kzW_375--60MU25xe3631K1irL2r9J45Mw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=mNW5tsJE-qIQ7kNvwHpopuW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NzA3NjU3NDY5NTY3MTgsImFzc2V0X2FnZV9kYXlzIjoxMDksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=624f4d0283978b61&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QjRCQkFFMzRFRTRCN0U2OTdBNDRERjYwMTQ3RUU4MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU0NDMxODFCMEFCRThENENENUY2NDc4MDMzQTM5NDg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbcpsOE1ZmABxUCKAJDMywXQFHiHKwIMScYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3Doe3tI5l3JAkDBJj7iYhsUXzV5--Mg9wrTvq8YIwnbIAa1O3zKnZgtkhSNyhDmDqlhX1xT37y6VSPvb3E_c9RaQhsRcThOrk5_FjFC4G-DqY0wGTtSV2GVpdo&oh=00_AQVge6COJ2HMfuehyLcNedn7qRKZlS9KPcuGi_DAKfxf1w&oe=6B19A75C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1464937401720744",
+      "product_name": "shifting the focus on women s health",
+      "product_key": "title:shifting the focus on women s health",
+      "category": "wellness",
+      "advertiser": "BBC StoryWorks",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1464937401720744",
+      "landing_url": "https://www.bbc.com/storyworks/the-shift/ge-healthcare?utm_source=Facebook&utm_medium=Paid-post&utm_campaign=The-Shift",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO0GaAI_Znc50Sm2U4QD3fTpgyHFAr8AEgZ5mUvKdmcwisz0ivUsLIeBA9Yk2F_G2FUeVh-VeL7AWCqonjHBssOCsGAJhKELLSbmIOHx02WVA.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=nZgA_0DuTuUQ7kNvwFOzgfG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTU0MDQ0MDY2NTU4OTc4LCJhc3NldF9hZ2VfZGF5cyI6NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjk2NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=91eabec6f7035390&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOTc4Q0QxNTkzNzc0QUNGODc1QjM4QjRCRjVCOEQxRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MxMUE5QzAwNUNCNDQxQTA5RjdCNEIwREQyRjU5Rjg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaE0OvIotnCBRUCKAJDMywXQI4jMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3S_7M4n3n7DzozeRrXkl7HcrKhATG0ZWWA6faFYq3Lq24uYGtM-6mQHCuVsEKjiGkBeQmgr0xGkIEIImI3TT3rFIkRpkj-vH5Qxq4ST1Y9Pv4aCCYsk2GpKTJs&oh=00_AQU72Cz0qF-jyl4-d5eqJZXVXtUFf_2zKu0mvwwhFvx7eQ&oe=6B199B4E",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "2264467461020882",
+      "product_name": "shamila s skin is falling off help her",
+      "product_key": "unverified:2264467461020882",
+      "category": "other",
+      "advertiser": "Jesus Daily",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2264467461020882",
+      "landing_url": "https://donate.nobabyblisters.org/please-help-save-baby-shamila-ultraswift-regular-5-gif/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN8N3dDhNMIl7CS0dkg6ilEckd1x5Ny_UJgahmiFxv5hDBuB8c-wAArjVutqaSAWlGElu1tEfyklQgMc2VTreTtKZ_hPC2hkTn7gC0ODQjrDg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=3y4pR7f_wU0Q7kNvwGrQ3Fk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MjM1NDk5NDk2Mzk5MzQsImFzc2V0X2FnZV9kYXlzIjoxMTUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo1NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ecada61d5aa91e20&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zQzQ1NDcxQkRGMDMwQ0M0RDkyQTdCOTMyREVBOUI4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I4NDRDNDgyNDU3ODYyQkJGNkFFNkI3MUYzMzRCMjlEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb884vRwa2HBRUCKAJDMywXQEsMKPXCj1wYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxoR5TK4cQgHKabbIVrwo8V0n_H4WK6TNQXRinte3TcENUh7zA77bzIgohFBNyAMhvwvjfu-s0rkyBzeQyfkgqyg_k3Wo_rbuy9IpNMLI7ZRI-147oLTrzktwYs&oh=00_AQWG3IUw0sK0eckzMgpn5uy1N9Y2mRStjZuj0zFnsZ__bg&oe=6B1977E9",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "923432263910163",
+      "product_name": "welcome to savanna baby shop - mombasa branch",
+      "product_key": "title:welcome to savanna baby shop - mombasa branch",
+      "category": "baby",
+      "advertiser": "Savannababyshop",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=923432263910163",
+      "landing_url": "http://savannababyshop.co.ke/",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQP4vv9NyG9MtW2Sc1IqiC7PPTx4MUAc-3ga-6QHppgFXA3y2jeSnFIUlZCd3R5liKYikMhOuRkXjQKaMn6LZ8LDSFS6pPXUQFZX3qlIfw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=wFvYWh6QKsYQ7kNvwEiGQf9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjEzOTY0NTYwMTk2MDI0LCJhc3NldF9hZ2VfZGF5cyI6NjgsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo4MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7d62yOC86xMOkUsRGfPTBF2WE2_oph9jpJp7b2TW0ySsVPis_w-U7lh4Nh6d5kBz-Kl5w7uJn0RGdznM9LfeXFIyvUgfne7ziIG2me1MFZRt8pdlIwm3emK7WQ&oh=00_AQVxxB2YLS8cgZaDNUg4oLstN6JTifhvJAOBYyZgU3tP9w&oe=6B19A30F",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "888974920961046",
+      "product_name": "light the world this christmas",
+      "product_key": "unverified:888974920961046",
+      "category": "other",
+      "advertiser": "Come Unto Christ",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=888974920961046",
+      "landing_url": "https://www.churchofjesuschrist.org/welcome/christmas/light-the-world?lang=eng",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMpLxa0fWVuwu_i9U0Wef0mQirTgAHVCHqswroHsJAng50eAplwFPCbig-EhRyThEJ_5hhnnaEeBvxwwl7qYqVeciYpvidt9qzyXPGfGS5x_A.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=KrVohy5i5dsQ7kNvwHnD4FJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NzkzMDc3ODAzODk4OSwiYXNzZXRfYWdlX2RheXMiOjczOSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=51d2c2a0058f11a7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9COTQ0ODUzRjY0MkFEREVENjgwMDY4RkM3OTZFODA4QV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJTkM2QnVvYkN0VXFDWUNBTW9ERUhrOXBMb25idjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaay8WugNnLARUCKAJDMywXQD6c7ZFocrAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1PoeGrWl74phE_NaOQLikou5Rauu1W0eKcLpP3coebDfuGwX3zC3MFOV5Nq4cKMjMZNgoJTzR29bDddJgWyAoUI5Epsl2oGC2lknFxUA3838NUa5bVKDDarbQs&oh=00_AQXlyS1saVvP4NCkjo1zbqPSkDnDe1vx1uc7Vc4Go49S6g&oe=6B197D4A",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1527880285758800",
+      "product_name": "continue watch",
+      "product_key": "unverified:1527880285758800",
+      "category": "other",
+      "advertiser": "Hayden Arthurocl",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1527880285758800",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.drama.streaming.video.watch.app",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNFJIrUB27ntU987bc9-mB_aXPBqbjD7MX1WOt_OVjo2iPesWKY9RBjU67YwYsxOqd9RlK5mUO82ZdW1opbh4zLe1QlIFNFtalmOLs5QmrBgQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=ttE3NmfvaSIQ7kNvwFRDRgL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MTAyNzY0MjM5Njc4ODQsImFzc2V0X2FnZV9kYXlzIjo4OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcwMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e0ec5a7ab2795b40&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NjQ1Q0I2N0JBNTZCRUZGQTRENTExNkFBMjk5QUU4MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMwNDEzRTUxOUVDOUU3MzdCOEMxQ0E1N0ExNTA5NDgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYksmU8qiBBRUCKAJDMywXQIXgzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8YAGZKPjb1UtrjJGqQYRloypCGgMkHD_oDZviquNAfRpkO0V4v48-o1NB3koSmYXEo_5KtDvOA7tAcPn7f05jqeB6YaUEEbppfxv2KtkkKctlZ1d0_TCmVk2B0&oh=00_AQWXPaLEF4u-LhfJHUjZ0Lo7o5CtWQg1nLCS22JfZsK1xQ&oe=6B199455",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "996551753500223",
+      "product_name": "unidentified product",
+      "product_key": "unverified:996551753500223",
+      "category": "other",
+      "advertiser": "Monster Legends Community",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=996551753500223",
+      "landing_url": "http://itunes.apple.com/app/id653508448",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPUcEYXFxVD44NHfosIJ8Q4CvYpodEd4Okpi2GsdK21r2NTESiRqOjtcGY7QQcmlBornQ64bHWrEbgcaLH8B2HI-wBbx1uEZo_v-j7rbGZ2gA.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=vPemFDKFnhEQ7kNvwFqRINH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMTMyMzU2MTgyODE5NzgsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a9d1514a0f3fc1a8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQTg2QUNCRUJCMEQ0QzQxODc5MzREOUI0RDUzN0VDN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNENjI3RkM4QUFCOTQ5OEZBMEJGMTY4ODlCODkzODgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb056HZ6576AxUCKAJDMywXQD4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5M0MKR4Gk_7bvLYIWKaRnKh6GaAGOmnNnOb01BR7lV7CTO-fmAY95vff-RLApkeVp3ZsfPkB6tguoEP43J7VicQTom7hTxIo4n6aBMMKc6DYCgj5Uxf8VkParQ&oh=00_AQXu06tkdoHt_Cc9sIIv5lY0MghF_9CpaehJ4yKso0xrQA&oe=6B19AAFC",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1074192252044161",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1074192252044161",
+      "category": "other",
+      "advertiser": "Tile Home-Match Puzzle",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1074192252044161",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tile.home.match.puzzle.game",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPCM9AfcqSux0VlUU1IAM_KhN84DMJ_nfe9e3W6zlESzFtOZXMrMsbSBnBM1-RLTdyvHL4OQu56JmhH0wDZeBFMxZs7mmkz7DxkcX8CvtmaUA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=9XR6I3Mlvu4Q7kNvwFl79PX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NDEzOTM2Mjc1OTc4MjAsImFzc2V0X2FnZV9kYXlzIjo3NSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ff7a8e931b264dda&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDRENzA2NUE2NzRDRDAyNEFGNDc4QzM0OTY0MUFBOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJENEM4NzFGODVFQjRCMDdGNUE3REJENzBBQkUxMzlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4r-DB17XqBRUCKAJDMywXQE21P3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0zqtqO_QUtkA1Qwujw6eeekHYdkb74vhfPGZak7sPJ2SHwpt56gABszzEkFvhIXgkC1PnB-Nc7M0JotTK4iEPFoUNV665UbC1EIkNQcas0VQsYR8m_MFYuZB-c&oh=00_AQVWXTnJjYH5VYfre90-QPUd8F49jz6kN1NUL6mGVdhWZw&oe=6B199367",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1734289891014503",
+      "product_name": "mary the mother of jesus is a wonderful example of a woman who was faithful to god but is she any",
+      "product_key": "unverified:1734289891014503",
+      "category": "other",
+      "advertiser": "MEDAL Ministries",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1734289891014503",
+      "landing_url": "https://www.youtube.com/MEDALministries",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM9KrYiCDh7S8p9BDtsojIl-tI4JXBAXj0REjJkWQEe6lqiFnz-cIuHUaZlFkwwjk4tjtRcX3rKsgvLNk-bUPZWcQNBoZOQs6s4sN0a_y6fUw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=93VGsBHdISUQ7kNvwGIp_nk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMjY5NDU5ODUwNTY0NjEyLCJhc3NldF9hZ2VfZGF5cyI6NjYsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjoxODYwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=317b8d6f59285cfd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EREUwNTIyNjI5QkY0Rjg1QUNFQkFGRDZCQUE1NTMzNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5NjMxMjEwQzRDQzQ1MkE4RTRBMjc0MEVBM0Y4NzAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaI0MzD-YOICBUCKAJDMywXQJ0TmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6trKQKDx47Tbbzu6SHkyieoB0p2YsOPpDkV5o3Njqv00Zw8eqyI9vpdCQ95kWXQa8-oYNaP0591dqd9Lt2GDEAumwVNkC5aZnB1UEnn2fcMa3A7OlseV3brbJk&oh=00_AQUoI9R2KSSyj2Z1GtY2e8-xefsm60eSbgwfod0cB5NL2g&oe=6B199EE3",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "1669251174549307",
+      "product_name": "baby accessories that every parent needs",
+      "product_key": "title:baby accessories that every parent needs",
+      "category": "baby",
+      "advertiser": "Zawadi Baby Shop",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1669251174549307",
+      "landing_url": null,
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/854245881_1121919710334549_7987666052112133726_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8gP0zvfMVT8Q7kNvwFhxgnA&_nc_oc=Adoo7Z1lE4sTE-zLxkPiqMXLrzk-0FujlQWJ9i1u5SKXowYfgryv2D2LCgVVXVx95KU&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_ss=79389&oh=00_AQVb-Vc2OCOP7IYD0VO83oFxkvCjQu7H0deAyzFNg5oMwg&oe=6B198ED7",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "2676244569472244",
+      "product_name": "free download",
+      "product_key": "unverified:2676244569472244",
+      "category": "other",
+      "advertiser": "Ellyn Bobbieloz",
+      "source_country": "KE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2676244569472244",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.drama.video.entertainment.player",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOyBz_5auOgsaQyLynWyfyzxYxKkp4zQDmSo8MUe_bF0s1Bkze38v4XxevmXLeyEfBH0K99GxFIph8YiGvWeFcxiTrTXIX0Yc8HNL1niIFm4Q.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=aB1IqtYb0oIQ7kNvwHOMmP8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMTUyMjk0NjYwNzgxNDMsImFzc2V0X2FnZV9kYXlzIjo5OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjkyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=91879dc3a537a4ba&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yNzQzQ0VBQkEwOTNFN0QwODhGRkJGRTY4NDI2OUQ4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMxNDcwRTFDNkNFRTkyMjBDRTk5QUU3NDE3ODlDOEJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-rt_Wqa_vBxUCKAJDMywXQIzTul41P30YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=53sCY0jKfGksjHlYyLpCPg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9jflSwdUjE4T2Aqz2lFf33A893rN6JBcuBxMIwvSf9yMZ2IzpxhxZbsBPmVO9PKSRk2l7Re2CoomUD2rsDxrwG9HA664fIHZszjJ6KMUtVaosYUTnsQf5vdXyc&oh=00_AQWSH-Q6E227bjvcWK18-cLY4IFtn01fEMoIJrmddoZqvw&oe=6B1999EB",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "KE"
+      ]
+    },
+    {
+      "ad_id": "925548183588578",
+      "product_name": "optimize your equipment",
+      "product_key": "unverified:925548183588578",
+      "category": "other",
+      "advertiser": "Uclips",
+      "source_country": "EE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=925548183588578",
+      "landing_url": "https://uclips.co/products/uclips?variant=44564020396266",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNEoVoXoS_v1QrZwJZK5Uu91m2dZgEUdjt8D-_KQ4O0KE5Ai0DcjTWmF1Zv9DqWfejtTQpxP8FqwPsZirFmEU6sbDNXVRfFwVLHz-i77bf-6A.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=8P4eO4lcLmAQ7kNvwFYWYFl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk1MjA4MDIyOTY3NjI2NiwiYXNzZXRfYWdlX2RheXMiOjc1MSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7308ba8c270abd2c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMzRCMTkxN0M3QTAyNzc5QkRDNDY3NjA1MTBFNUFCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg0ZmJfcGVybWFuZW50LzU0OTY3NDg1NDQ4MTcyMl81ODM3MTIyODc5NzA3MDU3OTIwLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU05m-rvqwAxUCKAJDMywXQED7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=wL-1_uetGI5diwQSo5NqZA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1dSpoJBfGBPKPDBxJ_AQEnKKhAuwZFF_NfOzufkO7J5RfShO14StIWXzpk2JwK8VgJj-p8U48pEmUM26b3FG0wSCSTOnawiaQjewj_5XE8mgz5OWfpUlPEjnsc&oh=00_AQVqhVamwND9H3QhR0kPTx4x52GWo03ZnrCjRy6y5nrbTQ&oe=6B199641",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "EE"
+      ]
+    },
+    {
+      "ad_id": "2157419848196454",
+      "product_name": "request a custom gym proposal",
+      "product_key": "unverified:2157419848196454",
+      "category": "sport",
+      "advertiser": "Luxury Wooden Fittness-FOLIVA",
+      "source_country": "EE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2157419848196454",
+      "landing_url": "http://fb.me/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO-RHsEAjD6YvSuCvKi3KVRMTJg77BN8Bde7gYaFPeMjEXm6bw-FTY9AT95WwOSx8dxK4O-eO3y_2OGLwdDLtPu_aLziKHwBw57H_r2ON8QGw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=XAFlEKJaEQEQ7kNvwGzvBZc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1ODYyMDQzMzE1OTE4MjgsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f1211fe575664284&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENDk2QjU5RTk4RDg0NkYzOEYyQTQ5NjRGQkQ2M0NBQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE4MjFBNzY1NDhDNTQ4NzA5ODY5MzU2NzYzNEIyNjQ0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaoouqAncilEBUCKAJDMywXQE_VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=wL-1_uetGI5diwQSo5NqZA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U65WLUCq1Vw0N4chC7SmtWBegqnRqdrNpUOWKzNXJFDCGVLQRiX2KezKxzG_MeMGIrffElTHebtUY1c3Ye2llOjB-XiPqY0Z1URvJVemK-tceKY05v_fOYTjm1Y&oh=00_AQVURfJZCl_ut2F__CxO5fDVw1fGrW3TftsCV8ro-WceQw&oe=6B19854C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "EE"
+      ]
+    },
+    {
+      "ad_id": "1388348463456638",
+      "product_name": "onyx pilates meet brown now",
+      "product_key": "unverified:1388348463456638",
+      "category": "other",
+      "advertiser": "Onyx UK",
+      "source_country": "EE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1388348463456638",
+      "landing_url": "https://www.onyx-fitness.com/collections/pilates-ball",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/807727405_1085775507150004_6013373910235893763_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_V6M-JK4TPQQ7kNvwE7vxFS&_nc_oc=AdoiClJGuxoE6TPpyY5Cnvts0wcrFSXEAUHeFII1GTFGDdIqwwHVzrvvMADTtCmhbAo&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=wL-1_uetGI5diwQSo5NqZA&_nc_ss=79389&oh=00_AQV-BayBIThsIshlOq0fH4CitJCxHuCgzLRrHjpjOOdujw&oe=6B19A4B2",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "EE"
+      ]
+    },
+    {
+      "ad_id": "1606299294177528",
+      "product_name": "onyx pilates meet brown now",
+      "product_key": "unverified:1606299294177528",
+      "category": "other",
+      "advertiser": "Onyx UK",
+      "source_country": "EE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1606299294177528",
+      "landing_url": "https://www.onyx-fitness.com/collections/yoga-blocks",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/809477310_1385556690431413_550740221323132296_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=KUhmADrhksUQ7kNvwHOvpg2&_nc_oc=AdqbhM2Vj33fRigFfc739Jiw1ua1MkBgGLyC-cw5pw0FPquzGROdKjffYAkcGpKW2zc&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=wL-1_uetGI5diwQSo5NqZA&_nc_ss=79389&oh=00_AQVL_RPK-zyvQrCDDT743jNWVFkxeGqX9hsIOcyMqFvYiQ&oe=6B19854B",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "EE"
+      ]
+    },
+    {
+      "ad_id": "1834595964515278",
+      "product_name": "multifunctional foot leg stretching strap training",
+      "product_key": "unverified:1834595964515278",
+      "category": "other",
+      "advertiser": "Eindrashop rr",
+      "source_country": "EE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1834595964515278",
+      "landing_url": "https://www.eindrashop.com/products/multifunctional-foot-leg-stretching-strap-training",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOc0qGXLGKGfTt_pt0c0zb0ID3i2Qk2FnZsmFK0vcs3SZ8rvSn-Afn1Zlrv1Y9ewcz6u3fXQfW9iUMjtZv4kYfi8KVsZUQYwZlRXE-31Kw9zQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=rLw87uDqPwoQ7kNvwGBGDlv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTk2MDk1OTEzNjQxNzgsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDc5OSwiZHVyYXRpb25fcyI6ODAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ff9134e7ef9ce520&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNzRBNTc1RkE5NzE0MjgzODk1NjBBNERGNEYzNzVBRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FGQjQ0NEE0NkM5MDRCNjRCRjk0Rjg2NzgxQTdGNzZDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak6ZmfpvKEBhUCKAJDMywXQFQZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=wL-1_uetGI5diwQSo5NqZA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9TLK08ZeGT81RKCR8BJ4gCO5rdVTVg-Qsv-6HsNUysqu11t8jFcYhp4IWImtOKmrJ0ARfPb0QhG_CpSB-HFjxBhfTMneXEVABwTRM3wRG6Yg6dGyNEjR3oWo5A&oh=00_AQWoNTTbJ9nH-kzXTgvDbrWQLjWeotzDd2wcbwg_qML79A&oe=6B19AB8A",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "EE"
+      ]
+    },
+    {
+      "ad_id": "4440214929528908",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:4440214929528908",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4440214929528908",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=pmfkaz39In0Q7kNvwHa9QFs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjoyODUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-q5aHRFw7ti2L9TBthclzgNc7ZOptX5YZ39GY_6YKM-N3zxYD1yDksDa38UAMDyZ98ZTBEEfH6IXmruTz8nEuoNGTB1LnesYLmLRb5S9zL7z3w5GEDvkpH9dn0&oh=00_AQV_SgNjCBW5f3EQZmd_0HuW70fqQLK3zWXIoNjHKvAutg&oe=6B197C4C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1345858650664910",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1345858650664910",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1345858650664910",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=pmfkaz39In0Q7kNvwHa9QFs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjoyODUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2OyKBIzrjOs5yr5OF9mu050FSJynUjQiPrNbunyZUFKqxylTRefPP8Psd9wshi1XGS-FwTRQsxfxbjtTT92ZxNM0sRuzaQUGf-4kYr2-aeSUAyB2JAxZ3ywt-s&oh=00_AQVH1TCMzfp_J_J6jolyNqv3P-ezmYRMt7nt6P44UYXYjA&oe=6B197C4C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "954313893590454",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:954313893590454",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=954313893590454",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=pmfkaz39In0Q7kNvwHa9QFs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjoyODUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1a9SAHdJOnJZiOWZUbNirFlklE5shCoL4mWoHuIsSchiVy3ZPePeDbcVbiEuzpdP_JK0gwcZyM9fgS6D9bzc-0a_j5ttHzICmk7kJnEzV2rpev1x6RV42kxy7Y&oh=00_AQXXgw9vTS4woAweT6hwJvg3k2heOSkrLEXqGtfxki0vHg&oe=6B197C4C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1101659782211363",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1101659782211363",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1101659782211363",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=CIuWuEQtle8Q7kNvwGCyMsr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoxOTYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxr_4VxILhVfGFquriuSQ1v85AaOoZH_IvyDipfJbgfbmIIUNnxeoG97Pwkp2T1Wk8HhVyoAPMl7_Q5htFWnOG_TTj7Z_zjtUfFIvbzT8tz2aIwz2Mx5EtSzEno&oh=00_AQUm8oY8cw6c88oa6xhcSS2lPB90QDSsfzZhhhMW9UP-mQ&oe=6B199FEE",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1389133515882737",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1389133515882737",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1389133515882737",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=CIuWuEQtle8Q7kNvwGCyMsr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoxOTYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2giVhGmK--p7naMLoAvVqzX1QbRz2c7TU9WnGQwZ6jPmuwyn_jntrsknP1dDdU3rusJ8viCknsHXLq_fcKF6GQ9CB6LFx2rBqK3TBC78Qql1L3ZCV5Rfqw74LI&oh=00_AQUsLSvEv8xY6Kl0s90xe-juw8yw5QRhmtNNyM0lXaQwdQ&oe=6B199FEE",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2976985635994981",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2976985635994981",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOzdvftqmN_GvoIMmO6DUx4FjfRKiGoTXsEp_yGS42Y0c-rjl5yc8JAPWnucwFgkNkL5Uxh_3HSRsSLJHIszOhNhrBvTq6UmEW0tnZ5PfHK5Q.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=dzwk54O0jfMQ7kNvwEQrBA5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMjAxMDcxNTA0MDg0NzE3LCJhc3NldF9hZ2VfZGF5cyI6MzYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bda7b68deffc89a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QkE3NTQ0MzVENUM0NTIwODEwRDU4NUQ0MDQwNDNDN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U4N0U0OTg2NUU0NDQyODZBQUM1NURCRDI3N0QwMzc0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbau4LSnPfoBxUCKAJDMywXQEBd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-oIbODJ8p5SeNNq4nPmysl1dJJvVzbzwBea99kvFgHXah-5PTDZ0XyUwA_-V8QR8GiibNIkivFRCZqV0IKG-o_TghjciYYrKkv8PYbIrcmTMjbu7vY0sxaErPo&oh=00_AQUOgJ3f_mAbk2pSaquyc9Z_1eaM9oghd1Y_7BTuMoLRug&oe=6B19A2D4",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1113040191590537",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1113040191590537",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPYLMa3i_3GLQM-dZFHKLWq9RbCrWDMX1ootME9ZgDD79dwPn1kPa20CD3wZHjmOp9HoHjp0ncgXecmZEXbIZHTxNPv-4JmvhwN82fg2YMTHA.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=1t1yaxqU8BQQ7kNvwEtRUpN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ2NjE4Njk4ODA3NTY2NzMsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f74f13d135e4c119&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84RTBFNUYxQjM1MUY0QzA4OEVGNEJERUNCRDg2RjFCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVEMDUwNzkyMDFFODRDMURBNDZCRTM4M0ZFMDZBRDdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaCp9qjxfzHEBUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6TyYFI4GhOTTHetJJjm5cPAobWX26LTCa-ZRxBX51ahmefFh1PjgpMHeRbFuZP61PTSlKySJ7-3pZd_5V8IxfypqYH3djyLvUnn-xXF1IrR5ArvKB09288QHLI&oh=00_AQWB44-XOGevutQIhwXAP1lqaOAE3YVdPex9RnT2Va5tzw&oe=6B19A87C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1850579339447727",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1850579339447727",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN3RM0VemouLkgSxXDXpLXEAZ6GBHsJJSlyW_3r2DcfZ6KKryg23O5VBjyzfSWpphW5lPVmK3TUpPJlgwwQWYNA4babEU9sHk0L5Au76K22Jw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=opad88rP89EQ7kNvwHhuMOJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MTI4MjQyNTA0ODEwNzMsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=aecf7eaa9fc8a467&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDgwMkM2RjhBRTU0RjNGQjEyQjk1QjhENDZCQTU0NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhENkI2RDBFRkQwMzRDN0ZCQTA1OUMzMDE0MTBCN0UwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi5uuXobC4BhUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2M8lvkE0fK5Y9SHZBzJ92FIMaOU1xO7fsE9ntm59Fjyg0Dkj8lWuS64T1sF3zqbsABgkcZPFUytwtAMaQuNAHdoeiseh_OVADe8Avp9cNK4J1hIM36jXEHWqms&oh=00_AQXRgdoA84mVZ619LHSAFeRd-GuJYbcaraUVq7wSI9Ea5g&oe=6B19908D",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "28924104440582447",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FLA 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=28924104440582447",
+      "landing_url": "http://play.google.com/store/apps/details?id=homeworkout.launcher.forwomen.keepfit",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN15RAfFbmsLwjXiPpnGysurMrvZPGC9neXVNsw6yTuuzjW255wpzTtLjxFdu0j6jTKISN6_eQZHuIJun8GYs4AOrYgpVvo557yx5cv6A-IfA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=9kv-nBsjONgQ7kNvwEQichM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxMTgxMzA0ODkwNzU2NTQsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=509140fc5fbcece4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zQjA4MjVENkU5RTU0NkIyODhBNzAwMEVFRjI1QzFCNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMzMDgxQTY2ODg4QjRERDQ4NDVBOUM5MjI5NEY3MEZFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaMn532tZvDBxUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4NjRP2kTuZqQFVN0-EOkjBIdPZR7UU0juK-LDh5L3dUplPOci2U70UR1MUd_H0cLb0FG2Zb0B_bJIoq3f6TLhHMzqAJPQSSH9y75na8Vy3iLv8c4jlZU0pyCTk&oh=00_AQW0fjcZOFq8sErnhccOUqRJHUN1Us07tWn1ikMdmBNcGQ&oe=6B199B65",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1506003811368869",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1506003811368869",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPq8YZ8Imj0UJ0Im_1bkgsr6VzefGUGCDgM1rxAiGO1LUpOVVRcNQIgi9y5_dj9qvjbC0_mdDWxVZpK-oKqpwMEYdrOOCIEFpT7u9jtXJuCTA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=eSSB7DGX-DsQ7kNvwH3nST1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MDcwMjcwMjM4NzY4MjcsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1f7b5ecc9d24f43e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOUVDNDZDMkEzQTY0MzJEQkVDQTQwRTVCNzFGOTFGMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0REMDE5OEE3REM5QzRDMUVBMUE5NDM3NTQ4MDM5NTU4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2y9y96N61BhUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxgDgH50jRzUubt_clQhTYgIOCSLCtyK0K5oKKjpTopx2U7WEnolp9mSbLk1nxDUUfGUE59YytOSYlLYP7QfcfDB-_eMkhvCWvGsthx85Wwg7kTjWcx7TRp_sV4&oh=00_AQWCRHaWeLys3derX-5s9pTEkkchlr8oKXWTILzYWXlHFA&oe=6B1986A8",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1141974625494295",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1141974625494295",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMH3f-kfHkM4KpcxpJ__czEkmceYpbSnhBSWPfQ3xeAdQHnZ3WHl666ES8M84MENvyEa1Sp-mllBNxixvcg73rBT6MUnvqC-BKVOqrUEuoe0w.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=0mKfqvnHwL4Q7kNvwEi_YCB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzNjMxOTI2MzI0NzAyODcsImFzc2V0X2FnZV9kYXlzIjoxNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=86ee0a8703e4f29e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wN0Q2RDZCMzFEQUM0MkFEQThGRkFBQjQ3RDYxRjU3RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU2NUVCQTM3MUZBRTQxQjdCMEE3NjgwRjJBQzQ3QkJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaerPPJoPTrBBUCKAJDMywXQDsIcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyXh8020umL5qRUB9O-7fh7USArnC0ZmbIRv4M3Pjncf4TaWL7cVOuUalDgA1I-ommHu20sXgSsGH5kOCYfIOM-VMNu9V-oZFd4OnorWLdwcYe5UR2bfN225tOM&oh=00_AQVN-sd-BRWfeBrgqIzb1_FLOqzdw2p1oidYhe83_FkpjA&oe=6B19A80C",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1109144935160544",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FLA 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1109144935160544",
+      "landing_url": "http://play.google.com/store/apps/details?id=homeworkout.launcher.forwomen.keepfit",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM95zNWsVG3ew65i32wQ6cwsOKZ1Sbsgz2SK4myy3e-FH6hopaeZj7v5jYhVH7ru8iBVYkEbyVtHIsrp60ZdMXy6pYNZvRnfyuXzXbqG_D1bA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=cXnGTN9PjOAQ7kNvwG04TPP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NDI5MjExMDc4NDUzNzgsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7d52d236b6fe04ff&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MUEwQjlDRDY2MzE0M0Y2OUNCODk0NEFGQzE4Q0ExOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc1MkI3NzBFNzRBQjRDMTQ4OUMzQkU5OUZCMkQ2QkY3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaExLeQzI7rBRUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-WGUUPw92r4no5AKmj9bqzoCaYg1DMdxuq5mF36lFZ90Mrfxwj6hQO2Fa7pG3M1fzgBm3KiYCZd8o4NPz3-Z95LSo7KcExOpJ_8e3YIp-z9mURQuFziwGrRlTM&oh=00_AQVaQNhHLU4KBt0rByUx6ZcZ1tFasApv1T7oNfewjqUOqw&oe=6B199336",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1133186525981797",
+      "product_name": "look strong again",
+      "product_key": "unverified:1133186525981797",
+      "category": "other",
+      "advertiser": "Michaelll Fitness",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1133186525981797",
+      "landing_url": "https://betterme-chair-yoga.com/first-page-generated?flow=4190&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id={{campaign.id}}&utm_content_id={{ad.id}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO4I6WPjjg3K_ttWKsfAPtRJVgT7czH1XNSM1rQFU83-aJ0iN2GsAkcXahWlCezi_b5tWvpshf_nvFhxmUD5-Iz-wUxcoHkuNXKFV46-en9fg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=SGnRB9-gmHUQ7kNvwG3IBqE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5MzAzNDM5ODcxMDY2MzAsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6c2901329e2362f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83Nzc2RDU3RUU0QzQ0OTQ1OUVEMUUzMUUwNDU1NUJBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2ODE1QjkwMTA5NTQ2QzA4MDcxRjJFOTAzREQ2RUMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaMzZLTkKj7DRUCKAJDMywXQEGMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2vjtpM_uHa7dh5OIth-TjfHuXMnu89iHphT_fo3aL6QXXA4LvN7tudtpQWUFSPWjFgPVRBdupW1iy_bVNUB-nB3pjv_ZoXv9OSaGftuYIYEd3Bw1r2KKDj3EzA&oh=00_AQVHQ9sAKg7uz4-x9xRezm7dix3vZVNjgL5Ljdv8BTf0ZQ&oe=6B19851D",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1449622317090610",
+      "product_name": "maldives resorts special offers early booker deal huvafen fushi",
+      "product_key": "unverified:1449622317090610",
+      "category": "other",
+      "advertiser": "Huvafen Fushi Maldives",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1449622317090610",
+      "landing_url": "https://www.huvafenfushi.com/offer/early-booker-deal/?utm_source=facebook&utm_medium=social&utm_campaign=eme-earlybooker-june22",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/722224814_2167149360728919_5035253090572642673_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FcFFxDDu5r4Q7kNvwFdFSfE&_nc_oc=Adps5iUT1_Ihydw7_sj4BmSfA_W8MtNbSueRkLluTzEQpkDkU-GuUSPHb4xMd23Fnc4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_ss=79389&oh=00_AQXldV1riNd5NnxNLHdxS1b82BfNw_QtFlWHPJs6JmGR1g&oe=6B198F61",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1445858757704955",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1445858757704955",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOdhQGMKKc_xmVSRzZHgS3xi1yqdA5MgixYyvFU6wwIhoOSFNqAocDhMYT1vSftvImshGai_-XMubhcE9tbBzBZJaHIWTp9GOlGeXjlYjQbXw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=dAvC-s4QN8kQ7kNvwHgHfey&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDkyMjY0MDQyMzEyMTYsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=56c1c7df057f8d79&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMzNGMDIyMzM2MzE0QUVGQjI2QUM3RTQ3NzhGNkNCOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkwNzY1OTZBMjkyRDQ2QkFCREE1NEUyNDU2RTc0NDA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbg4Nvz4uuABRUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6py3lGQ3yiY89bAa6u1RXfrRDqs6VUA7OVIJ-oKWRvBiGu6t_5ViROWEC7g-zLL43aZVsFpRQ_XA24_Y63Cu1kpocs6SNKR5uKNM12PudKIAP17KERcFgd5HI8&oh=00_AQUW-dr0nJeMhxg_up9o9J20zzHkj2yiKk6wG3XRmdGIeQ&oe=6B19AC5E",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1361731212573127",
+      "product_name": "look strong again",
+      "product_key": "unverified:1361731212573127",
+      "category": "other",
+      "advertiser": "Michaelll Fitness",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1361731212573127",
+      "landing_url": "https://betterme-chair-yoga.com/first-page-generated?flow=4190&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id={{campaign.id}}&utm_content_id={{ad.id}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPRuEwGUHaug_sK362tksZ9OEB9Bfkl2XL8S_cBf2PJFK9yBOByn698cyvB7kkaVGbZKwYeXzUC8ZGno1jbJ85GpVTT4ySfcRYSbfMs2MVsyA.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=H7aGEAUTvn4Q7kNvwG1iaqT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwMzEzNDI3ODQxOTc5NTEsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9ca3b1b8ef1ecade&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80NzVGRkQ0MjA1MDU0QTU0QkRDRTA1NUU5QkMwRTQyM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RBM0YzRjEwMTUyRjQ4NTM5RTkwQkZDREFCQ0NBNTc3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-1I2R29-bBxUCKAJDMywXQEFd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzJX0Wp3GWtFLNlYnM9JmxTsESW4zc7DDeXp_Vz0C1ATOQvaLk80_L3cTn2ujBI4gVazsRM5im0koX6uPdautekPjlvQiO4m8C3hFYVmFZwJJmxWXpLpIB62jN0&oh=00_AQV9pZjR2-gYvTb7n4WWMnHMA3wZRmNAgoxQDRyZP5FyZg&oe=6B19928D",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "29135435029473593",
+      "product_name": "look strong again",
+      "product_key": "unverified:29135435029473593",
+      "category": "other",
+      "advertiser": "Michaelll Fitness",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29135435029473593",
+      "landing_url": "https://betterme-chair-yoga.com/first-page-generated?flow=4190&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id={{campaign.id}}&utm_content_id={{ad.id}}",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVKrNdqd1aONjMJih51q9m0x2Co2Mi8F9M4EZO7IDR7pslwZP4ynRv9fu7NootXtiK8QKyvBqRLFQgfMyeniEc7RiCpdQ6NAoAQLfDhsUO7A.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=Ii8QcyBK8LwQ7kNvwG-XecZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTEyMTcxNDA2MzgxMDEsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e563eda65cc2f0c8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRjBCOTg1MjA3RjI0OUREOTVENEIzRUZGQTQ1NTZBOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0QyMTY3RENGQUFBQjQ2RjU4M0EyQTFGQzRGQTJEQzRGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqhtGL1MGLBBUCKAJDMywXQEYzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxC8OSGV-z7LnxO_1FvbFGRkr3QS_hkS_10mMGI16q1sxKS6BqaiEpgFpM4V7GtZ2-uesYP-29FOYc-KOqfMlb48wfJs1eDqnglmdiYdkT4z03jUNmkxrBWuKDs&oh=00_AQUw5NGedQ89mAZqcaJXAJ_oduJPn36cgr6AS09tTMuxfw&oe=6B19AC25",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1086440384395872",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FLA 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1086440384395872",
+      "landing_url": "http://play.google.com/store/apps/details?id=homeworkout.launcher.forwomen.keepfit",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOpi9GSFFlMM6EijPw-QexGFXcL63zIt_VN4cQ6uaYyH4KPG2JJijWSsqW0PdpB2kU9ABhtAKiLEidpSMvAsZYrRZl5_CwIL_CTxGUq1hf_kQ.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=M4HaY54SkjkQ7kNvwHN2-bp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI3NTI1MTcyNzE4MDkwMzksImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b3c16bcfa02c206&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FMDdGOUYxN0ZCQ0Y0ODZEODM4NDRCNjNEQjcwNkFBNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzBBMDc5MkY5QzA5NDRGMjg5NTJGMDdEQUQ2OTU0MkU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaesMvjy9njCRUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwcWg-s-cj6k0Tgoyzh2-EIw31Om6UuGZzNl09GlSsgYfBZx9uUtS7O3hftq15WXCzuSEpHtj6dh8iZ_xBGfAlzPMSN_iyAnvO_mCxbTu0atrETyE2tow7kG8MI&oh=00_AQUhcLePARBrgOpjvHa9lrRl0mI6fFCejAWX7ATX_PH9Ow&oe=6B19AB13",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1739415057729307",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1739415057729307",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM1Ob86P_3rw_a6V7NFSsm6oRDnSrJV5cvZMfVxcQgwKpxp93w3qwCAfu4ika9hzIGFty_W6AeY0yXCL7s3Q4Rnjovv_EaVGRe4B238sAcRFA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=87Sn4KXxeMYQ7kNvwGMcWCX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNjYxNzY0MDMwNTMwNTUsImFzc2V0X2FnZV9kYXlzIjoxNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=da3b0fdb5fa75ba1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NkQ3M0QzM0QwNkE0REI2OTM1RkYzMzJBNUQyOEFERl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I1Mzg0QUFDNkQ2MDQ3OTFBODc0MkM4Q0I3NzdFRTMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-5_6js6iSBBUCKAJDMywXQDsIcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5IEGmSKTbJXwiaxeLXn0uLSWQd7R-Rfzav-jV-ZyGAij3UonFM08HzIx0-orFVHiEif3h9BvqodEmZCvrwvNfCezw8Vqs9ZCSY9-Cbm-_rQD92ZtP10CQFbn3A&oh=00_AQVkJlwvcpXUoxxMt0z0wZfc04YRdwIjtVuECVBhZ0m2Kw&oe=6B197967",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1108898845239612",
+      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "sport",
+      "advertiser": "Alibaba.com",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1108898845239612",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/910463894_1458550923148889_1912720920304013232_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gjHwZLHrgtcQ7kNvwHvArcp&_nc_oc=Adp3LnE6P4ysXMOlqume1YFsIvpycpJplEilhjEOIxu6B0_DyH8_vkcUbZxKSXGXYjU&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_ss=79389&oh=00_AQWTcdHC2eXGzIWkeAZAW0kbcboO91VREvR-J770s0ttCw&oe=6B1990D3",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1456143362624222",
+      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "sport",
+      "advertiser": "Alibaba.com",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1456143362624222",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/906552405_1842779816876581_7648977168946264767_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GzkMGcRDJKMQ7kNvwGpgoM5&_nc_oc=Adp6u1jkiBMnd8KBm83PyT89Th-ZHtW65xakIAzGPFvXUDrGV0eNbhhyRcv4I4IQ9L4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_ss=79389&oh=00_AQUGTe6DWfeJlJMnGG0U1V3HGHBczjAJh_YTV9ATWQMarA&oe=6B198260",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "2043836050337360",
+      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "sport",
+      "advertiser": "Alibaba.com",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2043836050337360",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/907167662_3624122497747418_2931801216940741238_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FuioiQ3LQBUQ7kNvwH4Jl5e&_nc_oc=AdoGc-VSsDEVn4ssXS09pTsTJ_51bMP_579NE7fRrAA11J9wll5u6cb0PRvfOMwzMAo&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_ss=79389&oh=00_AQU4sd2jvSp6THciyXuR4_VbaypGCwH8eWmiCobPWe2lHA&oe=6B1983DC",
+      "video_url": null,
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
+    {
+      "ad_id": "1120131804326400",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FLA 0918",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1120131804326400",
+      "landing_url": "http://play.google.com/store/apps/details?id=homeworkout.launcher.forwomen.keepfit",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNrE51eQTwbeFUOcE3fSiecii1_c9N198ORHxs2aJBrOmKdjtFYvXXfNqj9B_ijd18-3hs3TwcXM4PNDJ3GQV5uMNuPxGC3E4b4RPtgsTQ0Qg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Z7zcMmsC4moQ7kNvwF3KNkD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjc1MDA0MTkwODgyMzcyLCJhc3NldF9hZ2VfZGF5cyI6MzYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d5b29b4bc2c584ac&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQ0FEMTE0Mjc3MjQ0MkM5QjZBQjA0NkIzNDJFRkIyNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMyRjhFMEM0RkQ2MjRDMTU4RTVBMjcyRkY4Rjg2ODg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaI6dvcidr5BRUCKAJDMywXQEBd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zCxOCH5oLwkKQ-5bKAWZIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3fpj1l7mrbczsP0P_HhhSrUfvbVuqF44ebvJJVMoBmlZX5yI7dPQj6beNBlxXw90gGIteSt-SMAbQCPIb0SnRLbkcBGlfB9vH7tD09Sp9xSn5AEmmg4OaPakoo&oh=00_AQVtZTs7W6ZDZEzMEs8PEUpuHs5CaVKNN5fmgQgxYU8xhA&oe=6B198DCF",
+      "first_seen": "2026-12-05T07:30:57.543931+00:00",
+      "last_seen": "2026-12-05T07:30:57.543931+00:00",
+      "active_checked_at": "2026-12-05T07:30:57.543931+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "JP"
+      ]
+    },
     {
       "ad_id": "821447430751066",
       "product_name": "bộ sưu tập sắc son tinh hoa áo dài cưới nam nữ việt",

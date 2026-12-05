@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-04T23:58:32.174441+00:00",
+  "timestamp_utc": "2026-12-05T07:30:57.543931+00:00",
   "attempts": [
     {
-      "country": "JP",
-      "keyword": "duong toc",
-      "category": "beauty",
+      "country": "KE",
+      "keyword": "baby care",
+      "category": "baby",
       "found": 30
     },
     {
-      "country": "SE",
-      "keyword": "dung cu nha bep",
-      "category": "kitchen",
-      "found": 30
-    },
-    {
-      "country": "NZ",
-      "keyword": "organizador hogar",
-      "category": "home",
+      "country": "ID",
+      "keyword": "maternity accessory",
+      "category": "baby",
       "found": 0
     },
     {
-      "country": "AE",
-      "keyword": "cuidado cabello",
-      "category": "beauty",
+      "country": "EE",
+      "keyword": "fitness accessory",
+      "category": "sport",
+      "found": 6
+    },
+    {
+      "country": "JP",
+      "keyword": "yoga equipment",
+      "category": "sport",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 86,
-  "unique_active_ads_observed_last_48h": 343,
+  "new_ads": 57,
+  "unique_active_ads_observed_last_48h": 400,
   "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 268,
+  "groups_below_threshold_or_unverified": 312,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
