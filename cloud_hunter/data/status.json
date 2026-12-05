@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-05T07:30:57.543931+00:00",
+  "timestamp_utc": "2026-12-05T16:33:49.713106+00:00",
   "attempts": [
     {
-      "country": "KE",
+      "country": "NO",
       "keyword": "baby care",
       "category": "baby",
       "found": 30
     },
     {
-      "country": "ID",
+      "country": "MX",
       "keyword": "maternity accessory",
       "category": "baby",
       "found": 0
     },
     {
-      "country": "EE",
+      "country": "SA",
       "keyword": "fitness accessory",
       "category": "sport",
-      "found": 6
+      "found": 18
     },
     {
-      "country": "JP",
+      "country": "CN",
       "keyword": "yoga equipment",
       "category": "sport",
-      "found": 30
+      "found": 29
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 57,
-  "unique_active_ads_observed_last_48h": 400,
-  "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 312,
+  "new_ads": 56,
+  "unique_active_ads_observed_last_48h": 387,
+  "qualifying_products": 0,
+  "groups_below_threshold_or_unverified": 316,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
