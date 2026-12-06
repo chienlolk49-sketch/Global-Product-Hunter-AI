@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-06T12:34:51.422004+00:00",
+  "timestamp_utc": "2026-12-06T20:55:07.967164+00:00",
   "attempts": [
     {
-      "country": "JP",
-      "keyword": "cleaning tool",
-      "category": "home",
+      "country": "IL",
+      "keyword": "duong toc",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "SE",
-      "keyword": "home organizer",
-      "category": "home",
-      "found": 30
+      "country": "UA",
+      "keyword": "dung cu nha bep",
+      "category": "kitchen",
+      "found": 23
     },
     {
-      "country": "NZ",
-      "keyword": "storage solution",
+      "country": "GB",
+      "keyword": "organizador hogar",
       "category": "home",
-      "found": 30
+      "found": 2
     },
     {
-      "country": "AE",
-      "keyword": "vacuum cleaner",
-      "category": "home",
+      "country": "PT",
+      "keyword": "cuidado cabello",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 75,
-  "unique_active_ads_observed_last_48h": 557,
+  "new_ads": 58,
+  "unique_active_ads_observed_last_48h": 529,
   "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 461,
+  "groups_below_threshold_or_unverified": 455,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
