@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:27:42.434929+00:00",
+  "updated_at": "2026-12-07T12:01:48.570597+00:00",
   "minimum_active_ads": 21,
   "active_window_hours": 48,
   "categories": {
@@ -8,20 +8,40 @@
       {
         "name": "support stamina and heart health every day",
         "group_key": "title:support stamina and heart health every day",
-        "ad_count": 42,
-        "active_ads_observed": 42,
+        "ad_count": 43,
+        "active_ads_observed": 43,
         "advertiser_count": 7,
         "countries": [
           "AE",
           "AT",
           "BR",
+          "EE",
           "HU",
           "JP",
           "KZ",
           "SI"
         ],
-        "last_active_observation": "2026-12-07T02:27:42.434929+00:00",
+        "last_active_observation": "2026-12-07T12:01:48.570597+00:00",
         "ads": [
+          {
+            "ad_id": "1866683000975667",
+            "product_name": "support stamina and heart health every day",
+            "product_key": "title:support stamina and heart health every day",
+            "category": "wellness",
+            "advertiser": "Essential Health Finds",
+            "source_country": "EE",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1866683000975667",
+            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
+            "image_url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/778985133_1563691878628072_4075139560395152163_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3ig9dsTdiYEQ7kNvwFAVG_4&_nc_oc=Adp0YtWFyVZR5y_B-JjBe5OwgxET_wEV68umPlwbmN6WyOdV1ZjkTergC_0NtOzwqhk&_nc_zt=14&_nc_ht=scontent-atl3-1.xx&_nc_gid=Gm5KHZ-JiRUpHqwS-N4EEQ&_nc_ss=79389&oh=00_AQXNicEk4S2f6haEnlI-zc3Os_1BV11GcUjN7X2Vbc4RGw&oe=6B1C7234",
+            "video_url": null,
+            "first_seen": "2026-12-07T12:01:48.570597+00:00",
+            "last_seen": "2026-12-07T12:01:48.570597+00:00",
+            "active_checked_at": "2026-12-07T12:01:48.570597+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "EE"
+            ]
+          },
           {
             "ad_id": "1028252830251737",
             "product_name": "support stamina and heart health every day",

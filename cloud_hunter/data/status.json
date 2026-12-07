@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-07T02:27:42.434929+00:00",
+  "timestamp_utc": "2026-12-07T12:01:48.570597+00:00",
   "attempts": [
     {
-      "country": "BD",
-      "keyword": "educational toy",
-      "category": "toys",
-      "found": 30
-    },
-    {
-      "country": "RS",
-      "keyword": "desk organizer",
-      "category": "office",
+      "country": "KE",
+      "keyword": "hair serum",
+      "category": "beauty",
       "found": 25
     },
     {
-      "country": "BR",
-      "keyword": "office supplies",
-      "category": "office",
+      "country": "ID",
+      "keyword": "skincare serum",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "AT",
-      "keyword": "garden tool",
-      "category": "garden",
+      "country": "EE",
+      "keyword": "hair care",
+      "category": "beauty",
+      "found": 30
+    },
+    {
+      "country": "JP",
+      "keyword": "shampoo",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 93,
-  "unique_active_ads_observed_last_48h": 562,
+  "new_ads": 95,
+  "unique_active_ads_observed_last_48h": 621,
   "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 465,
+  "groups_below_threshold_or_unverified": 532,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
