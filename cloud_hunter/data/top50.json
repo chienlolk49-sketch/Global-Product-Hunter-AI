@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:51:26.705038+00:00",
+  "updated_at": "2026-12-08T12:34:30.100175+00:00",
   "minimum_active_ads": 21,
   "active_window_hours": 48,
   "categories": {
@@ -8,8 +8,8 @@
       {
         "name": "support stamina and heart health every day",
         "group_key": "title:support stamina and heart health every day",
-        "ad_count": 41,
-        "active_ads_observed": 41,
+        "ad_count": 32,
+        "active_ads_observed": 32,
         "advertiser_count": 7,
         "countries": [
           "AE",
@@ -22,7 +22,7 @@
           "SI",
           "ZA"
         ],
-        "last_active_observation": "2026-12-08T01:51:26.705038+00:00",
+        "last_active_observation": "2026-12-08T12:34:30.100175+00:00",
         "ads": [
           {
             "ad_id": "3693847204097327",
@@ -36,10 +36,11 @@
             "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.35426-6/791512647_1829904285028374_2230006781502496913_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7Hcxf_V3LrcQ7kNvwEzpmp4&_nc_oc=Adoscm2buKA6JRcCUq0EIPKlzqed8HiJINgnV7bMN5rudZFigdsFudBjdDTvrOzligQ&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=qyjbYl36v4Tapwg2QSkS0w&_nc_ss=79389&oh=00_AQXDYqy926M7Ri7cMl5PB0ScPnD_ZsP-AAkoxLAihsx3MA&oe=6B1A747C",
             "video_url": null,
             "first_seen": "2026-12-05T22:49:06.678303+00:00",
-            "last_seen": "2026-12-08T01:51:26.705038+00:00",
-            "active_checked_at": "2026-12-08T01:51:26.705038+00:00",
+            "last_seen": "2026-12-08T12:34:30.100175+00:00",
+            "active_checked_at": "2026-12-08T12:34:30.100175+00:00",
             "is_active_observed": true,
             "source_countries": [
+              "AT",
               "HU",
               "JP",
               "KZ",
@@ -651,177 +652,6 @@
             "is_active_observed": true,
             "source_countries": [
               "JP"
-            ]
-          },
-          {
-            "ad_id": "1664439525228938",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Ashley Mccullough",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1664439525228938",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/938076638_1141080742233208_176533659375783168_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=RjeBERIaiccQ7kNvwHgRxqo&_nc_oc=AdrrawGemk5-l8dNXyO7Nyz1Nc-1JIKe1ULS-QD7pg-58AYU8VEeZ-uq0LuFhCH0V9s&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQX5tUF_cpKa4pqzOJpQ-OXTTkne1e8PsGh3kmZXvHX3gw&oe=6B1AB304",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "1806148247312178",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "The Health Haven",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1806148247312178",
-            "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/916244181_1651751203415658_4124772626809698663_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5O7HSPlcp3AQ7kNvwHojNmZ&_nc_oc=AdoVhYLG1-PwnS-hIglOn-MUZF13JhO5jdii9HcgShkWyDSegiRycK-w8j3SRXj4Z9E&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQX3NxrvlGEt59wE80mTusuxHNL1lR8r2XVfYzwfvYikRw&oe=6B1AA430",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "1109462571762013",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Rosabella",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1109462571762013",
-            "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
-            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/813282288_1534264475074508_286949806873004978_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dTg4FM77iKYQ7kNvwHAYiYn&_nc_oc=AdpjFeSpYOJylxNrwFTnYFPvlyht4yUvc09RD0e7Slp9oaJy24xaUFIqSqQEMkvZZUE&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQXTRyYL4mW9YMdOyM4LwA-9aQ4SoYUNIErlMUSPpmsN0w&oe=6B1AC44B",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "1751017926119235",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Essential Health Finds",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1751017926119235",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/828164523_1610016617515072_8326348692009205078_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=pTH8CjQ5KowQ7kNvwGdYMFf&_nc_oc=AdpexHbrkz_72mN43LCYrRUPvEJvJZhx36btK92aFH7FLnYvTR3nSulWh3wHoiYStO0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQXTAtr7EptqdWvaRMs1Z_T7_cLw4MomlKeeOy5XimMvtw&oe=6B1A982B",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "1799294711202106",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Essential Health Finds",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1799294711202106",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/829356811_1404204841822166_5416093194403585643_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SJDrMMMWm24Q7kNvwGcwzVz&_nc_oc=AdpJPRCsbnCm_DQh7E5Qg7OBNc2eOKpOowZoEon6LLYgQ64LbRoyV54xoQZdJ7NJmNw&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQUTnnlDSwWSwybL1a3Ze9F7mvOycZZLQAg4qOGzc1LcKA&oe=6B1AC231",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "29656313727302504",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Essential Health Finds",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=29656313727302504",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/829004307_2330876854349616_4103182542423222397_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gsuxl4fDyogQ7kNvwF7GuXI&_nc_oc=AdoV4BbA_XsoHvRL6bymmdtDUhYFV6T7Gry9C1SyT6nvWWIMrYkz5W7AA78u9C27WU4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQWfiROw-9-7lz2CHC_nA_2spZ3CBBnqOflNrtHGd07gJg&oe=6B1A93A4",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "1988954458481940",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Rosabella",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1988954458481940",
-            "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/812030255_1727194919415286_173920378969220644_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XVITF3bdLIEQ7kNvwFMKr1i&_nc_oc=Adr1naePXJ2JbL5EgaMV0VxEONLGSz5alIICkcjcJ1lJV8gtbFw9Us-icSGP3Z0Eyl0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQWwFGM4Os7PKMxyRimsnoocZGDJj_JkVd2MGBjk1lzg3A&oe=6B1A90A2",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "2161158431429751",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Eric Bussey",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=2161158431429751",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/928263332_1316188820675732_274444646466984649_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gUfAWqF6ASMQ7kNvwGq6JxW&_nc_oc=AdpvVaIYOWBKl9R0hl6xI-wC8zN3bwCEnDhsrJkW6bwXxbVN8xVefzvi8iAZeVoWQpk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQWKEWypGf4eweQtC_l0SKu0SdTKnJNJnYxHwNu_oaAoZA&oe=6B1AC54D",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
-            ]
-          },
-          {
-            "ad_id": "2399581377518801",
-            "product_name": "support stamina and heart health every day",
-            "product_key": "title:support stamina and heart health every day",
-            "category": "wellness",
-            "advertiser": "Ashley Mccullough",
-            "source_country": "SI",
-            "ad_url": "https://www.facebook.com/ads/library/?id=2399581377518801",
-            "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
-            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/930213416_1618474520045022_7376483044315526728_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Vuxi6Hv8EDYQ7kNvwG5ZWLa&_nc_oc=AdqgJzI54bwUzAzayp_Y-fQO3OV00SOfM_4_p5WiK4IhapwSgYEgFfOR1pydnHitWpo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=Oi97tCX-S3jR6WwjGCyY9g&_nc_ss=79389&oh=00_AQXIVzg38_SVR95k_-dDHY7qxcVpegb7qlbf0bdbljqxmw&oe=6B1A9022",
-            "video_url": null,
-            "first_seen": "2026-12-06T03:34:34.570152+00:00",
-            "last_seen": "2026-12-06T03:34:34.570152+00:00",
-            "active_checked_at": "2026-12-06T03:34:34.570152+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "SI"
             ]
           }
         ],
