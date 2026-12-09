@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-08T23:46:16.194525+00:00",
+  "timestamp_utc": "2026-12-09T08:01:13.224695+00:00",
   "attempts": [
     {
-      "country": "HU",
-      "keyword": "duong toc",
-      "category": "beauty",
+      "country": "LT",
+      "keyword": "travel organizer",
+      "category": "travel",
       "found": 30
     },
     {
-      "country": "NG",
-      "keyword": "dung cu nha bep",
-      "category": "kitchen",
-      "found": 30
+      "country": "CA",
+      "keyword": "luggage accessory",
+      "category": "travel",
+      "found": 29
     },
     {
-      "country": "LK",
-      "keyword": "organizador hogar",
-      "category": "home",
-      "found": 0
+      "country": "DK",
+      "keyword": "camping equipment",
+      "category": "travel",
+      "found": 29
     },
     {
-      "country": "SI",
-      "keyword": "cuidado cabello",
-      "category": "beauty",
+      "country": "CO",
+      "keyword": "puzzle game",
+      "category": "toys",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 46,
-  "unique_active_ads_observed_last_48h": 486,
+  "new_ads": 109,
+  "unique_active_ads_observed_last_48h": 503,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 438,
+  "groups_below_threshold_or_unverified": 446,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
