@@ -1,26 +1,26 @@
 {
-  "timestamp_utc": "2026-12-09T23:22:28.451297+00:00",
+  "timestamp_utc": "2026-12-10T11:23:24.733200+00:00",
   "attempts": [
     {
-      "country": "BG",
+      "country": "KR",
       "keyword": "educational toy",
       "category": "toys",
-      "found": 28
+      "found": 30
     },
     {
-      "country": "DE",
+      "country": "FI",
       "keyword": "desk organizer",
       "category": "office",
       "found": 30
     },
     {
-      "country": "NL",
+      "country": "AR",
       "keyword": "office supplies",
       "category": "office",
       "found": 30
     },
     {
-      "country": "HU",
+      "country": "IL",
       "keyword": "garden tool",
       "category": "garden",
       "found": 30
@@ -28,10 +28,10 @@
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 99,
-  "unique_active_ads_observed_last_48h": 498,
+  "new_ads": 62,
+  "unique_active_ads_observed_last_48h": 467,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 423,
+  "groups_below_threshold_or_unverified": 376,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
