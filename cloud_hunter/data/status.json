@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-12T11:28:30.443336+00:00",
+  "timestamp_utc": "2026-12-13T03:15:26.681562+00:00",
   "attempts": [
     {
-      "country": "NO",
-      "keyword": "educational toy",
-      "category": "toys",
-      "found": 29
-    },
-    {
-      "country": "MX",
-      "keyword": "desk organizer",
-      "category": "office",
+      "country": "PL",
+      "keyword": "makeup tools",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "SA",
-      "keyword": "office supplies",
-      "category": "office",
+      "country": "CL",
+      "keyword": "neck massager",
+      "category": "wellness",
       "found": 30
     },
     {
-      "country": "CN",
-      "keyword": "garden tool",
-      "category": "garden",
-      "found": 29
+      "country": "IN",
+      "keyword": "posture support",
+      "category": "wellness",
+      "found": 30
+    },
+    {
+      "country": "BG",
+      "keyword": "massage device",
+      "category": "wellness",
+      "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 55,
-  "unique_active_ads_observed_last_48h": 267,
+  "new_ads": 107,
+  "unique_active_ads_observed_last_48h": 374,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 220,
+  "groups_below_threshold_or_unverified": 310,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"

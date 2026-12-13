@@ -1,6 +1,2062 @@
 {
-  "updated_at": "2026-12-12T11:28:30.443336+00:00",
+  "updated_at": "2026-12-13T03:15:26.681562+00:00",
   "ads": [
+    {
+      "ad_id": "1464937401720744",
+      "product_name": "shifting the focus on women s health",
+      "product_key": "title:shifting the focus on women s health",
+      "category": "wellness",
+      "advertiser": "BBC StoryWorks",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1464937401720744",
+      "landing_url": "https://www.bbc.com/storyworks/the-shift/ge-healthcare?utm_source=Facebook&utm_medium=Paid-post&utm_campaign=The-Shift",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQO0GaAI_Znc50Sm2U4QD3fTpgyHFAr8AEgZ5mUvKdmcwisz0ivUsLIeBA9Yk2F_G2FUeVh-VeL7AWCqonjHBssOCsGAJhKELLSbmIOHx02WVA.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=CjTERRl4rcsQ7kNvwFyyMyy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTU0MDQ0MDY2NTU4OTc4LCJhc3NldF9hZ2VfZGF5cyI6MTMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=91eabec6f7035390&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOTc4Q0QxNTkzNzc0QUNGODc1QjM4QjRCRjVCOEQxRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MxMUE5QzAwNUNCNDQxQTA5RjdCNEIwREQyRjU5Rjg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaE0OvIotnCBRUCKAJDMywXQI4jMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lksDHkpX6AEdYY9OfcqnPQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4LGxDqYlyLVmtpG_VX5niRJR8Ebdxw6nLukK-d1n-ohYZPxduDlB-Cj83fP8fHJvgHVYgcohKFojmmi9l2w_VG5UBCfHLuaKX26fS0SSKo4BShZWAOKc8ty14A&oh=00_AQUMYgGGKAUhlbYFxxpsyLW_1Pd3bd8SlcyBpSV62gPJ8w&oe=6B214C0E",
+      "first_seen": "2026-12-11T04:42:40.997535+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE",
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1827349415150540",
+      "product_name": "shifting the focus on women s health",
+      "product_key": "title:shifting the focus on women s health",
+      "category": "wellness",
+      "advertiser": "BBC StoryWorks",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1827349415150540",
+      "landing_url": "https://www.bbc.com/storyworks/the-shift/ge-healthcare?utm_source=Facebook&utm_medium=Paid-post&utm_campaign=The-Shift",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO0GaAI_Znc50Sm2U4QD3fTpgyHFAr8AEgZ5mUvKdmcwisz0ivUsLIeBA9Yk2F_G2FUeVh-VeL7AWCqonjHBssOCsGAJhKELLSbmIOHx02WVA.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=CjTERRl4rcsQ7kNvwGaa3YI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTU0MDQ0MDY2NTU4OTc4LCJhc3NldF9hZ2VfZGF5cyI6MTUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=91eabec6f7035390&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOTc4Q0QxNTkzNzc0QUNGODc1QjM4QjRCRjVCOEQxRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MxMUE5QzAwNUNCNDQxQTA5RjdCNEIwREQyRjU5Rjg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaE0OvIotnCBRUCKAJDMywXQI4jMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5X2rVzVL_BenMFpwj2SslkrHGdQOVyIk0-d7rUwPuORN-a2G-b1Lr2AClwKshjAeAra8w1SjWfToCLpzM2TMqL8D7tn4UayV9bNLniYGC1cNSLbqjypOOKjzug&oh=00_AQUys1YzIfk7IuPwBzHpjYV-M30K1WDtazIPOKJwDZTDVg&oe=6B23EF0E",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "264131045800628",
+      "product_name": "unidentified product",
+      "product_key": "unverified:264131045800628",
+      "category": "other",
+      "advertiser": "Modelling Advice & Tips",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=264131045800628",
+      "landing_url": "https://www.registration.ukmodels.co.uk/teen-modelling-dm-tm/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/273462802_314646080680692_4769094976571060046_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=UPVWuBJw1gsQ7kNvwHxmJic&_nc_oc=AdoX5TCOsDDSVnosJVjw2FWMQeMt7skU9b2YgwhW-uKpCbm0tN4PSHFFOKSTHvNYvN8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQXJsWBDdTyywILIP3gqRp3K_Qga1wK6fhp9pLUo2z8Kjg&oe=6B23FB7E",
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/v/t42.1790-2/273435794_1127752538059036_3329803495867499351_n.?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Ih_8uxSocY8Q7kNvwFUKUYs&_nc_oc=Adpz-8J1b2t79nckI-BYext1HbGj7Y0NKBmOmcDXJLji8w_Fzd54kKVPkgo7aKOom-Q&_nc_zt=28&_nc_ht=video-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQWr6aUPdzEBdEtLKYiNBzSiTXeiBwGczvvnuwU_CCtcMw&oe=6B23E887",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "944484021282920",
+      "product_name": "rolling extra large 3 layer makeup train case with adjustable divider black",
+      "product_key": "sku:rolling extra large layer makeup train case with adjustable divider black",
+      "category": "beauty",
+      "advertiser": "Relavel Bags US",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=944484021282920",
+      "landing_url": "https://relavelbags.com/products/rolling-extra-large-3-layer-makeup-train-case-with-adjustable-divider-black",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOZduWmedAdEBbdGYA3ZkPCZTkSfrRIOvF-QYCp-fUYu6zzqG8UfUPEoP_xTMwOupFpXRLcKuUytl-zFXxXqu8qsngPjYZjbRUVBVvr7j4lAQ.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=A0lGbTa39PcQ7kNvwFHJRur&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwODEyOTAyNTM0MDE2NzYsImFzc2V0X2FnZV9kYXlzIjo3NTgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=554e01fc76c28f26&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NDRGOUIzQTI0NUZBOENFMEY5NEFERkU0MkEwQkZBNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dNS1oxQnZzUmFIa2RQVUJBR19qaExKLUkzeGxidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaY-Z-XsNvrAxUCKAJDMywXQCQAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1ntO_RGlAFxSZps6LbSLHZwKeaL03dKys-3_V2RGN7_Vhuk557-ZTjnKE_YEP96difSc-wPq3EecZVcYGnyl21xXv5sC4oSpmjVJ5SvZ0LiHvM4p_cCc89T2Zc&oh=00_AQUtCqQyOpg-5NyAKf1aAXDfKvdMKam7_tkX_QCTYRuVTw&oe=6B23DF5E",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "3092008617656905",
+      "product_name": "everything for face paint makeup",
+      "product_key": "title:everything for face paint makeup",
+      "category": "beauty",
+      "advertiser": "facepaintshop.eu",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3092008617656905",
+      "landing_url": "https://www.facepaintshop.eu/catalogsearch/result/?q=moira",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/811748713_1399807528200191_392487259887890981_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2i7yVdGDZTYQ7kNvwFBScOc&_nc_oc=Adogqk8S4KHpH9z94ej_t5dO6WpEsmWWlVtzG6sPgaXuRfiJMU_eh-xVD-NTI4f5XlA&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQU4zzuO1R40dbuesAdU1ARdDeyN0pZ4s046JBDBiKdExQ&oe=6B23E133",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1088432753775240",
+      "product_name": "sets bundles questionbeauty",
+      "product_key": "unverified:1088432753775240",
+      "category": "beauty",
+      "advertiser": "Question Beauty",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1088432753775240",
+      "landing_url": "https://questionbeauty.com/collections/sets",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/789651942_1558808295710288_7745412442332463221_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WOHIxDtpYSgQ7kNvwFUJakw&_nc_oc=AdpEFCNMUrv9IkB6wUdic1QmhljaKVeCV2na_yHmnu_8h5eD95gn22Y_Zaz_sR7zBAk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQUH2jrXh5FTJDlPaKNLoTwhVSc4I_8iP1UDbTq1-VpQ8A&oe=6B23E50C",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1274302108176648",
+      "product_name": "odkryj w empiku najnowsze trendy i niezbędne akcesoria do makijażu zaczaruj świat swoim wyglądem z",
+      "product_key": "unverified:1274302108176648",
+      "category": "other",
+      "advertiser": "empik",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1274302108176648",
+      "landing_url": "https://www.empik.com/zdrowie-i-uroda/akcesoria?utm_source=facebook&utm_medium=empik-perfo&utm_campaign={{campaign.name}}&utm_content={{ad.name}}",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/424967634_1370448286952180_2963783425978421733_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bdzjM7HKlBgQ7kNvwFTeqe2&_nc_oc=Adrf387Jy33-i5iwB9ChTERxETmW0xl22HvutfH-a7zn8whzNK8owuJfzYgWF7vwEG4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQUkeBMA1EONdVMqWrvNdp8ZOTXsDwo-Dqi_SUOuhYhjQw&oe=6B23E3BE",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1148801460805440",
+      "product_name": "no drill over the faucet sink organizer shelf",
+      "product_key": "unverified:1148801460805440",
+      "category": "other",
+      "advertiser": "Envyfancy",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1148801460805440",
+      "landing_url": "https://envyfancy.com/products/no-drill-over-the-faucet-sink-organizer-shelf",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN9JlmK90UrRIVFJ09Yd2A_sENTDA5tdqV41G_q0rX6aQI3XbiYJQG-Yz5GuknLvtcVAmHMwlpXnntqjMy4efbkNDRma9ib32_wRUW2owQj4g.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=m7gy_-6HV6UQ7kNvwF5Kede&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MjgwMjE2ODg2ODYzOTYsImFzc2V0X2FnZV9kYXlzIjo3MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f791acb49177e600&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84RkVENzdCRThCREI0NkFBQUQyMzRFQUYzM0I4NTJFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzAxRkNBMzBBMjM2RDQ2OUE5ODI4QzA3NDFCQTFDOUI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb43IbnqqvkBRUCKAJDMywXQDUiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2L_Tr9a2HnWs4giCeiBj41l4JnkGbjHMc8WII1Vgy0bOMoX3MbP45zJg9AkcZxms4Zzh8xNTZlQgShW4HwLivfejhcU54o1EAjAhxPdX_XNWCCE5gLc9hMXtcU&oh=00_AQV0CCL_dctK1CsizDZq5MPu5piFdi4mRHd9ElupfuNJ3A&oe=6B23D710",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1514754250492161",
+      "product_name": "qingdao gambur supply chain solutions co ltd",
+      "product_key": "unverified:1514754250492161",
+      "category": "other",
+      "advertiser": "Qingdao Gambur Supply Chain Solutions Co,.Ltd",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1514754250492161",
+      "landing_url": "https://www.facebook.com/1263582313512852",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/907374985_2632565703929889_7019194303730490455_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0Q-Tfzl7P1kQ7kNvwGD-aH4&_nc_oc=AdpUWywl8g_npbrsvceUohVfz6h13Kp7S25CqhnNwDcA6IPPNmqaspfY0Ry7tlftCEY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQUt4eAsSBq6HrecxqVt2iN6WDOzz6B3tBMTPdOvu1bd3g&oe=6B23F4C3",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1165911626026584",
+      "product_name": "vanya led mirror vanity case",
+      "product_key": "unverified:1165911626026584",
+      "category": "other",
+      "advertiser": "Pomme.",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1165911626026584",
+      "landing_url": "https://greenpomme.com/products/vanya-led-mirror-vanity-case",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOcahY5hqiOW3kkUqBaHAf8sICs4HD5KLn1hLHPJTwYH23YiQ9N4OuCp6Ez1betkxk0hRqZAzKI4ff0-b167bOpZGv1Mky5viftYuzkedugsA.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=9BcIfIQMcx0Q7kNvwHti_xx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjMwNjI5MTc5MjQwNTM4NTcsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c1d273de07500da6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xODM0QkI0NUNFRTk0ODI1QjhBQkZFQzlDODYzMURGQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Q3MUZCOTFBMzY4QzQ3MDQ5RjFCMjdERTgzOUUxQkZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCjbftpO3wChUCKAJDMywXQDAAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2zWvB5sO52F_32tVLMkl2uXKf6FzVNLPV7llipMG25Pm3jNfT091S5Vr6oaVSA42Tak2OFMsk0of9ZZGWILXXM2rb_5NJv7h2M5toSakkYJaUcrxgAfRiXCWPk&oh=00_AQWXqsSwO7zSosbhgiN-l4A8QmaxlFF7wItEr87wWviDqg&oe=6B23DAA2",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2670435450085285",
+      "product_name": "source packaging printing on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:2670435450085285",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2670435450085285",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/906883754_1674899790711446_8871920298349248071_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=UJate5xje1kQ7kNvwGHUinl&_nc_oc=Adr-5g5NvsVfGjnxyjrADL48CkIclvfKNfxh8y2BAtoXKrgOuh0pjIDmHqIjdvdcugY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQXb4z7d_urOJJRwsAINIrSFRSTQ1T-796ufRga_IZ0DQQ&oe=6B23F586",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1612412773648007",
+      "product_name": "calmer skin even tone real glow",
+      "product_key": "unverified:1612412773648007",
+      "category": "other",
+      "advertiser": "Frøya Organics",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1612412773648007",
+      "landing_url": "https://froyaorganics.com/pages/fr-ya-organics-hyper-potent-arctic-balms-for-mature-skin",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/770609174_1776776686684948_492844772262443187_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dRe2673xI_8Q7kNvwETAr61&_nc_oc=AdqEQCQMH8NPbXOhLR-pB8eNjd4wG5pYo_aKLdi2Tz-wyDE0vMxg0Ayd0iERfnvdE3c&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQUgIGvVMoIrU4Q45DHRpzIkIeauBiCNQ1-StozXwd-f5Q&oe=6B23C5B8",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2266304250829059",
+      "product_name": "learn to create ultra realistic ai videos that pays",
+      "product_key": "unverified:2266304250829059",
+      "category": "other",
+      "advertiser": "AI Video Bootcamp",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2266304250829059",
+      "landing_url": "https://aivideobootcamp.com/start/",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNleLnZM-zf1LUxHgxKDeIxCiatj0aLlQYH_whUkG-myeY6oT01kd3StKiY6LNgzluNoOj13OgHh2EmB8lu_8BEvbiFnhWIfUd_WBwuVSbBnw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=DtGp269R69MQ7kNvwFTRnKI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMDU3ODgwNjg5ODMyNzYsImFzc2V0X2FnZV9kYXlzIjo3OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=16cecb15029bad4a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTREN0I4RDU3OUY1NkFCMUM3OEFFNTNFQ0I4NTNBNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGNUUxMjEwQTk2RDREMjFCNDZCOENBRDg3MUM5RTAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYx-OQq-32AxUCKAJDMywXQExd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwMuiHSSfCXiHwLyKpl8hzuP98Z6ltmg37tcJjaMcL0GBseA_XRdhg07WFqaOfbaxTY9jC4m7evT3OdPK6BShdt_GGHXCmavkzWz-7O0eWPr7Yt95dK3pmkVlR8&oh=00_AQXptQ7o0X3-T1k22bA12uKJiNX5eI0DTowt99qQEXlFZg&oe=6B23C994",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1703983508036128",
+      "product_name": "cordless mini heated hair straightener brush portable rechargeable hai",
+      "product_key": "title:cordless mini heated hair straightener brush portable rechargeable hai",
+      "category": "beauty",
+      "advertiser": "Hailoyearn.LY33",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1703983508036128",
+      "landing_url": "https://www.zenblux.com/funnel/news-mini-fringe-comb-2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOe3XRpi0chuOXDWqIJbI3jv3UTryfoSmz1BggnMpWVz3wj-_PN1IcKHvSIVJHo_bZgAJDZlr3_MSV_7LyEO4JNLBaWuM2w9r-0RCOU5IOTvg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=5EeiDDtqiAEQ7kNvwH00557&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzEyNjEwNjk3ODMwODEsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e7c341b4a8ecea48&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zOThDQThCMDI4N0Y0NEI0ODJGOUMyRDYyMzVDQUU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JFNUI1QjMwRkRDQTQ1MDNBOTU4NDE2NUQ4MjI3OTYwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSwLPjh7iCBBUCKAJDMywXQEuzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8ppcbwUwPLV3shbR_UyvHTHDIQLl5gaVRD4b-TXQd7mSvn7l4bhWneOOExK1yLM621iQ43WCWlhIJBTLQ3xWREWuUMP1oNS_16IyryXRNnatfeY8xbWfeHTpu8&oh=00_AQX7ZXukzpRo-2zJiYvP4mvy9Y3dVs6GPYP-mgFXavNojw&oe=6B23DF76",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1133464343011247",
+      "product_name": "cordless mini heated hair straightener brush portable rechargeable hai",
+      "product_key": "title:cordless mini heated hair straightener brush portable rechargeable hai",
+      "category": "beauty",
+      "advertiser": "Hailoyearn.LY33",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1133464343011247",
+      "landing_url": "https://www.zenblux.com/funnel/news-mini-fringe-comb-2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOe3XRpi0chuOXDWqIJbI3jv3UTryfoSmz1BggnMpWVz3wj-_PN1IcKHvSIVJHo_bZgAJDZlr3_MSV_7LyEO4JNLBaWuM2w9r-0RCOU5IOTvg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=5EeiDDtqiAEQ7kNvwH00557&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzEyNjEwNjk3ODMwODEsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e7c341b4a8ecea48&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zOThDQThCMDI4N0Y0NEI0ODJGOUMyRDYyMzVDQUU3RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JFNUI1QjMwRkRDQTQ1MDNBOTU4NDE2NUQ4MjI3OTYwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSwLPjh7iCBBUCKAJDMywXQEuzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1t2fLSjDOlC_TtczqVnQDHtziohcYdEHswQI51w16SSvI5MGyr4iGsyGyoChJyy-a52jOyni0G1l2jaVClcaX2nD6zO2lsgTJYt7JXe3uMhaInrnhAtssSFlbA&oh=00_AQWcgObCVzfmkOGfTKtA-Jv0sNOXIJ96Sa3Y2VsNRFjlGQ&oe=6B23DF76",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2906424943039041",
+      "product_name": "lush lashes at home",
+      "product_key": "unverified:2906424943039041",
+      "category": "other",
+      "advertiser": "VeyesBeauty",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2906424943039041",
+      "landing_url": "https://veyesbeauty.com/collections/cluster-lashes",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMbh9X8BG1MqlL4_--D8Z4RMMEDfl0ma0NQGoBSoGhTCTrF0xhqmbG3FeJF3BcrJmqXnz8p5USAvZC4f3VhWv_LQWM4MwWO-OfCed_1yfGo5w.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=_BQ3WvLMTJkQ7kNvwHPq9wR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjg5MDkwNjI4MDEyMDA3NCwiYXNzZXRfYWdlX2RheXMiOjM1MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjkyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2892868b81c48bb2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DRTREN0VFMjJGMUYzQUQ3MDQ3OEFCOTJDQjUwRTc4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNCNDZCNTM0OTVEM0U4NDIwQUYyQzlFNDE3NDg5NjkwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUvNaFyZGVAxUCKAJDMywXQFcTMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8BL8p1gn3uOXsUBLxA_q9GbrjsTypgMeFOWwM67KtucWuEzddSNZysHUXVXFate-99XTZmynqWR_zaxR0ZyZhcuMOxC_RUJn68b1XFigNcbDopEy6DdTSIUhro&oh=00_AQUdPLYeSOQ5HU2ZZiL2e1VyMkuOS0QFQ0d-AVhh7PmuUg&oe=6B23D5C7",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1661886468766464",
+      "product_name": "black friday up to 50 off sitewide",
+      "product_key": "unverified:1661886468766464",
+      "category": "other",
+      "advertiser": "RIKI LOVES RIKI US",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1661886468766464",
+      "landing_url": "https://rikilovesriki.com/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/930678997_1961494411479033_6790338208269383214_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xuJI_OUoZwEQ7kNvwF5QGaj&_nc_oc=Adr2l3qMk437cd4OCZgZhjTvXbDIUuHOiEGrV88hTVtu3ebsIRsjA2Y_Y0ci-Q6FXec&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQXdJfJ8M9fyPcMxksL3nswUOUTE6LcBONh6ySeWb1TC1g&oe=6B23D16B",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "935222502859633",
+      "product_name": "luxury anti wrinkle foudation stick",
+      "product_key": "unverified:935222502859633",
+      "category": "other",
+      "advertiser": "Groovyvesper.up",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=935222502859633",
+      "landing_url": "https://www.groovyvesper.com/products/luxury-anti-wrinkle-foudation-stick",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOqEnqsvKdyVDXSfet0iyEpNLue01dKgqSpSu4ZmgVLJEHSDSDpDflL8BQo9FFlTTCsuTn4-rxQ_2Y0QL1Gs7tsE6Pmy-Xgt8IQo6S2FcMPsA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=5lkLjncSw2kQ7kNvwHV-hBn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjg3ODU4Njg2ODMwNzQ4NiwiYXNzZXRfYWdlX2RheXMiOjMxMSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjExMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=518a65237f7dbb92&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82MDQwRkFEMzE5RkJFOTNDQzAzMzVERjExN0Q2NUFCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NERGMUZBOUY5Rjc0NDg3NDlFNEIwNDE0QTdGNDhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa82ISjvsSPAxUCKAJDMywXQFvKn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2V8VHCu8CaaPlqEPop90madLbd2capFWGYVNfwK8yPioV3q85RvWDWrzENhZf_v8tPY5Cpyc2hQTXjFN0j49oYlGssaS2aKyHS5l6NZ7EMlnJEvqFqif7p0e9A&oh=00_AQXr-rcWmF0mZqc3eR-uqrorXM6HDNiiE95k-7GDATCRiw&oe=6B23F015",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1601151605364081",
+      "product_name": "launch your online business with betterme creator platform now",
+      "product_key": "unverified:1601151605364081",
+      "category": "other",
+      "advertiser": "Tori Business Growth",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1601151605364081",
+      "landing_url": "https://creators.betterme.world/quiz/flows?flow=2609&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id={{campaign.id}}&utm_content_id={{ad.id}}",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/904775530_1840478847267170_1714750908055017301_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9r0tzG75kmEQ7kNvwEFVTLH&_nc_oc=Ado4JmRhwmpZJiaGJ0treKFzSBPOLdtNIasN4FqYWY1AoRtYCAOlgmhH5F5lrV3cwMY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQUfD5j119JsEYOoiG3l4y5Qw5fIu5cMss-HpBpQa7OhVA&oe=6B23D2B8",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "29840255128915268",
+      "product_name": "xtreme cluster lashes",
+      "product_key": "unverified:29840255128915268",
+      "category": "other",
+      "advertiser": "VeyesBeauty",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29840255128915268",
+      "landing_url": "https://veyesbeauty.com/collections/starter-sets/products/xtreme-cluster-lashes?variant=49338771898679",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPhu-HsWAZMMgybscjP2cbzQx2jtuaaeH8QV1fCx3aiNwckZXLvS8Cx2y_-GH9WIGnPw4pLTvXUiseUG_6bSNLRIdiLyoyUQuIhIEfB_Hxpuw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=FMc48bGEAesQ7kNvwGnG-5J&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMzA1Mzc0MzgyNDgwNzEsImFzc2V0X2FnZV9kYXlzIjo3NDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7fde12fe0574ab05&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNjQ1ODQyOTM3RkExQUZDMjVDNEM4REZGODgyN0I4Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dDTmY2QnM2LWhsS3Fyb0JBT0FCcVZ3OE1BcFVidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO8p2u2sqvBBUCKAJDMywXQGuBDlYEGJMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5Mb4pzgbJBDxOwB6EO6k-FNdRakLrkgwoRYG1nhgKo1-jRnMW2kNiMLcNR6MbDWcAkStOD2zQ68i_MK_aTKcrT4ZBefnvFAbNDZlP_XD_8hEZBhFaTMGm9EnKI&oh=00_AQVyE_kxmg4JEX__zdZRuhUy-Z8NhgWA2dFC2MI8CnDNMw&oe=6B23DA2D",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2180180295953927",
+      "product_name": "xtreme cluster lashes",
+      "product_key": "unverified:2180180295953927",
+      "category": "other",
+      "advertiser": "VeyesBeauty",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2180180295953927",
+      "landing_url": "https://veyesbeauty.com/collections/starter-sets/products/xtreme-cluster-lashes?variant=49338771898679",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPhu-HsWAZMMgybscjP2cbzQx2jtuaaeH8QV1fCx3aiNwckZXLvS8Cx2y_-GH9WIGnPw4pLTvXUiseUG_6bSNLRIdiLyoyUQuIhIEfB_Hxpuw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=FMc48bGEAesQ7kNvwGnG-5J&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMzA1Mzc0MzgyNDgwNzEsImFzc2V0X2FnZV9kYXlzIjo3NDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7fde12fe0574ab05&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNjQ1ODQyOTM3RkExQUZDMjVDNEM4REZGODgyN0I4Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dDTmY2QnM2LWhsS3Fyb0JBT0FCcVZ3OE1BcFVidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO8p2u2sqvBBUCKAJDMywXQGuBDlYEGJMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxZNDZlxczwsCBTRQ0rVYPRns9uf56KP7nDN9JbvBtuoRPVX6YvHqm826jukX8wQb0gnfQyAzOcJuhaqnd5T6BFZyo_skntMUha_Pg8MjxeUkYZWFSDqjpQ_Zfg&oh=00_AQUL2QyCnO9POvO3uNjcLvDYDtnQnht8MCkiFerZ4EmlPg&oe=6B23DA2D",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2158903224692852",
+      "product_name": "superior drummer 3",
+      "product_key": "unverified:2158903224692852",
+      "category": "other",
+      "advertiser": "Toontrack",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2158903224692852",
+      "landing_url": "https://www.toontrack.com/product/superior-drummer-3/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/685009460_1852794155398860_6841052518607161278_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-TEOsbKor08Q7kNvwHUxivo&_nc_oc=AdoGEM8QLC3QyVvN9Ua2UKaip0DM3TLck5_GHsOynOnrYjdHgfyHfb8NTtR_LjU1t-4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQWmqFJ4jTvBgOpAxWQWJgSKM8uB0RE-EddGHcI0HRVHdA&oe=6B23CC81",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1485925553503459",
+      "product_name": "cordless mini heated hair straightener brush portable rechargeable hai",
+      "product_key": "title:cordless mini heated hair straightener brush portable rechargeable hai",
+      "category": "beauty",
+      "advertiser": "Hailoyearn.LY33",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1485925553503459",
+      "landing_url": "https://www.zenblux.com/funnel/news-mini-fringe-comb-2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN3Me7-sKVJzPqZNf1bMaS8SY37PEfDCHdmr2aLEj0oxHDg-YphBIA3mMWrtpNhtF9KHceIYynsIjy_WY9R-tYxBJwNvxwS2rnqzUoVDMzilw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=_ty6LGYzur0Q7kNvwFE2xhr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MjA0MDMxNTIzODM1MDEsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a3a2fa01f305a464&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMEFFOEI4M0UyQkQ0NUYwOUU1QTEwQjhBMDM0RTI5Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGNjU0MTcwQjNDNjQ3OUE4RkYzODBBMTYxOEYwQjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaauPeztOm7BhUCKAJDMywXQFB1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzYhTrTASqw5aQsanV3x1rEmggz1ixtjKfz1nOwDjn6GzQE9lzeNbIH8k7rmhN5i9dXajvAbjLYWVcieP7Vom-kmvkqhE1IPsKAZAI5DSfMmpl1ZzSMw7O4hhPA&oh=00_AQWA3JiXrdr3VA1VCF5HGx_mxUft1WKyGEQdkdpHaYtNBw&oe=6B23F7AF",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1080674951460719",
+      "product_name": "a chapter in color",
+      "product_key": "unverified:1080674951460719",
+      "category": "other",
+      "advertiser": "Question Beauty",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1080674951460719",
+      "landing_url": "https://questionbeauty.com/products/a-chapter-in-color",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/787873197_1050585504263730_144936641614925408_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6Tv3i2hxU7cQ7kNvwFGIlux&_nc_oc=Adr81CoA5zgILu91Xj6DeXBimFu-u4YmP5cBY4QANBKeqS0U3BGcU4nKzyiLWHl2OOw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_ss=79389&oh=00_AQU2BFbeq-BgMKELR7ahuRWaKwmGrbDKozkXoE2gjM03Qw&oe=6B23E636",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "1142853148531434",
+      "product_name": "high-precision tweezers",
+      "product_key": "unverified:1142853148531434",
+      "category": "other",
+      "advertiser": "Foihletpath.HE28",
+      "source_country": "PL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1142853148531434",
+      "landing_url": "https://www.zenblux.com/funnel/news-high-pre-cision-tw-eezers-m-4",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN32D5FGjyxkRF99BNDejwAQrdVgnkoKSwA0mgNmSnP1HGQrJcrfPamHbv-nZNv1qtbN2cRX7iunPRphYGBsSVE7LKnpA7mQzNJUlK26sWK0g.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=lrNfklzlwqEQ7kNvwHr8kIj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI3MDQwMDQyNjMzOTI5MjUsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e9c881e43326831d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ERTZCQTc0NUU4MUE0QkExOTEyOTMyRjQ5QTUxOTIxOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzI5OEZDNTlBMTg4OTQ0NjBBN0NCQjJBNEJGQzVDREEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa62rnZ4dHNCRUCKAJDMywXQD_mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7_1i3ZqvFqCnfphbPL_yLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxBLB25B7oX7ssbMpmm-4z1A2aUaSNfFzt-1AAYPYzVBrCVkAgHOv-pcwvkNqJ8EGgjZvMVkretDUC_OMVPlViKWdt1mNuitCzLe1GgTPWLDFh5PBkiuRTU_0dA&oh=00_AQXLiLqGcKdrW8heUz6HW0UQcfNX-a1w8sFANvLAXWQRmw&oe=6B23F3F8",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "PL"
+      ]
+    },
+    {
+      "ad_id": "2036871433846026",
+      "product_name": "source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "wellness",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2036871433846026",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&cid=100002908",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/370042501_260123006838410_3766219895986399427_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nJrKoKo4geQQ7kNvwGJu3GE&_nc_oc=AdoQsmwuKE-DJG1wp4TMHbJI2jf-yXawYC_g5pDYXc0hS_nMz8KuOy3L6R1enaS9Bxs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQX_OxKpoiyr_Jew3376H5dJYjvjPqUtbNWjDPrLCOgmDQ&oe=6B23DC35",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "938806749151374",
+      "product_name": "source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "wellness",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=938806749151374",
+      "landing_url": "https://m.alibaba.com/lp/brand-nv-mobile.html?src=cpm_fb&sub_channel=dpa&link_type=campaign&biz=brandwall_linghang&campaign_type=brandwall_linghang&company_id=292031184&field=BRAND_AD&comp_id=292031184",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/703232942_2445828442521731_637139157295707596_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rtt4qDmenZkQ7kNvwH2avcg&_nc_oc=AdoDVaZrSz8wyxBYuHYkwVn4joFb9UkfCmZYwhrTcX9FczesQiqNOxpUnzNzkjd3BeM&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQUFfcXcyoN0ePlK8Rh5o5KjTTw0w-eQ4RRkPEbyW1WnUQ&oe=6B23D981",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "2090320211653985",
+      "product_name": "source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "wellness",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2090320211653985",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/870669571_2047451189287702_845491104943077813_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-IhJrWzv3SwQ7kNvwGPeA8I&_nc_oc=AdqQU-xdArQGLNHTCAH9TbkDO_2knm_Q8ArJyObk14WQn6bKr5du_5NKz9qoFsgCmg4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQXWfOpUDhymwRTXXbPOCe6OkW7tNMZ4x0EBhUPsBBTuAA&oe=6B23D2ED",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "4618484118382292",
+      "product_name": "source beauty on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source beauty on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "beauty",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4618484118382292",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/906553300_2554520781736727_6250020989748543159_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=s4BuKuhj4CcQ7kNvwFHyvVF&_nc_oc=AdqEDgoDIxCgsS29giRIx0YAKxQp23PB725ebY_vCb-QTnkxK6cKc-ynGypqpwizZks&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQUHLqZpKd_sP_bwkQzONv48GeNIdkGEpcnsqwf87wJYFA&oe=6B23E713",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG",
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1778686456731745",
+      "product_name": "source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "wellness",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1778686456731745",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/863471785_4559992004328647_1197650984650746168_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Rq3P_8FUq_0Q7kNvwEdWOCW&_nc_oc=AdrIQS4BiB50n9NtMoDMSdceX_Qb94aLPApp9DMVbp-VSUUAufxs_jh2xKnqgJEXWZs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQXz3tdRWyvbpyEI45akvYi8j8Pn_5totv-0lZKijDwPzw&oe=6B23EC3C",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG",
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1820120419063338",
+      "product_name": "source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source health care on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "wellness",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1820120419063338",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/910319011_1850751255942243_5104292723201819243_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=qjSh47kcAMwQ7kNvwHFicar&_nc_oc=AdpWaMsxevoM8kJU-xNBDPPpyDf2hFWdTj-pFezXIEKREC_bOlrwV7-lUA_8GR96wLg&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQUQ0132LViC8zz-bmE-tEoe3wB0Af62-opQgOKy_e672A&oe=6B23CFB4",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1105771702337050",
+      "product_name": "vitality magicpro 3 0 vagus nerve wellness device",
+      "product_key": "unverified:1105771702337050",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1105771702337050",
+      "landing_url": "https://myvitality.store/products/vitality%E2%84%A2-magicpro-3-0-vagus-nerve-wellness-device",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO2KatMwpiPBIAcIsIV9MEgGGwavhT1pAY5CS7mfwQrnVJ6EVVi5foBXXtannqUmvIfVzmUIgLMfUBVZs1h9Do8o3hTUvuYSTsU6TcYlV2Hqw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=Me3TyW4728EQ7kNvwHGBBx2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5MTM4Mjc4OTQ1ODI5OTQ3LCJhc3NldF9hZ2VfZGF5cyI6MjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=67e699a96a5c685c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GMTY4RkEyOTY0Q0Y0MDlFOTM0ODZDOTc5NUJCOTAzN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc0RjM0OTFERTkwRjRCOTdBQTU3QjMxNzVDMTdBRDk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb20PXeh8fCZxUCKAJDMywXQFoXbItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5_PRtuDHe-NAD2kHX1iEe3qqu9b9CtoEG4MeL-coz4G_Y3gaarkWZ95oZPtgfSWPYnE-zikqkPNVpUtYV0i_P6k-2gju8K61GHEe6tDeRHKmfC8j5hStHAqkcE&oh=00_AQUBIP4d_aBGHeG4CBa6mov3NpwysZuXT3bNn49VdbWnLA&oe=6B23D291",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1710132473995805",
+      "product_name": "vitality magicpro 3 0 vagus nerve wellness device",
+      "product_key": "unverified:1710132473995805",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1710132473995805",
+      "landing_url": "https://myvitality.store/products/vitality%E2%84%A2-magicpro-3-0-vagus-nerve-wellness-device",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO2KatMwpiPBIAcIsIV9MEgGGwavhT1pAY5CS7mfwQrnVJ6EVVi5foBXXtannqUmvIfVzmUIgLMfUBVZs1h9Do8o3hTUvuYSTsU6TcYlV2Hqw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=Me3TyW4728EQ7kNvwHGBBx2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5MTM4Mjc4OTQ1ODI5OTQ3LCJhc3NldF9hZ2VfZGF5cyI6MjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=67e699a96a5c685c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GMTY4RkEyOTY0Q0Y0MDlFOTM0ODZDOTc5NUJCOTAzN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc0RjM0OTFERTkwRjRCOTdBQTU3QjMxNzVDMTdBRDk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb20PXeh8fCZxUCKAJDMywXQFoXbItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7TRljrE5ehgYXIbcqigX8PZLSb__Dpz2LN8V-HYMapIqZdjX_4Hp3ZVo9eVT8Tf_MnkUliYUdrVULzzM77fc-4f__eyQXVqWN9ce_LrmRcj3g0h8MU87rcHUOw&oh=00_AQUPKkVWADbGlTkxHypjuN1gDL73qOW-P7gI_DL7XXWM6Q&oe=6B23D291",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1701990824933861",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:1701990824933861",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1701990824933861",
+      "landing_url": "https://myvitality.store/products/magicpro3",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMqg0Mc-3vxMxHksv1VP9iE-8T4ON5AKRK2tn4sIai1MwN_eojyCUSICC0yPalaQ5K60cp518tse5qCJcd-wkHoC2ANUsOvQQ-si9MoBxa99Q.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=vfA4frTrJ9MQ7kNvwHVz1HI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwMTM3MDg5ODI2MjEyMzAsImFzc2V0X2FnZV9kYXlzIjo4NiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a6ab5a35d6abef20&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BNTRDRUUyMjc5RUQ0NEQ0QUMxNUJDMjVCQkVFMUJBRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzIyNEZFOUEzQUQ5OEY3Q0U0NjM5NzFCRDg1NDFDMTg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbc0LiJpd2TBxUCKAJDMywXQELMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9IBFB6c-CaG7KiOToa-2HmuCRtPpa-HleT_IbTtPru8UASICQGJzSiGgsYEvV8papM5lzhEziOoCmWqp0pHCStZ9UEfoPtzLZUXZJUGwWX-kUAmU7IWWHWb-yQ&oh=00_AQXg8yEBKck3ptQeZ4Dt5VcJFRhnj3uQ0JfZXCBm8iWk6w&oe=6B23CE4F",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1676756146678758",
+      "product_name": "this thing is a game-changer",
+      "product_key": "unverified:1676756146678758",
+      "category": "toys",
+      "advertiser": "Trivaze",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1676756146678758",
+      "landing_url": "https://www.trivaze.com/pages/trivaze-neck-massager-ms5-hh",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPPF0WPQLDIYfs80AWCdJcJuNP_Jn5HgLyxKGpa895390xylegOP_HSPqNqaxfdwxbz7a3k1t67_cN8bh_G3fh9vlNR_Cd4Wy5WUkhnUA.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=TrorIe4myoEQ7kNvwEw_Xj-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTQ2MDM3ODQxNTg4OTU2MSwiYXNzZXRfYWdlX2RheXMiOjIyNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8TiJFYvLMki2aZTuB8f1lDZTi7eRV23tkDsiQRhn3Qe0gAu3cJ1Nyea2GGi0RIITjSMeCQqBaU20-osIPIfQS5KHgERE0Mg-r2pgBIhbgQnrDb7Kt-QHoRnz_8&oh=00_AQX9l4_Oo6VJYSoUcDfwVFRX6n-UNsbXT8sNdOCYLXHBVg&oe=6B23C851",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "913836205027952",
+      "product_name": "mini necklace style neck massager 4 modes 9 intensity levels 3 heat settings smart dual pulse pendant design",
+      "product_key": "sku:mini necklace style neck massager modes intensity levels heat settings smart dual pulse pendant design",
+      "category": "wellness",
+      "advertiser": "SpiralhappyAb",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=913836205027952",
+      "landing_url": "https://www.spiralhappy.com/products/mini-necklace-style-neck-massager-4-modes-9-intensity-levels-3-heat-settings-smart-dual-pulse-pendant-design",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOWRAO0QXwnGdNI3RywO1I2Ial4WjHxrYugKFitZlSf0M7Tg294goAF_JZdqUQ6_RB4yNdyRlOOPW8ImRRb12oHrRquncqEWUUAA5GfHT-rUw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=k5ah2xSX1R8Q7kNvwEAzOsR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDAzMDkyNDcwMDkwOTAsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=50051cf56bbb9a11&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82QURENTM0Rjc3MUE0MUI1QjY0RUNDQzM4NENEOEFBM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzAzQURGMzI0RDQ4QTRDMjVCRUFBN0QyRjM1N0M0M0JGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEhY-vjPDEBhUCKAJDMywXQCSAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9JpVmyuwGRxKqyBZMtmUotLZygSnS6BRE4vBDtFiA5LhmfB_0tWt5YvIoxKT79qPDm-rgz0qAzfOFdeO2t2MCFGvoPfL2aq8ur5rhZdkNiG8Ck4As5rqZ1qLoU&oh=00_AQWzH3j6LMLeROUOW6nXFZwG2a_pBFvuUZJG_JhBfVU_-w&oe=6B23D033",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1151247570578113",
+      "product_name": "source medical devices supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:1151247570578113",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1151247570578113",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/866164401_1501785108665483_3835399897677469582_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mWAxDWzLizQQ7kNvwHoruew&_nc_oc=AdodFjwK3QfEkmToap4Xx339Oxfp_QhiYrJ_Z2FCwMTUleN7EFYeYLpNH7KrzTzCbsM&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQVgllTQQQE0jkry5Me7BS1hJTsKuSPkxKpJEm67juTJPg&oe=6B23DA60",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1026370056522904",
+      "product_name": "fibromyalgia doesn t need more force",
+      "product_key": "unverified:1026370056522904",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1026370056522904",
+      "landing_url": "https://myvitality.store/products/magicpro",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/934979324_1087692400947198_4553515705284085005_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=n4OBJSOAlw4Q7kNvwEqfjW9&_nc_oc=AdpA38VWsqOnE6CXJ0n1SjwLeIBT3apMT9ECCF7DolZYuRIh_71ZLFUfOHYaXFty4Z8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQUYJgACRRC6NcNmAj4gRpjv47vag_etQ61vY-0eBDfOUg&oe=6B23EB2D",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG",
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1008550811692849",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:1008550811692849",
+      "category": "other",
+      "advertiser": "Pure Wellness Guide from Expert",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1008550811692849",
+      "landing_url": "https://myvitality.store/products/magicpro3",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO6zJfVNfmgALhih4M5HCfowQV99pRsuNf7-kukTHrDYn_MH_Ho9Lp5F7udIzNu0XyhZxqDmLwCyWUUs-XzaESnMnt-htqEdjDAuH51FGKfJg.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=Za2SLfJS_3QQ7kNvwEbuQOB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5NzY1OTkxODkzNjAyOTMsImFzc2V0X2FnZV9kYXlzIjozNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d2f059ebf7ac2f90&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DRTJBNUE2NEFEODM0RUU1QUIyQTIxQTFCNDE0NURCNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ1QzFFRkE4MDM2NTQwOThBRjRBMzIwRkQ5NEZGQkEwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKupCV8MzJChUCKAJDMywXQEgd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4ON4Knm3GzUUJNypMi7iV0qaKKQjukJiuaQbEpZxrrR7-oVjJiwG2lBLMf2vDsYjAYEkj4yFr0K3DcGx_kcxXL2xdKpPF28SnkbJN8xWPJ0FJ5K7kyG95R_oYM&oh=00_AQUjDuinE1fcYxcsWvMTzZKrZgRSvsIcn2WaaN6YyY5g7g&oe=6B23FB35",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1837432890663651",
+      "product_name": "vitality magicpro 3 0 vagus nerve wellness device",
+      "product_key": "unverified:1837432890663651",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1837432890663651",
+      "landing_url": "https://myvitality.store/products/vitality%E2%84%A2-magicpro-3-0-vagus-nerve-wellness-device",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPo5oojhRLC826uLTGQJCaIjhAyKtHXMEFuvvHvAGVnJYmG01plqW-6PYohznZsyyz60dNs2sA_ekOHkHN0T3FfRoOtn3fG61c5V1zgVw45Bg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=h8R_KZ9fNQwQ7kNvwEZeVkx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2OTIyMDE0MTc4ODYxNTUsImFzc2V0X2FnZV9kYXlzIjoyOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM5OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=34a2e6b3da896f01&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQ0Q3MDZGQTMwRDg0RERCOUMyM0RFNDk3NDI5MUM3Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhCNkEwOUVGQjNGMjQ0MzA5NjAzRDgyQUU3MkQ4RDM1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWp-rS36LICRUCKAJDMywXQHjndLxqfvoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1__DZGX9mRKP_jSWugkxpB1eLZyMRNPkTsqZAKQZie2JDYXLBQsZBpXYWMo6iSyqUeKFQB6PRgYWf7EQk9hcbYU35qifyCXC2_5kBy5Y3GdtbMzEqU-XnWs2Y0&oh=00_AQWDqM6LB5qwg6Dit1a0fn98MyPQM_YyNnITSfM1nd1SOw&oe=6B23C700",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1151139377624720",
+      "product_name": "if you have a neck you need this in your life",
+      "product_key": "unverified:1151139377624720",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1151139377624720",
+      "landing_url": "https://callixe.com/products/thera",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQOVrIJSRq9RRMN_oVk6PPY0RHaszeKRLEaRDLqdYDdZhiciiuGRPSccHdIAyr5dBks_eoXsK-Qq7vIw8nhwQT9SYWRtoNqXjPHiSbA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=eqE7kkLL9E4Q7kNvwHpUQaw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE2Nzg1NjI3MDM4ODg4MywiYXNzZXRfYWdlX2RheXMiOjUwMCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjgyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=bef9b40b11e022b6&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83RjQ4QTcyRDU4QzJFNDM4NUIwNDQ2MzgyQjM1REY4M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDk2Mjc1NDU1MDY2MzA3XzI3NjA4MjU2MDA2MjIwOTY0MzcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJqa63e7r6dkHFQIoAkMzLBdAVIqfvnbItBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1AGWswQEA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyRFJySlhpUO_r0WbTQ9EXPuVpgtOs9zV500QuRkkolZNzl_zde9tlqRHoqX6bR9PzWDy3_X2al8jPCbCgU56F3xAjQCdhgkm7RrDAtZiOIptW_hsj4lLFbGeNg&oh=00_AQW4LCEzEcPCR-dDbEWCbqGlZvqAc1QeiUe1BejTHnFwEA&oe=6B23C624",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "727927313032187",
+      "product_name": "reliefwave pro 3",
+      "product_key": "unverified:727927313032187",
+      "category": "other",
+      "advertiser": "ReliefWave",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=727927313032187",
+      "landing_url": "https://zevessa.com/fr/products/reliefwave-pro-3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/560440624_1729015371129710_7298760096384071365_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=eesXf6b88tIQ7kNvwE2diEs&_nc_oc=Adp9pPeUKS8qeQ4-MV0Vfa7Z8n_xPvRsDl4zc3Nhy4gSN2GbgW1wqUNrWg2wjTFflZI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQVKLRvuyJp5ZQRlfbD4g7oiCEd5jhqBTj49QpOXj9OzKw&oe=6B23C646",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "4091412671160992",
+      "product_name": "source products on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:4091412671160992",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4091412671160992",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/926158811_1157037967069551_2020402858710248656_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yMWIzvjv9Z8Q7kNvwEMRJNj&_nc_oc=AdryELh8eRzuZilldfqDIqRF4rJzw3AHYy1-Nxn7KQjXvR3OukrO7Mhb558kljsXoG0&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQXPTzPNGuDgvvXBu8TP860wVUefyAdjSjSiZawXTX7R8A&oe=6B23EE36",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "2315618962673999",
+      "product_name": "it started with my neck then it spread",
+      "product_key": "unverified:2315618962673999",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2315618962673999",
+      "landing_url": "https://myvitality.store/pages/magicpro-3-0-v2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKgkiCpWTVRYy9RkkuQzSTEXm3bvcjkI7yk1VnO8wZx793VXv2wmRPeR8muwgjRWnzGkQhV7ZQEmvieDN_d_7wAg0dVNhQhYsLuVJLM6jELA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=gAYRNse_j1cQ7kNvwG220Nd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NzQ5MjQxMjEzMzA1OTgsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE0MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=84069acd57bb39a5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FODE5MTJEM0I1Rjc0QzczODgxRkY3NjI2MENDQTc3OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE2MDI1QTdGQjUwODQ4QkJCRjYzNTUxOUYyMkFBRTZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMzuaM05jMBRUCKAJDMywXQGG5mZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2jQfs9Gmt1aVDMhcR2sYuNyoW9whENJkzFLP_htMK-KZ4dxRW5KVb1DU3IoNXnl_0Sov6i8zrFc-_PzMTv9zEYRtH8-B0cRUExm7EY7pmzGldt15I4mtngVLmk&oh=00_AQWGANSFsRnk3TZpJ_wjiWask1np2C3Ct11nw4vgYAyxOQ&oe=6B23E5A1",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1777963416809344",
+      "product_name": "vitality magicpro 3 0 vagus nerve wellness device",
+      "product_key": "unverified:1777963416809344",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1777963416809344",
+      "landing_url": "https://myvitality.store/products/vitality%E2%84%A2-magicpro-3-0-vagus-nerve-wellness-device",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMKX3mrQegTHOlRtuWJvCh0y2oiHS7ORMcKR711XaqPRAffhFtHre0Jt9gBty2XPeGDF2u2lrfz4S03wQRs06g7qpDdRslGyIDlDyxxTbpj8w.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=h-t0JZSv2qUQ7kNvwE6Wb1D&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ2MzM1NTc0OTAyMDU4OTMsImFzc2V0X2FnZV9kYXlzIjoyOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=50f29544a1e4c3f3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GM0RDNUVEOUQyOUY0NjBFQjczNDJFRkIwRjJGRDk0Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlFREU1REUzQzJDQzRERThBMEQxNzlDOTBDRkJFRkZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKk4DExYy7EBUCKAJDMywXQDkZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz6U5KQIn4-lpVnUbLREyfqutU4JABfk9xVz5J7tbK_kwJQN582L1OU4hgAqKtrZO2XTv-AVgA8UgL2oIO3B8KKwF6f3wTStHFVn7PxPhN4JE82FT8URlDBenww&oh=00_AQXJDNEGV0BjvBWEB0DQjoibOnhZ4IhNPm2Epk4WYGtPyw&oe=6B23F579",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1489401283151089",
+      "product_name": "all my tests were normal but i knew something was wrong",
+      "product_key": "unverified:1489401283151089",
+      "category": "other",
+      "advertiser": "Health and wellness insider",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1489401283151089",
+      "landing_url": "https://myvitality.store/pages/sub2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW7Wan5yPd4pRkPYNn0M1-3hgF1aN9IDzUdj-k4ZQAsdKL3Ox-Wkv9-7ySensyjtx-hI60_1Ufpt5zvzkosl46CNgAwps52C5-1FwjCg.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=j6O5spTq2DwQ7kNvwE1ffTX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyMzc2NzI1MDczMTU5NjEzLCJhc3NldF9hZ2VfZGF5cyI6OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9hbaA-6Nm17UvrdumZ6aYHZghoKyEkuSSlr11yRBXjge7QbQUMzTrlblhLLMXqiPKOBAnBZxk4SYDtwti9HBHHz_JFk05yzGAiHCUxdZOftnsA07jptt-FSQDE&oh=00_AQU6T9iufhILUgXWO_YHwHTMgAuvnYEyg09Gs0IhRKkbrg&oe=6B23DE56",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "3768922533401450",
+      "product_name": "reliefwave pro 3",
+      "product_key": "unverified:3768922533401450",
+      "category": "other",
+      "advertiser": "ReliefWave",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3768922533401450",
+      "landing_url": "https://zevessa.com/fr/products/reliefwave-pro-3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/568236891_1712720859423219_5682563283356411009_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NlT1Urw03H8Q7kNvwEUhCN_&_nc_oc=Adp8hAZGF1IXEWIknB3wuc583Sg4Qm5y_jssXrfqigSWtb_Xi7Pt1SR3d0jRdfcNFJQ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQXmOCj8jd-nGP_9nZoxXc8CtwFjUc0aSTJ_X9ICWtJ2PA&oe=6B23E180",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "2691616604594749",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:2691616604594749",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2691616604594749",
+      "landing_url": "https://myvitality.store/products/magicpro3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/933348938_1436865881521972_361897816214453726_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=mn1mtW7xfQgQ7kNvwEh1nMq&_nc_oc=AdrLXJUsAinzQJRhpoTdFD6D9hfuOUy6veNljU1EBnC9a8WZqV3-8R9uUvFMzxWxHfw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQX-vZR0GXKEMLIBHGVDX6gDbCUTHs9Y-mSbu3bSfJ7VUg&oe=6B23C664",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1781637229773871",
+      "product_name": "it started with my neck then it spread",
+      "product_key": "unverified:1781637229773871",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1781637229773871",
+      "landing_url": "https://myvitality.store/pages/magicpro-3-0-v2",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN0QdqgcHW3r2htoVHZViHU5q44mN62Z3HIAoDpNyZuo9mcVvjocW6vwlvg7KU1aM-fDwtL8T9EQNQZkf4D8M-ID8k4vUHI12-W1Kmzg7sh6g.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=pGsfQU_225YQ7kNvwE6dS_9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODA4OTQwMjAwNDEwMjEsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEzOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f0ef7046c5153bd4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82QTVCMDVFOUEzRTA0ODU5QTk5MTIwMjI4ODIxREJCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZCRENDRjdBRkQ0ODQyN0I4MTNBMzM4OENGRUU1NDFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb65MGv9LD8BRUCKAJDMywXQGFndLxqfvoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyWV0eoIlWAdVP_dg0keCRhcKq7CaSRMoU6tAOwo0w9kuS0AqFk7xuk7SJ7P6vO9FM0Vs77yeam3RiVJwLp_Zji7ntYp_B5kjovI-MVEq_YmuKWfmOT9JbYYPpU&oh=00_AQWvSfPxeF6L6v332EGS5_Q3K3SCWel7JTqDU0oYLzlE4g&oe=6B23EEA3",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "2360758314711701",
+      "product_name": "electric scalp massager brush 9 speeds 2400 rpm cordless vibration massagere1ee36a9 7877 4a97 ae42 9a873e3ea4c",
+      "product_key": "sku:electric scalp massager brush speeds 2400 rpm cordless vibration massagere1ee36a9 7877 4a97 ae42 9a873e3ea4c",
+      "category": "wellness",
+      "advertiser": "Larkloom",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2360758314711701",
+      "landing_url": "https://larkloom.com/products/electric-scalp-massager-brush-9-speeds-2400-rpm-cordless-vibration-massagere1ee36a9-7877-4a97-ae42-9a873e3ea4c4",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPmR_Xk5W5dQfmX6s5xkhewQe7KmK3fLA4hW8Up9SDMbU3IEnMXY5f5KakZpz97yGpYlNZIR0hlwFElH_wTTv8n-HwwCgmWIiR80B9zoZySoA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=1z_-dxRi_z8Q7kNvwFtlExR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMjE1MjMxMTEwMDMwMzYsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjU4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1a152d19eca4fbc9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yRDIzNzkzMjA2OEY0MzQ2QkU0NDNBOEFBOTUyRTdENV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzYyNjc1QzVBOTExRTRCNkU4ODU2NkI0M0EwMzk5MTEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4jsqivMTQAxUCKAJDMywXQE1VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9w7LTl9GDRc8Aa19ZhcRyE-I_Kc9DhZB4wwEmCvYSDwIHOEFRYKIWeEmmu_dDyzVd-9P_HDlufU_QhCn0nBXI8OR4mVgEbUqrJnS8AD4SFytR3zd9NS3wd4-Ng&oh=00_AQUFtqrEXqZPYOe0vnfn9LQlw2RiUzSSXuW-qy0bKW1pow&oe=6B23DAFD",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1628046855734537",
+      "product_name": "early black friday - magicpro 2 0",
+      "product_key": "unverified:1628046855734537",
+      "category": "other",
+      "advertiser": "Healthy Habits Hub from Expert",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1628046855734537",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/892008274_1701705791526261_244435234758870440_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NHqS_lw4kNMQ7kNvwGery6e&_nc_oc=AdpBtjSBWs-3jn2KCpguLPiwCjPVY84dg9PbRuhpN4rDGFoWMAtqdDtSz6aakYK7qt8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQWzjlCD9K-XdugJ29QFHP-oVQGGpWKq0xwmJvipDMvRDw&oe=6B23C60E",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1093866143711947",
+      "product_name": "fibromyalgia doesn t need more force",
+      "product_key": "unverified:1093866143711947",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1093866143711947",
+      "landing_url": "https://myvitality.store/products/magicpro",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/935832285_1555118823329508_4236463078783495278_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=se7vK-_ZZ4oQ7kNvwF7frrg&_nc_oc=AdojKW-HU5BJ91_IkkhJFHxOcFaaquuk70tsQHrubQz-3s8YR3e25YGxCPRCDpzczQs&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQVzcryLw_5MCQH5dY2ncWfM5nqoGVbbPzvuYf4I4lY6PQ&oe=6B23F28C",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1475136051501442",
+      "product_name": "source products on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:1475136051501442",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1475136051501442",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/935783529_1111370038618758_6318260374897029409_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=n_BJNz57HQ8Q7kNvwEBL0wU&_nc_oc=AdoVeSCH1T0SzmPLBNWv3g96-W4yvcA00iNWbGt6H5bxu1evjwtxtKiHTNeCr0tu6t8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQU_1CMlFCIRs6g_Iy3W5ek9GoG1PR2Ylsbro__e7sdIQw&oe=6B23D1DB",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1698489168648898",
+      "product_name": "it started with my neck then it spread",
+      "product_key": "unverified:1698489168648898",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1698489168648898",
+      "landing_url": "https://myvitality.store/pages/sub-mgp3",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2XYZtCYlQed7BkzhCXp1wKHYOBzSmxt69BT5gILYoyyoFZ5PFdJ2ONVzX2a5kN7jRCtRexvypyJZA2ZoyyftoRQjVTgJrXsHqTH7TDYLxlA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=B18O-zbocLAQ7kNvwEsdb4E&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ2MzU3OTIxODMzNjc3MjksImFzc2V0X2FnZV9kYXlzIjoyOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=55a1ba4e414e05b6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQkFEODQ3QzMzMDI0OTA5QUExRDBGRjk1QTc4NTBCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0E5MzQ0MDQ4QTExMDQ2QjU5QkM3MzA5MzUyN0MwOTFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi4Lylz468EBUCKAJDMywXQEQ7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3CHyvwKyHtel_lVR3M3LiltfaQxpsiTci1ManAIodjWxq62VXRICsOdOSBePxNx704xzViLhTQQH4EY45-cMCHm-PQGa31grXNOLIFp3XW-eClfx1eDCJriSPE&oh=00_AQUnSBxSPGs1GBrHqqau5MkdHLYmwYi-Xlh4K0UEB2b5GA&oe=6B23FBF5",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "4500338896848238",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:4500338896848238",
+      "category": "other",
+      "advertiser": "Nature’s Healing Path",
+      "source_country": "CL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4500338896848238",
+      "landing_url": "https://myvitality.store/products/magicpro3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/936395797_2740970889707193_2885710955632573684_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EOYdd4xAyyUQ7kNvwHBACEZ&_nc_oc=Adph07Q3AyD-aTxU7Am84QO_7WxEiAVZpbSy7AA14RhycNpoiEGVob9yt9Y5pzeQTiI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=qrN573V365EjvbxRsJQX9A&_nc_ss=79389&oh=00_AQWXvrRjEK8KCd13sxhrZrJKbWOn0tExK2ViyetcAqNJhQ&oe=6B23D9F0",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CL"
+      ]
+    },
+    {
+      "ad_id": "1381978790413250",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1381978790413250",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMlgtD3leGY7x2I5KzOrg6F9z0Am3UrzAes4fIsS0P9kEEN8WVJg0fQo-8RdFAyxRXahY8ssTOP08NZKPtTlOFWTNLPp2VYbCkqg79bdffovw.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=KiYz5d3eMJgQ7kNvwFbLzok&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzI3NDY1Mjk2MTM3NzEsImFzc2V0X2FnZV9kYXlzIjoxNjQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo4NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bc2ee0e8f11f2a4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85RDc0N0UxRTZFNzQ0RUI5QjY1QzcxMjJDRDUwQkRDQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFDNEE1QTQ1MkI1RjNDODg5QzQyODJCQjJDQzAyRTlCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWn9Og4dHVAxUCKAJDMywXQFWR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4bDb1Vm2fXOC7z3aOPsnI4hBRTMXpzBQcUP7-8LrqXMDFS1k_HNgudvpimT02YtYGQB9zEV2L15HfwZ1t1r9Xr1xb1hn4ZH_1f3ti1U35EkZkHns5fo0lyn6x4&oh=00_AQVWzsSHlIxtuVrd8xKny4klsfCVeyElvaGbFjY-BmDHRw&oe=6B23D6A6",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2376288482869568",
+      "product_name": "frido ergo luxe executive chair",
+      "product_key": "sku:frido ergo luxe executive chair",
+      "category": "beauty",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2376288482869568",
+      "landing_url": "https://myfrido.com/products/frido-ergo-luxe-executive-chair",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNVi_6WpH1qJbfIilUGXx-YWaUDKsPDGUwLYT7YbOtr0x9ICsHf0JbQnKGirij4qWr0xXdunNJLGqh8MsgVffg8gvPWScU6ueRp6YroqpSDxQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=ZU9IWxWKKMEQ7kNvwF2-b-S&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyNzgzNzc2MjA4NDk4MjcsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6d08837ae737abd2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MjRGNzU5QUZFMzZERUM2ODY5M0Y0OTZFOTRBRDZBNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU5NDM2OEUzMzc3QjIyOTlGRTZBODc4RDFCMzQ5NkIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGkta_r6vFBBUCKAJDMywXQFDIgxJul40YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UygpU_VzpHUK2nDP5_SK-oO3VjBtRbzGiaffQ5lyPq-Jcc90euEc6DisEh3Rd676u20HPqUQ80kTbV5PF8Ea365I-EYGoDgiW_S9KHvKWzlGcudWStiDZ8VzAio&oh=00_AQUMb2Z2bBA2R08PAXZDMCDy-1sDiV6_V9J9yvNBJh9slw&oe=6B23F61F",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1033748939093938",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1033748939093938",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPQ1Jz5LGNFP6xpYqU5bprUW_ATGTLCUwHpLwkHeL8HF_YmsyMgPVnQS167UayldeT5oGQWA4pvezOs7aeUzuT4FCpIgWblwJPENJNErpTapA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=lth4kBPLN0kQ7kNvwG-4CKe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MzE0Njk5MTg3MDkxMDEsImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1a519624d2a37aa3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjQ4RjA5M0M4RTJENzRCRjA1QUQwRjAwNTM3NjlCMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I4NEMxNDQ2RTdFMDk0RjhCRTIxQUVCMDM2RTQ4OUE5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbalemHpLe4BRUCKAJDMywXQEOMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6Uh6n4e95ystU-4efOmolURbCEg5tFIgb1IZ4biEJT87EdAZdPiBjkI7yNFc5U1h0dB09wdcUkJV6BFKiWWfMUrMqWor3WrJBO1q9AAO43cfU0NRpYX04HvhN8&oh=00_AQXTWX5_esFidjV9LqAQJURF6L4_Sq_kx68IuoW75JA8eQ&oe=6B23F75A",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1226614622198261",
+      "product_name": "unisex posture corrector belt upcb",
+      "product_key": "sku:unisex posture corrector belt upcb",
+      "category": "wellness",
+      "advertiser": "Beauty & Wellness",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1226614622198261",
+      "landing_url": "https://theclicknow.com/products/unisex-posture-corrector-belt-upcb?c=72925",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOvFEHPSkA0H_6q6qhh4mdSAzRM7E5J74UFnm-BMhP3XgtHHjsX6Yxi1L0IbuNqYfhOOQWx3Er3iWwE3ddBjRfEZ-h77Y6a0hzAClROtMUnCA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=KLbcKnfxUK8Q7kNvwHDZzqb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjczNTg1NjQzNTc3MzQ4NywiYXNzZXRfYWdlX2RheXMiOjU1NCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjgyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2617c012ef37172d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BODRFNjNBQTY1ODk1REI0MTI4MkNCNzIyRUVBNTc4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dQbXhCaDc2WEc5QXNzOEdBTm5qNWgxc2l3dGZidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbegK7XvdDOAhUCKAJDMywXQFS4UeuFHrgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6i8HePJMuN4aFiy7keRTrucdaB2ttBZlUfT_y5HtzOEUqUhFPtiOtQeJZsILq0ieWzu34Fw40sxi1sngJ7Xq7sEZWVHoiOiPXaxfkCKK4uBQU6pXCe1YukMLt4&oh=00_AQWcEX4nlGILJ61L_SiZqLHvNRz6h2F3O6a0PgfrTM5NlQ&oe=6B23E763",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2156533418265220",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2156533418265220",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMCWX2I2FA5_9UrakMi95RWTnSrq79UqXy6umb5tty5ooBRwBF0_tPVcXyFprhkCBIhigkSpFWsWavGFmJ24npf_DtesxWoqfw5k2QET-npTw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=nxJiodz4NQUQ7kNvwHK8tmS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ3MDk5MTE4NDU5OTQzMzEsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cc4b73300925b84c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMTYxOEM0MjIwQUY0OUJFOTQyM0EyQjNGMzgwRjdCNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk1QzFBOTdCQzhFNDRDMTdBMzBBRTFFMjZBQUM5RUQ3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2_Yfo-ejdEBUCKAJDMywXQD33S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxjXx07ifyopKr7K1HhmOH_qn7QCqYK9GBEeCCsNABeYZiRcMOHuM5FKUajA9Ew6p2AauMbGtB27dk8j_-MDpsqd1oTTcW_ZT1srUq2J06-EGNzVTmXzimUbvo4&oh=00_AQVgGtDyLIRt-ckeNkj41e4a8i4WFLUCcn_PmgeVKTyjow&oe=6B23CB41",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1770147267305981",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1770147267305981",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOps6PGTFS-vYf3owhEl0TalqvsphCvBEPozRQl5s6LkpfE5H5ylFva-s7K9WBABegBhJbI2pR2lIgNN_tlTld_vsEJJQIEw8ymaG2w8uf3Dg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=XcbVrVgQi9IQ7kNvwGVb1tK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQzMDk2NjIwMTU5NjI0NzAsImFzc2V0X2FnZV9kYXlzIjoxNjQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo4MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4fe201ce540f50e9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjQ1NkYzNTE2NDJGQjZDMkQyRUFDMEZEQUQ3M0VBN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlENEQ5QTc5RjI3NzhFQjNGNTBBREI1RENEMDYxODkwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM9YGZrOenDxUCKAJDMywXQFRKPXCj1woYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2EGM3idfQr96rxoUqObtuXEIFUrrHh3y-4SCbLAsFm5w7xLcL0rNit4L7B07JGYiiAC7mQ-93sI-4LzKfig44lCT6R5ytylw-v2DqP5katOzD2V3IL2lpwFR9k&oh=00_AQUaRGAsjB7Am4Iyaw5Q4iqRSw6x4l_MiA-D68GMFaurow&oe=6B23CF9B",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2174720973285505",
+      "product_name": "abs wrap neoprene",
+      "product_key": "unverified:2174720973285505",
+      "category": "other",
+      "advertiser": "Leeford Ortho",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2174720973285505",
+      "landing_url": "https://www.leefordortho.in/products/abs-wrap-neoprene",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/673196938_1689932228849505_7651820390256622076_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4mS99_Ti6HYQ7kNvwELHy7O&_nc_oc=AdqifNiMyFRZKwTnpbMcLpwl6ze-HIDLfNjoiYksmPzpbNnE9Wl93UlU7S4yQHIww3o&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_ss=79389&oh=00_AQWVv7LOEsHz5IuPSwCCEwGIf-PJNG81HEYsUcE4_DTQNA&oe=6B23E619",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2005716356983362",
+      "product_name": "frido ergo luxe executive chair",
+      "product_key": "sku:frido ergo luxe executive chair",
+      "category": "beauty",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2005716356983362",
+      "landing_url": "https://myfrido.com/products/frido-ergo-luxe-executive-chair",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMhrxMD42MUh_kuApCAwRQtYX-d-FztXeddi4YgIYs19TsD4nL96KLxKIomGPGrXdhH0LGlX-RnuljODhTmuiD7i3umI1gic6Fg9A6TIt-6mA.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=pfSG7k2hwMIQ7kNvwE-1A4m&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM0MzEyOTM5NTM3MTQxMDIsImFzc2V0X2FnZV9kYXlzIjoyNDMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6485438c736bb41c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wMTQ3NTAzNTIxQzQ0M0REQkU3OTkwMkYyMzhDQzI5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U5NEVCNTU3NDYwMDFEQjgwRjgxREJDNTBEMTkyODkxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsntmTzK-YDBUCKAJDMywXQEW7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2WZsBe7i08j05yYL6p5Kp0-ssJzlFFvpfdJtfn1r5toGY7L00n2s4wlqf1VMCcq6jQXPuZ9scHhKhTYguQuyzi-aJBfwxiYsLfemXlziVgIWdj9V1oRHdU_goY&oh=00_AQVxrlDd3H4Cjg-Q5z2s6_5S0V2X9Du0c8RyfzEXG-QQJA&oe=6B23E3BD",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1442528934684404",
+      "product_name": "frido orthotics posture corrector",
+      "product_key": "sku:frido orthotics posture corrector",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1442528934684404",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOZlcaofu5F4tOoazNz2BRtgM4NZROEBbzmdg1-Bjx9Uf25fcGnwE3ln0vjkKV-XtU7okbSd7wLlfjq4SCs18691UDJv9XB7cy8ou2sbVLIJw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=098gQr21KAwQ7kNvwF8ABK5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQyOTIxODYyODc3Mzg1NzgsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3a9f33660bf8451e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EQkYyQjRDNjdFNTI0RThCQjY4RkFERkFCMEY1QTFBM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JCRjUzRTU5MEUwMTRENEU4OTJEMTIyQ0RCQkU3NUY2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaku-zvj-6fDxUCKAJDMywXQDrdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzsAB0R2jZiJ4RRW--Rwdty4uENnmU5VRMnVIXX80n_n_xa4m4yMGnFEcX-VotLK6UckPx3vuKOXM6KQySpcuhjvXADSJjGOdxSNWMSxOstTmTS1JrsgNLVv6fM&oh=00_AQWf7s54v9O6avVvwsZZMXXFt09MAktlKG7qTbGEwQXCgg&oe=6B23E56F",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1943915792973843",
+      "product_name": "shapermen high compression shorts",
+      "product_key": "unverified:1943915792973843",
+      "category": "other",
+      "advertiser": "Shaper Men",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1943915792973843",
+      "landing_url": "https://shapermen.in/products/shapermen-high-compression-shorts",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPfID353kpaeqI5GwT77dxIp9v-yN8xUIrmrl4Qpbz-v9eo5JUx91imzRnrY4YDv7BkRg26PNevLz4sByBCnzTxoQCz5ANdnGE6i5qd5w.mp4?_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=mO-0krZpeiUQ7kNvwG0bocv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMzA2Mjk0MTI0NjY3MjAzLCJhc3NldF9hZ2VfZGF5cyI6MTM2LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3qHvLvriCbLJ4kisEJZpuZKUJWy7phupZWzGehnjv-UYvc2_Q6pg4Ws30BCSe7sWYRuHYQwst84-LOs5hw1cWl7jRui3OTExTWFLuFU8TeeQsNU0Jj326MJ2Jw&oh=00_AQUDKfqgELrWobpp1Igk7Kwq3O18-j07w_jx-eUtAAqZLQ&oe=6B23DC06",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1003652895721885",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1003652895721885",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM0qnAc4HbSVL4xuUzuT1riPyMgsbR9xzGrCwIQbKzzicoBPy3VnvvJggaJ1MByARVbunsUMI4lC_IQ3GGWqAP_6zThsayRymqKbjwaCn9RWQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=x9J0C6YZlHMQ7kNvwEXwtI_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMjg3MTczODk3NTM4OTcsImFzc2V0X2FnZV9kYXlzIjoxNjQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f8aedb7b8e103439&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CODQ3MDI1MkU5ODEyMjc3N0RDRDEzMTNCNDk4NjE5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzczNENBRUY5RDg3ODdFOTQ3ODAwMzlGMjEyRDc0RUI3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSuLnpnefTAxUCKAJDMywXQEIzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0EQ0AwKV7aeL7QCbPq9pf2eKdFcWw9F_4MlnkTLXrxBMORl-IQBz_vQ5ecvR3039wxzjcgN69s5W8A7oXPSVn2u_JSM9Z3dQPw32w4BHy5J0saiXjQmdrCc2MI&oh=00_AQVFef6wgiJq2VkDMOiboQia-zAMr4ZlMPduX_LemTrA-g&oe=6B23F84A",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "705870142571511",
+      "product_name": "frido aeromesh ergo chair",
+      "product_key": "sku:frido aeromesh ergo chair",
+      "category": "beauty",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=705870142571511",
+      "landing_url": "https://myfrido.com/products/frido-aeromesh-ergo-chair?variant=50280735572249",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMg3dErpgbffTL4efXEkNRiunElT__-s1vge-rGbCmufcRovEqHMbzIs963xu_IMBLimc2zJO_e_Phby7enOyOGOMapxxBsijqq4nR6Hfg-qA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=UI9y_5zOL4kQ7kNvwEFQh1K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwMTU3NjQxNjA3OTA0MiwiYXNzZXRfYWdlX2RheXMiOjY1MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5595bdb0b26e560f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80OTQ4NTREMDlCN0FCNEYwODVCOEZFMzczMDk2QTZBQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dJb2t2QndhdUV5b0FXa0RBRS15aWRNZFpZVmpidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEs6_JrciRAhUCKAJDMywXQCJ64UeuFHsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7h7sj3nGYh6XyFIlJCRq6lmWs5q2QdlS7Nc-TQ0zgNYr-Ctiz3sN86snaik0MyMy6jCr-gv1YSzuFxMuoHi87nr6BKzOKVCynqiyVycSHj2WYGksEJ1kKzEr74&oh=00_AQVziRJwaJZIOzUent8Pc1bDssWnIep0ioa7jYInN-e3Dw&oe=6B23CFDC",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "792597346703853",
+      "product_name": "shapermen high compression shorts",
+      "product_key": "unverified:792597346703853",
+      "category": "other",
+      "advertiser": "Shaper Men",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=792597346703853",
+      "landing_url": "https://shapermen.in/products/shapermen-high-compression-shorts",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNOjwHVQcnnwuSyjY-j25FGNTWcDb618vYU60pFuGdt8c9y1hnt66SpJe-ByDey_aixWPCP6hn6hermGqM5w-OfeDln8z71JXIQPtfC4GNrMQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=mPXXhbD_fRUQ7kNvwEz_thg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyNTY2MTY0MDMzMzQ0MzAsImFzc2V0X2FnZV9kYXlzIjoyNzksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bd8c3b96788a0af&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ3QTM2RDdCNzMzRTk5NDUzOENEOEFFNjI5RjJBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UzNDhERjUwMDRCRkQwNkU3Rjc0RTEzQzMzN0Y1MzhBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa81Lfl2bi7BBUCKAJDMywXQEGMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3YE-21A_n5phJ8ThaLP4bR1FULBNLPbRfHPOQL_sSankJ70RYigsoD9jqRhg4RJRBz5IkNomt77T96ZHvXFrwapLIQjZzb_qVkMwCf8tl4gJpSmrYV6N23O2Wc&oh=00_AQWmJQwOACEELCIX7unZK8QXHS42qzUEuoi5psnKjh2-Ng&oe=6B23E1C0",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1374013050562903",
+      "product_name": "shoulder support for pain relief prs84",
+      "product_key": "sku:shoulder support for pain relief prs84",
+      "category": "wellness",
+      "advertiser": "Beauty & Wellness Ntacc2",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1374013050562903",
+      "landing_url": "https://only2buy.com/products/shoulder-support-for-pain-relief-prs84?c=55540",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMSdvk2_q7cvHkORN8xszanP9wmprweqSOg9oK_nxE59nZfnWubFi9T65eXNJ_WpplAN1a24PI7B_5zelRvHI6hPKRp_FbiijU5kEXYKL6tLg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=BZ3RLLfGpLEQ7kNvwF1He8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NDUyMjY3MzI3MTAwNjAsImFzc2V0X2FnZV9kYXlzIjo2OTMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=975cb302dc52fa65&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNDRDOEExMTQwOUEwNjkwNTlDM0I5RjE4RkQ4MjJCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dNYkpQQnhvY1d6UHBoa0dBQTBSaFFTeGJtWU5idjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYoqW3yNGZBhUCKAJDMywXQFi9cKPXCj0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5fmrtvrn31bCrCZAODvfhqdQ43LIhK7g0hYnd3PZa_MeLkD5suuyz8FvBgyk8mVQfXSG0Vm_YH_8wqqZJVqPUTuqVqvkjvKG1KKcNOiiOCZed5Yr2iaZCj98GI&oh=00_AQVziP2bWbU6dS150M8QuXfT30ZR2U1gdTJk_BR6I355Og&oe=6B23C726",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1742084293806173",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1742084293806173",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPKfBZFP9VWu-vkpY6sm-OZF66Z3PFwzcIjW9yTGU05lcxP-aE9lRO5rcFWewEa0V7d6ampxAkbcOhQsgG6yLWfdnXdp3Ml8ehIkZI2JkCMIA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=QxamSM8ajYEQ7kNvwH-4hWV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDE4ODc0NDU0NTI5NzksImFzc2V0X2FnZV9kYXlzIjoxNjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=695820ec962d4a8e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMzQ4NTBCNTM1Q0NEMTY4RTVERDExQjY3NzJGODRCN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZGNDgwRUI0MjAzODNGNkVFOUFDRUUzMDkwQzI2OTlCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmoqix6uXZAxUCKAJDMywXQDwQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U27g2QT6XXsZbk0kh_fj8mK5iCQKJLFt5IfQiuxcSNUR5n5TwepmlrybhQe7bA4lCo5g-cJKC49BCneoKOCFLxdDNy6jVZN0UIgPtP9L0rM8WqGiWJdWbPgD4B0&oh=00_AQVOTNeVT_PxcFQpUk25lUZtkSi8YKO5iVfOZjG7jgC8JQ&oe=6B23F5C7",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "941784635614953",
+      "product_name": "shapermen high compression shorts",
+      "product_key": "unverified:941784635614953",
+      "category": "other",
+      "advertiser": "Shaper Men",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=941784635614953",
+      "landing_url": "https://shapermen.in/products/shapermen-high-compression-shorts",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQPoQsKEbBkwp7nYCGjHWS1ZBprogey4r12_EhHBb9kttwkGwd33BZKp_0uxqLKCYcPw_s09McG0XNG_VHJCr33Tdf5PRv2exXZwHBP9nQ.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=xBZG1OPWxAgQ7kNvwE0o3wo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMzUyNTg3NDQ5ODA4OTM3LCJhc3NldF9hZ2VfZGF5cyI6MTI4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6LuMZQpwguzQuIw2WPRvMAx8pZo3tePJlyrkIv2slK0m5LDoXl6gvTrHqi0iAlrHpLRu8BgxqbZoZDkDvzq_YjZ2hKDmyuC5gyeTqFt7pvFKh6WeGipCSjlECA&oh=00_AQUH4JnHgH78sd_CuYL79x5J6HzgZpqJjydNuXoOB86opA&oe=6B23EFDD",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "4178555935748219",
+      "product_name": "walk on clouds or it s free",
+      "product_key": "unverified:4178555935748219",
+      "category": "other",
+      "advertiser": "Stepprs",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4178555935748219",
+      "landing_url": "https://stepprs.com/products/massage?fbclid=fbclid",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNqKrBZ43WSKe9u4gcokj16RdCaYPsFAPM5wMlPKPt-ISMd2YAeYDB6vjROfo4NXij8EgcJ75czmgqBDEYOZUgCQzfIFQIkq0neGO2fumJWew.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=NF0uJ3AVNeoQ7kNvwGd1yf6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDg3MTA3MzcxMzM4ODIsImFzc2V0X2FnZV9kYXlzIjo1NTQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo0MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b8358848b9a27734&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FRTQ0Q0NBQUIzNTUwODQ1MzVENTk0MkE4NDUyNUM5RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dIOGJDUjVXamk4cjRrQUdBSU0xRS1iNE9QeEpidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0hKDx4M2ABRUCKAJDMywXQETqn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyadqMeL1AKlUfW_oKe-5Og0g3IoSE9MYH15DqnmcFucS5YWYuXF4VX9wXrPVG6kVPaBAz_mOfA9rl7n14s5DtmBmroax6OxdHdkQBIxUHMXANDGnA8r4wC9S18&oh=00_AQVdG4QjixL_KBnQIMwCvaQxWnct-QdCzz_BJ8new7gPfw&oe=6B23F59E",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1888202461894225",
+      "product_name": "contoured lumbo sacral belt",
+      "product_key": "unverified:1888202461894225",
+      "category": "other",
+      "advertiser": "Leeford Ortho",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1888202461894225",
+      "landing_url": "https://www.leefordortho.in/products/contoured-lumbo-sacral-belt?variant=50157804454176",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/672686458_26491847110456784_6383018037901654103_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XSHApAFcoRkQ7kNvwEZWqgl&_nc_oc=AdqK-mKiwgsOrNNQPh0rxtPAu6poh5QK0cLFiu-4cgfvr15wS8qAQbIBzHGY0WnFsjI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_ss=79389&oh=00_AQW6QnqVbgKPrAGeHAqZxOTs1fBj4ogZbCkgBDzYBXwgQA&oe=6B23CE2B",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "28321741854095680",
+      "product_name": "frido cloud comfort arch support slippers",
+      "product_key": "unverified:28321741854095680",
+      "category": "other",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=28321741854095680",
+      "landing_url": "https://myfrido.com/products/frido-cloud-comfort-arch-support-slippers",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8Og6hO8WpyxNp7vdqLojCvOEQFhmUYK65TpmQItebFcW3zb1QjznJeaXmicmR1s8HSbFosxOYwAcLMFyOw5tPR3KiUWtzZ1nlKSbGiSTiAQ.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=wUzViQnH51QQ7kNvwGzkvbg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwMjY1MTMyMTc5NTk4MTcsImFzc2V0X2FnZV9kYXlzIjoxNTMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo4MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=77205da9c19db1ca&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BOTQ1RDMxQzJGNjQyODUxNEZEN0U3NDAyRENEREU5Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ4NDJEODg3RjgxOEE3MzRGMzNERjREMDhFNTQwQjlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaS3umHzMaZBxUCKAJDMywXQFT9cKPXCj0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwtG5wdL3F9rvTT5hl9y0wNYtz2gwbQQ_-2aCBBQvpY7I5yxTuQa5i7Tn6hcbgTSjltXNcEWF5EDd3qWqNe1FYU4rihw3ltSnMO54toUp2hef8WZiLXsMK52RO8&oh=00_AQUa6rDvRwXrNAYsSez9-0NuaYrbVejIZWS7x0YPVAZ7kQ&oe=6B23D422",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2294889151311457",
+      "product_name": "frido cloud comfort arch support slippers",
+      "product_key": "unverified:2294889151311457",
+      "category": "other",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2294889151311457",
+      "landing_url": "https://myfrido.com/products/frido-cloud-comfort-arch-support-slippers",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPUZ6m6Az9Yi2VOUv7vRAue9n22DNLJdoP-i6bRz1TDv_Novil7bz_jtueqQ65trXsdM6BrGcLNs-hg9y-TV5TL_hfBTist57wMcLusabl-fA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=7YzeU3kg0NAQ7kNvwE5YgV4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NTM4MjU5MTI3MTE1ODksImFzc2V0X2FnZV9kYXlzIjoxNTIsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=20a7f83401367cf7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85RjQ4NEE0MDMxNUM5NTlGNjZGNzc4ODdGQjBGQUE4Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I1NDJGODFCMkIwNjFERjNGMjJBMjgxOTBCQjE2Mzk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKprOojcadBhUCKAJDMywXQEZVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2n5RSUOlEwBgrA_N03DvNY9xj7aI3K6L-Y2Z-J93zxmVXoLE8Ec9zFDJpobAO8zaKo-EeRHHlFzsduGdQSekJeWBirmwOYm_oJdlSk0tjosjQBpW5JriPJdKhU&oh=00_AQVE3Q1bGmxJdKw7GbOUFaK8c5PqMZpkRdjJpWTKWHM7HA&oe=6B23F4EA",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "789939370055263",
+      "product_name": "sciatic nerve and back support belt snb01",
+      "product_key": "unverified:789939370055263",
+      "category": "other",
+      "advertiser": "Beauty And Wellness",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=789939370055263",
+      "landing_url": "https://shopssmartly.com/products/sciatic-nerve-and-back-support-belt-snb01?c=70073",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM6PtnNigC8sUX0NwcoSLDbl_86QrGBKr5h6bQgoAjHssg4ug-9yHMq8BfFesVcamLmNRG47uzBcTIDlSHAs8pKrnpMtCbXfkBbJb3EFVfv5A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=UL2U4XQ04z8Q7kNvwGY_NYL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyOTUxMTY3MDU1MDUwOTUsImFzc2V0X2FnZV9kYXlzIjo0OTQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMDksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bf0ecf636177c87&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NjREQTlCRDk0NzA1QTdBRjkzRkJBRUVDOTYzNTBBN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk1NDZCRUVBQkQ3NDczOTJGMzNENkRENjU0M0EyNTlCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO_eSy2_nMBBUCKAJDMywXQFtAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8f_rWRJuOSf-Cw4B9DGCb1z4NzQTJ2Ykyb3qPv7GNfCr8lDDUq5Gl-pcRV6dDdbMKp5MBerRFleAwMbel_ijXVP5nGmoj09vT18yRPONB7rp0aZVxwV6rWgVWE&oh=00_AQVXoNVZa5-CUreR9IFK4kCx7tOw9NUzVyajPUBMHUgjRQ&oe=6B23CAB3",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1471510904200436",
+      "product_name": "sciatic nerve and back support belt snb01",
+      "product_key": "unverified:1471510904200436",
+      "category": "other",
+      "advertiser": "Beauty And Wellness",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1471510904200436",
+      "landing_url": "https://shopssmartly.com/products/sciatic-nerve-and-back-support-belt-snb01?c=70073",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM6PtnNigC8sUX0NwcoSLDbl_86QrGBKr5h6bQgoAjHssg4ug-9yHMq8BfFesVcamLmNRG47uzBcTIDlSHAs8pKrnpMtCbXfkBbJb3EFVfv5A.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=UL2U4XQ04z8Q7kNvwGY_NYL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyOTUxMTY3MDU1MDUwOTUsImFzc2V0X2FnZV9kYXlzIjo0OTQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMDksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bf0ecf636177c87&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NjREQTlCRDk0NzA1QTdBRjkzRkJBRUVDOTYzNTBBN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk1NDZCRUVBQkQ3NDczOTJGMzNENkRENjU0M0EyNTlCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaO_eSy2_nMBBUCKAJDMywXQFtAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwaQZ-lMQXenKJWrlA4y1E41NpfbKLtE0tMlJBq--yDHXkASSzGWs7BIJBXR89LMFgvLjJPojzxkcuPW5bgxIgNI5MD-n7N_Sj1f7oodMrFWlEaMnOUYZu66Ao8&oh=00_AQUtINQRH-jdV2EFofcLdCopgcBxi9sbwoeokVRl1Gf5MQ&oe=6B23CAB3",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "2398615887285066",
+      "product_name": "extreme comfort engineered",
+      "product_key": "unverified:2398615887285066",
+      "category": "other",
+      "advertiser": "Happenstance",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2398615887285066",
+      "landing_url": "https://happenstance.com/",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOOnhrQtu79oP-v66OXQWOmJzFXnT5Y6synlwI-BNS9PWUd1iKi-Csu87sfQrPiq-w4R7AtDTaMjgiIDfU_qVhm3IUnX8yVA2bWL-YJ3r3gtQ.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=BeAl4gfohTMQ7kNvwFt_cb3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NDk2NDY0NzM0ODM4MDUsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b71ae82f4044bb5a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjRBNTk0QzY3MzFFRUU3N0Q0REE5RTNFMUU2RkQ5Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA5NDI4RjI0MEUwODhERDA1NUQ3QjBGQjZDNEUxMzk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa62KL5pdnABRUCKAJDMywXQEGPXCj1wo8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U28ZdvAJovsZnEW158nQPjZF2rUzNOKrCpmyRkNBXUMKE94pqONFcxtBL1tF818OlIGe78FO2WCJYEmu6CYm9bhfxjcugAVfk6EMGerTzl0ttg6K9VW7_TpgwT8&oh=00_AQXB2OXw6UniidMIf6A6eLdg8Pt1y8ZZ2nkFhsY6vnOHDQ&oe=6B23ED05",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1047721777828489",
+      "product_name": "frido orthotics posture corrector pro",
+      "product_key": "sku:frido orthotics posture corrector pro",
+      "category": "wellness",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1047721777828489",
+      "landing_url": "https://myfrido.com/products/frido-orthotics-posture-corrector-pro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPS7mrFRnqtGBpqJALoLqd6wUEeGvKN6xNLT4pq_4pA8kaO9YQ9qaoDke_TeIsoOmn1Sz9PPpuUcZeD2aipnNfKknJrtwtx-AfRpqzBAHqpBw.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=T3rTmId_5tYQ7kNvwH4Wcwn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyODE0ODk4MzkyNjExNDEsImFzc2V0X2FnZV9kYXlzIjoxNjQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4a61c23d96563fe3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NDQ3REVBQkI5MkFFNzJBMUE0NzBCMDRGN0YwODFBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U2NEY4OUQyQTk5Nzc1RTg2QTNDQkIxRDBFODFGNjhBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaql-z2l8CNCBUCKAJDMywXQDmZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux7_aD_yfBFpUEVKP-97tQ2ur0T6PLYQskoBJj7meDWHQ6lSL1994tfWMPR4ISGqN8NvW8E5bMCf9K-siszYRY8E7B_NSzrKWYHa7XDAR9TaM_V-ZEg0Rb9woUo&oh=00_AQVNfIFI9WdSKlR9r0voDtrXOA52EZLwk90-tIWJVg19Fw&oe=6B23E6C6",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "990866860305891",
+      "product_name": "frido ergo luxe executive chair",
+      "product_key": "sku:frido ergo luxe executive chair",
+      "category": "beauty",
+      "advertiser": "Frido",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=990866860305891",
+      "landing_url": "https://myfrido.com/products/frido-ergo-luxe-executive-chair",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO7qmNXewo8WorypEA0gcBdjigRVnIb-TkLPmNL0PxUeTgKMEnbRmG88w2_li2Ynlc3C4yjr-jaPSbFz73GKngunxAqy76u22ZigHexfvPBTQ.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=A8QZ0K4GXK4Q7kNvwFCoLHZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzMTQ5ODY1NjU2NzE3MTgsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f4dec0bd7ff5052c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EMjRFMTEzQTY4RkFEMDExMEJDMjU2NDk0MkVDQkVBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY3NDMwRDMyQUQ2MjFDMjg1QjdGNjA2MTZENjYwOEIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM7MD--d2cCBUCKAJDMywXQDc7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3jgKFxEajQ96ZRrd6B3dGYNRSbG59kS1nVhRw4d_gItG4b0EXrIwfne_QLIGdnhU4fxOH2V3eHqI_Aorb8NOdRXSszDSAkL5u5g1_g5kRyY1-e_NyLreW0H6uQ&oh=00_AQWnbF1tfvHUoFVJdi43jw9N3H_mYnubze3CB_Dv-UfaKA&oe=6B23CA8E",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "640469975570056",
+      "product_name": "walk stronger live longer nordic walking shaping the future of movement",
+      "product_key": "unverified:640469975570056",
+      "category": "other",
+      "advertiser": "ONWF",
+      "source_country": "IN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=640469975570056",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQP5IE4djwRCR2Xs8QYtG6wTogacORme5KR0w86VVOHBdl_klViFqqJf9YUFeEKxM4I1czSIsIapUicQruVQbFrX.mp4?_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=p4962pYVIIcQ7kNvwGWmg0Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5hc2ljX2hxMl9oZF9wcm9ncmVzc2l2ZSIsInhwdl9hc3NldF9pZCI6MTQ4NTc4NTMxOTgwNTkxMSwiYXNzZXRfYWdlX2RheXMiOjI5NywidmlfdXNlY2FzZV9pZCI6MTA2ODAsImR1cmF0aW9uX3MiOjExNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=lrP-s_sTr7vvqHmUJxiJ6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2M3jND4IKITj_v7FmXvvOMMPhGJZqxAiGuqBt3KTFIiXyEAzBBCF36-zlUZH67G7N7Co3X5QvmTSZoKErw6E6k4t9zYlpnHOilvwRpotaFzrJxEKuhycenz8rc&oh=00_AQVYR5cHok_UibiHFpI9_OBjazJC8sruq9_ZuIZbQwBnjA&oe=6B23F451",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IN"
+      ]
+    },
+    {
+      "ad_id": "1133420309688012",
+      "product_name": "15 minute neck release",
+      "product_key": "unverified:1133420309688012",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1133420309688012",
+      "landing_url": "https://callixe.com/products/thera",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMcNNjlPmWp1Wb3Q9NU3ISw3zWoscNaDG4vmuLZkiuDkfUI_yzWPDoedKWSKRcfQavPAXc8rFmFRcS3544ZzhnPVAxJjpaqYp054zZX8dxtvQ.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=hAZ2YAHLryUQ7kNvwHGhn8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzODgxODI0Mzk0NDI5NTcsImFzc2V0X2FnZV9kYXlzIjoxMDksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ed9a9d724bd7bcaf&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EQzRGNzcyNzVCQ0MzMjVFODY0OUZGOTY0MDQ3RTNCN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY2NDMzMzkyQzk2MTMwNTY0OTdCQkM0ODc5NUU2NUI2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaa6P2S7aL3BBUCKAJDMywXQFmd0vGp--cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0t1GD0_kySFMone82krGbkK7r7wwVUFEICLYY_1Z14dS6daAAwjkk1M_aNbSRLQSnwHGzv_K2hZW8jMDxdINLO7GBEYru9jNXV7978IZtJg7BTVAAgLs05jVfc&oh=00_AQVLRHDmb4o9CoK4Yz9o4fIOXdYlb1NteVAaOrBg31z8Uw&oe=6B23DD53",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2201555144033486",
+      "product_name": "unidentified product",
+      "product_key": "unverified:2201555144033486",
+      "category": "other",
+      "advertiser": "The Pelvic People",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2201555144033486",
+      "landing_url": "https://thepelvicpeople.com/products/kiwi",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM6jJ_pre59Es0L_tCJ9UZD6IydZyYRjkS4LEAMZlYsuixom2E54WKIQTl354aMdjhjQ-MLLsLMQLuZ5xiz33zQN0sg726GX5_s-LNuiORr_g.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=ip67sQNNBa0Q7kNvwHwZJge&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjkzODEyNTA3MzE5NDM1MzksImFzc2V0X2FnZV9kYXlzIjo2MzMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo4MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d12989959226fc03&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85QjRGMDE1NDhFODI4MThDNkJCQzA0NzAxREYyNTBCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dOYlk0aHlEYXNSamMxQURBREdLV2xCWEJGWVFidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmmenW1IyqIRUCKAJDMywXQFRAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0YD-mE9q9R1o-cODkvcwhdMiD1np1hGhdcBXwTjh0f4MgiegoAB3lyxxLhRoOhY_NocvFqlvudnOQpd9cyQ-zZ7PHyJSq1f9h2850387OiQXX7NEDBedkqepII&oh=00_AQVbhLlDaMsdkL_lJStCxIj7dtph6yafr4_X2vzJubm_dA&oe=6B23E3C3",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1352076899696003",
+      "product_name": "award-winning for pelvic health",
+      "product_key": "unverified:1352076899696003",
+      "category": "wellness",
+      "advertiser": "The Pelvic People",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1352076899696003",
+      "landing_url": "https://thepelvicpeople.com/products/kiwi",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPH7ctFMollNNKW_IMZJTRunzhqtiE-XtzQxPninLLBCktiI6PjZ3btCdMpF71XGOtte6zlyKW2Mpk440IgFiXDvSf75DvPbx9-UpxZkBcvNQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=Ubnd9LL_lgcQ7kNvwFwZGfF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMjA5MzMyMDAyNjU3MjQsImFzc2V0X2FnZV9kYXlzIjoyMTQsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9b1d41329f2e1345&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FMTRFRDY0NjkwQ0YxQTE5Qjc0REI4NTE3MjdCRDZBOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM4NEU1NzkzMjg3OTg5QjUwMTM2QzE1MDRGQzc2OUFGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4h-6LkaLQAxUCKAJDMywXQFB3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzR2j63_CQ9-jK5os6r8-FgUMhq1EyXV3gdYxMoAf-sx5stTUQuu6v4KEekxZDZIEPSHi07Frg_j_ujFImqj_F3Raw89ncLudccd5FluyA8I8dJTH3T-z5XQXc8&oh=00_AQW25bSzn2fgm-5O1CAWKPbzQBcU3OOMmcol4QMg2k5j4w&oe=6B23DE9F",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "4863975543822020",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:4863975543822020",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4863975543822020",
+      "landing_url": "https://callixe.com/products/thera-2-0",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMBeNaYBi4KaEmozk6_nKOU78Qny8jHA1i2fWDN4e8uOZ_P1rNAg6lWpptb4lPG1_BIxhDl6zxhWjFB7dmiX44dXxYP2UfaL_OC0JIIvTa5kA.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=N7OXM6SdncMQ7kNvwHxnet5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzNzQyNzg4NDc5NTM0NjIsImFzc2V0X2FnZV9kYXlzIjoxNjMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=310f531c650132be&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EOTQwNjEwREM5NjVDQTIyRkVFRTlEMzE0RDVCMTBCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU3NEY0Rjg4NkZFMTg2OUY0NTNGM0FFRTlGREU3RDg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs6O-ox_nwBBUCKAJDMywXQFz3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8jrQwNf4aXTzWY_GXC1sh86YlygDftBoSH4mscZJpQBzUUhaWHZ7n8PSWR037vd3QFctdnMEouk3K5Z2P9p-W9CuF5x_2czYV3gLp7T2mfpaDb-fkr3V8yj7jg&oh=00_AQVQ2PRwURSUcnrYnzEADqqgKRnC7tP999DxVZUs4b9EDQ&oe=6B23D181",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2806389549759598",
+      "product_name": "award-winning for pelvic relief",
+      "product_key": "unverified:2806389549759598",
+      "category": "other",
+      "advertiser": "The Pelvic People",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2806389549759598",
+      "landing_url": "https://thepelvicpeople.com/products/kiwi",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMV03WkExPftsMTBK7g92cu2_dgOhsQSsGht_QQ8KtUChf9uK9BpGh2uVWu8a4wn5FaQfGbqdaRz2suXzQLx-SpakaQhiXV7WhqYQm8dETBsw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=aFzbpub0Y0IQ7kNvwHeYNWY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjczMTExMTMzOTgyMDM5MywiYXNzZXRfYWdlX2RheXMiOjUwNywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjUwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3d7dd864987daf04&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNjQ3Rjc4RkUxQzBGNDU1RThFNzlBQThFMzY0NDFCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzBBNDAzNzdCNDMyMkU1RTE2MjNBOEExMjcwREJEQ0IxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSlZz7o7zMAhUCKAJDMywXQEkAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U468qfNNaK82HgtZThmEResAoP9IDZZtfYaHC_n3bq6Bn9CYbWFIkNPk0mDCTiDXXqJfo5kXK8WfvaHtuNRhNJnt1tP4Go__tSOn9HXuGtkBsB-pTgcEtECpiKU&oh=00_AQXCpd5BI_XFOIa-l2imQIMc0tp1NRQG-y6thBtisGVAgw&oe=6B23D9DF",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1510844174471410",
+      "product_name": "15 minute neck release",
+      "product_key": "unverified:1510844174471410",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1510844174471410",
+      "landing_url": "https://callixe.com/products/thera",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM0ABuyEq5wseRuDT3I8TvXlKBwyD9FQl7IhXzTGwT0lYPikwUKRZr7HOSRHolRk5CyqknSlWIciyjjJ6I8nS0ih-DFvVYaJVQ6k43Jw5CIWg.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=zhUnQvQs2lEQ7kNvwEI9-Wu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwOTM2NTU0MTMzODU0MDQsImFzc2V0X2FnZV9kYXlzIjoxMDMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=59412b612b73ed17&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNzRBNDcyNDFCRjZFMzg0Rjk3NjIzRUI1QUVGNTY5Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U1NEY1QUJEQ0VDQTlENDMyNDU3N0NFNDNBNzEwNkE2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4ot_mj6vxAxUCKAJDMywXQFeZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2Y9zA0Z0vndDj1z6J5hyL2AbTRlTJZlZfvHs860FrXzzDQdvoB5DhCZXQkwOTuRkRwlKr4ECfYCfuZODUqyEP2jL3OFhqpxPpPBDFnbsdXNY-OlZXFiiPZ7rxM&oh=00_AQXqRUStW1ofSG2C2SER2-s08mn-JeYx2NV4mQGIf-a_DA&oe=6B23FA43",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "924814470565115",
+      "product_name": "final call to save up to 70 on magicpro 2 0",
+      "product_key": "unverified:924814470565115",
+      "category": "other",
+      "advertiser": "Healthy Habits Hub from Expert",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=924814470565115",
+      "landing_url": "https://myvitality.store/discount/FB20?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNOuWlbmdVFe-41_1zE4U2HOrfR4RcICyXjpKIwsf8bE81qRfwL8cDD84M_jBUWBLLgsAL_ydGOmlE1VqtpD-Wh-I-bMWjxC7-1lA0WcNR5LA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=JfLSRkRKTioQ7kNvwEv98My&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDAwODU3MjkwNDQ3NDksImFzc2V0X2FnZV9kYXlzIjo1MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=95deb684def99600&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85Nzk4RDE4OUMwMTI0NzJFOTNDNEZCOTU5NzFEQzAyN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JEQjAwNEM1OTFERjRBMDI4M0RCQkUzQTgxOUIyMUUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaapNPG-vzYAxUCKAJDMywXQF8Fwo9cKPYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3ky9rktmBRsuViO9WPeogXp_i-NMKiyaeaePK1yHMvobm2A0ZlE_PWLfeCFVcFFVdROXG78k5NaXRwZ3jKxibRCqUKNMulN_GXJwqGhQ9u6EgghNTPFgTLn3Kg&oh=00_AQVN0GUGpoWk6_OaMfvoY6Em4HPKAsd2GsexhymSeX2CTQ&oe=6B23DA37",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "928059289840224",
+      "product_name": "roll into wellness - discover roll shaper",
+      "product_key": "unverified:928059289840224",
+      "category": "other",
+      "advertiser": "Roll Shaper",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=928059289840224",
+      "landing_url": "https://rollshaper.com/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/596808941_719837381171070_1993925720497141310_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=v7VN7wE9fdcQ7kNvwEj59v1&_nc_oc=AdpeULk5xd-FTb90ou2dm5Cz1tm624C9a8ygV494VpcY7N8dAJvTVCcvcqwlz4VBhgw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQVgIKqlu0Pvt7uP5fpT6nowCDDSOEkfYfmxkRX0R9Agjg&oe=6B23C8A9",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1257803596318733",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1257803596318733",
+      "category": "other",
+      "advertiser": "The Pelvic People",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1257803596318733",
+      "landing_url": "https://thepelvicpeople.com/products/kiwi",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/752807276_1813156513385654_6644738182347362106_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=QBWdpMkdvzgQ7kNvwHlPoUh&_nc_oc=AdrQtYzEx0sYU3-XPcZEDLMNj4-cXShrIOea58C1CH3bcGJp_qQxZjLPaThD1vZR4I8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQWrkExUu2uN8qa7aQPCPVYtUaLWYEl0XyZdioAK0EDq4w&oe=6B23D597",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1136256926063239",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:1136256926063239",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1136256926063239",
+      "landing_url": "https://callixe.com/products/thera-2-0",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOppQinzLcQX_UKp2P658kB11u1l9NuV586XxTXSx5zBemAWAW5J_hOpKEchOy3iDIr3rxdqeM75uYuKMGNPQDTfAwosc-NNi6F8BRDx6MfVA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=5-F8d0FF_l4Q7kNvwGXjP6K&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyNTkwNjQxOTkwNjE2ODIsImFzc2V0X2FnZV9kYXlzIjoyNjAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo3MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a6bcdc437d588c02&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NDQ1QUNFODYyMUNGQTI2ODc5RjQyMThDNjE3NjBBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FFNEQ1Q0QyNDdCQTVBQTA1RjkxODcwNEE0NjA5MjgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkgq2ll8e8BBUCKAJDMywXQFJiHKwIMScYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U27ZtW2h0YiNnb7Q6aMHtjnzp-e-A1hDmrTGhJSoYG9aEfuR3N5u1ivXTTvTNCoMUFBPugCsJ4Rly1N9HRQRfQQeWcoVkPARigTXM18SvpL1uhpkahgwcVpAL7c&oh=00_AQWK2Zr3go2U7nFG_BpTrzoqXCXukocOCsecx9xkw0d7gQ&oe=6B23E446",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1690817629161171",
+      "product_name": "take advantage of this sale",
+      "product_key": "unverified:1690817629161171",
+      "category": "other",
+      "advertiser": "CALLIXE",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1690817629161171",
+      "landing_url": "https://callixe.com/products/thera",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/925810582_1128178616502629_3310081275001409668_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=35PqONTyQ3UQ7kNvwGVlav-&_nc_oc=AdobCT2rwjaVdtU0JBN2AZ7g9FOvNir7doQwnKcqwqGdli7-Ja8RxyRp3oKmkp5Stxw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQX2WXsHVEzXKbAeo-569OAqhy7Hu12Uo8fVN54RP7hK3Q&oe=6B23E146",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2607490539674027",
+      "product_name": "pleasure belongs in self-care",
+      "product_key": "unverified:2607490539674027",
+      "category": "vehicle",
+      "advertiser": "Vintella",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2607490539674027",
+      "landing_url": "https://bodyandcalm.com/pages/lis-01-body-stores-stress-eng",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOuSs4AVtlotPWxQLZ4LCulxpkVZdA1Ivh03SIdcbKfFlNbB6MIcbvVy3SFGdIXlYsVgMH5omMsQ9wM3m75wHbozgXv00U2gVUnpT_wSgpz6g.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=MmaX5_Uye-kQ7kNvwGecQH_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4MDExNTA3NzYxODY1NzE0LCJhc3NldF9hZ2VfZGF5cyI6NzAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=21363f7eb055743b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNTI2NkNFOUY3REI0MDJCQkEwRDM5NDlFNjcwNjE2MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NENUI5MEI5ODQxQjQ2NzFCMzNCRjA1ODE4OTRCQTlFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbkj6ecrJTCYxUCKAJDMywXQF7RBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6DsOlnSACvZ6XwPklOp_F59UxRC80pqDoWw8jyM8yNITTDcgfNTtf3SzLz9pi2uzlSJ02WAh1XqOsTm-bOvGMKL4itk2_aprhhNWTpu1mtKKBmJ6ngqcHV8OCE&oh=00_AQUbUH1FkQWKZG3RL38jeeivaJOJkWrZ3iuSWY2BBeBrDw&oe=6B23ED28",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1687324476084103",
+      "product_name": "support balance comfort",
+      "product_key": "unverified:1687324476084103",
+      "category": "other",
+      "advertiser": "Healthy Habits Hub from Expert",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1687324476084103",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMTG3qORkJ1EO8_Xxos09MCP9-P1hod2rUMNAemUyno0J1R7V1T-kQlnSumdSZVD8TqeCSDTC1Fkp37pNWRuhSw8z8op2OtMm_wy5yLULyhpw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=2RHl6ciEyBMQ7kNvwFFAMks&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ2MzYzNTkwMzY2ODQ3ODQsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=62a19653e1a6b441&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82RkVGM0Y1M0JCOEQ0MTM4QUUyMzQwMTUxQjg5NUZFNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGODQxMUM2RkNDODRENkM4MUM2MTk5QjExRjMwOTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgp_bWzq-8EBUCKAJDMywXQB0QYk3S8aoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzsDP1NGimm49yZmZw0ldsI9pLpuraPhfKzp1dRoNYE8YI275FXy_tlKK1S2nfvxy_2ybyiwRAHsrj7J51LFwSI1aJDJxmcNLB6VZiXspyculI6RP2xvyWKnNTc&oh=00_AQU7KMDKoOAc2wHjjlW0QdKX_-Qt7VkOj_bISgKhR6lxew&oe=6B23FC85",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "971084452349307",
+      "product_name": "support balance comfort",
+      "product_key": "unverified:971084452349307",
+      "category": "other",
+      "advertiser": "Healthy Habits Hub from Expert",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=971084452349307",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMTG3qORkJ1EO8_Xxos09MCP9-P1hod2rUMNAemUyno0J1R7V1T-kQlnSumdSZVD8TqeCSDTC1Fkp37pNWRuhSw8z8op2OtMm_wy5yLULyhpw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=2RHl6ciEyBMQ7kNvwFFAMks&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ2MzYzNTkwMzY2ODQ3ODQsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=62a19653e1a6b441&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82RkVGM0Y1M0JCOEQ0MTM4QUUyMzQwMTUxQjg5NUZFNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGODQxMUM2RkNDODRENkM4MUM2MTk5QjExRjMwOTg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgp_bWzq-8EBUCKAJDMywXQB0QYk3S8aoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4nrnsl-ZaKtZRR6iQ3iwJFoiP8yiWGT0xrrelttUthW9KLI50KacHaahI9b00gPqEQ4om73UUFSRovPKU2gj7qcgIEIbsaFtnILNY0qJD_qxZoAn0fOhKLE_ZY&oh=00_AQVIhaSTd-2icGtEol2kXzcos14YW8-SaJOEwtnCxlLzmA&oe=6B23FC85",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2707075353060763",
+      "product_name": "cordless red light scalp body massager with 9 intensity levels side to side motion",
+      "product_key": "sku:cordless red light scalp body massager with intensity levels side side motion",
+      "category": "wellness",
+      "advertiser": "Picklumora Europe",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2707075353060763",
+      "landing_url": "https://www.picklumora.com/products/cordless-red-light-scalp-body-massager-with-9-intensity-levels-side-to-side-motion?st=",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNd7AgjfssorTge7TTj28Sm1lgi1Id6R67Mu9_S2Un_HxbaKZDh2-bKtq7XLUyCec3uLlpQXXn6BTxDyRHGVzuV7fEh_BmiK0piF8xaTSXG7w.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=rrYe7JtLMQAQ7kNvwEPBQsq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTY4Mzg2NDUyNTc1NTYsImFzc2V0X2FnZV9kYXlzIjozMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjc0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9a11999857ff957c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CNjk1RUVDQzI0M0E0NzVGOUU4RTIyNDIzRkU5NzQ3N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IxMTk3M0ExNjNCNTQ1ODZCMzVEODJDQzc3NDlFNUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACao1YiLgdGDBhUCKAJDMywXQFKKn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9gWxAnk43im88oAtXk_nP_zT9j90110Xou-GIRUWUduG9bhyccZQeZf9dOvNfJVcAKC2gXHYbX8TRZlcFK6afkW5Ka6Dp21Lo2ZD4U1rAQyCoiiY1280hQpEiM&oh=00_AQUmEDiFmFhvj7jKDl5Hbf3UrpeDomBGbavRhzsXRtgVPw&oe=6B23C5A2",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1517577623740874",
+      "product_name": "ayurvedic practitioner",
+      "product_key": "unverified:1517577623740874",
+      "category": "other",
+      "advertiser": "Efficient Therapist",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1517577623740874",
+      "landing_url": "https://efficientherapist.com/product/ayurvedic-practitioner/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/780058409_2125561741505213_8354684554179689033_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=CZfH3iZp1QoQ7kNvwGXxk11&_nc_oc=AdpRz3wi5M7l3rC1ScgwuwSh3cp38nqqa9BayzqC1t1MSZbMiWoQh6sC1BU_uR_fUu4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQXrMhM3D04tcAPK_3ECordylpYyddAHToj6sUgisvSu4Q&oe=6B23EA5C",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1140800201786441",
+      "product_name": "biirdflex lumina 4 in 1 support pillow",
+      "product_key": "unverified:1140800201786441",
+      "category": "other",
+      "advertiser": "Halipax",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1140800201786441",
+      "landing_url": "https://halipaxofficial.com/collections/halipax-best-sellers/products/biirdflex-lumina-4-in-1-support-pillow",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP-S0hPaVYiT1HCTRGCgUoC-3FBI39lCUWGJHardMYSCV0kJ5_dboP6zTZ0xtPNZP24AK_KUQdg3xvacGOEjc-hU0f8DQHcyxgmV4pNfDNclw.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=93_TkhcqnA8Q7kNvwGWLjfq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNzAwOTY1NjkyNDU3MjAsImFzc2V0X2FnZV9kYXlzIjo3MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjg5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d0e352597cfca84f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85MTJGMjA5Q0JFQzQ0Mzk1QUQ5RDU4QjU3RjZCMDNGMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y3MDlCQjdENzdBMjRDOUZBMUU5QjQzQjVFNzYyODZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawgJXe6M_mAxUCKAJDMywXQFZkOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3ObWY_owsI49ep_M4bdTFMPAQZY_9F-h1xV6thA_TFT6VUyUR_hGDg0Oy-HS5J5_0POX__uWmCIGWosSs-kPD_G6eg97Era4bo_HYyqL6WP-cO_EwZC0zkmG_g&oh=00_AQWzQP28BPTTLmr09_X6X76MdxQPUPYGdbRL-6XnpwQIhA&oe=6B23C7BC",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1178448031434419",
+      "product_name": "npg roll elite explore the features",
+      "product_key": "unverified:1178448031434419",
+      "category": "other",
+      "advertiser": "Fitness Club 24 Distribution & Service",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1178448031434419",
+      "landing_url": "https://www.fitnessclub24.co.uk/npg-roll-elite-lymphatic-massage-roller-with-infrared/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/938388050_2214195569193344_6886518063326032683_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HNDaCEZhCLUQ7kNvwEwmw8-&_nc_oc=Adr0EJhEG0-f9XB87PIxSHqSD7CpCf9RwQNESqQfbR81x2DYSwNU3Hfczd-98vJRCig&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQUJdsP-N36nLK2QGciWgakDmAkQpCS0jB1jV9yUIx3y4A&oe=6B23DC56",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2351952995547331",
+      "product_name": "espher facial massager",
+      "product_key": "unverified:2351952995547331",
+      "category": "beauty",
+      "advertiser": "Espher",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2351952995547331",
+      "landing_url": "https://myespher.com/",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQORg044lD_DlYx0RFxunS-5Zy--nuuTFQVdCYWFIOAVPNklmpdD-8bXDFG48WBDneLTPSdw7X--f3S-xJNinq2cqh2tEV7dH0CwoKeP_w.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=mEadRc3is9gQ7kNvwFRg0c_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMzUyNTA4OTUwMjg1OTQwLCJhc3NldF9hZ2VfZGF5cyI6MTE1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0qX2QeDAhmlUl-65Dp0pSqlYhEKg47b1dgHKenOPbbSCbg3N5uHbl_9s0zjBSsBOe9aLBDnl48MuWcTzHjcagQY1NDLJlSqSB6uBuNZx09XDy7_zdVPF2RHGiI&oh=00_AQVCYVT66K3ifJH-Dil6RmxsfP8Norejcx_Atwy1ojctrA&oe=6B23CABC",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1091207640615032",
+      "product_name": "relieve discomfort today 50 off extra 35",
+      "product_key": "unverified:1091207640615032",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1091207640615032",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/855213880_1290938686511745_8670677874527490708_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_BShsuqQ5jwQ7kNvwHRBVWX&_nc_oc=AdpP69JPzm4cxEoMVm1SSphZcNZAMAMxMuTwBBFMlGnnxF5E6PV55CU91gMLSs83YT4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQVUebYvKnZrTbyniU6DqdMhWysQqhbC8yzzbS87m-qRmQ&oe=6B23E045",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1644385357381879",
+      "product_name": "cordless red light scalp body massager with 9 intensity levels side to side motion",
+      "product_key": "sku:cordless red light scalp body massager with intensity levels side side motion",
+      "category": "wellness",
+      "advertiser": "Picklumora Europe",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1644385357381879",
+      "landing_url": "https://www.picklumora.com/products/cordless-red-light-scalp-body-massager-with-9-intensity-levels-side-to-side-motion?st=",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPmCID2-ovXpIS67Ik1b_AvS591hnb_IyGm04yNIUsj2Ba6HQ2g11tmYtJfpqelH-94vyVMhD-aT134lqcwZRJe1QpvuPCNEqDWa9T46dVHsA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=JKxj_qTpqdcQ7kNvwFNQ3AS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwODIyMTM1NTE1MzI3NTgsImFzc2V0X2FnZV9kYXlzIjozMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=88a0ef9b616ec35b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MjY3Njk3QkIyMDE0N0RFQTI4NzVFMzhGRTRDOUNEN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzcxODA0N0U3RjNGRTQ4RUVCMThEOTM0NUU3NDdDMzcwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasq_ukj5HsAxUCKAJDMywXQE2IcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9jT1QtbOkV1LYstQ8vHMOgdNr7PTCNTmb9ywlxcYmWh3rlHfd-FXSqqvXkLlDWxnXS5dPYPnEttWNu1nRWZcToRQe54KPs1ql4i30MIntDRqMFYAc9PTF1ucdw&oh=00_AQVmjAY7OYZgrzVNEjjHLq-SyS3RkRP7TD7StCXpkvd88A&oe=6B23CF71",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "40316652941281475",
+      "product_name": "support balance comfort",
+      "product_key": "unverified:40316652941281475",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=40316652941281475",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPE-TTK6DXsSjEzrj1vd2QqR3BsgSstAbXd7pUfeI07GwvcBe9xFikARLPzWw-UikY2irMz-hH4Uh8DjuLN4aEFlHW-lJzpIapr65WanQ3alg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=4mzOFfwBOOAQ7kNvwFUESyb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODgwMDgwMzYyODE2NTAsImFzc2V0X2FnZV9kYXlzIjozMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=84edb00e0c4da02b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yRDcyN0UxREExMDE0MkZDOUFDQTQwNzA3NzY3NkU2Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDMTY3QjUxOTYzMzRGOEZBNDIzQkZDMjBDMjY4QTcxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbktIv2_87_BRUCKAJDMywXQCzul41P3zsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1lyF7AMPC1UAIzFvlJmhazmpxuM3VqyPi9RovFResq-Hf5gLWoLw6xAl_Wfen65e1_2Jb0JP33fJToPv1G6T-ffXIvUU6pU9h92LEldw6YfE4FIB5IlnRY988I&oh=00_AQUKpsgpaQllP_tKR-pBTUNkVRGsFMfbCszxAmUV-l3RPw&oe=6B23F502",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "847370341725852",
+      "product_name": "grow your beauty business",
+      "product_key": "unverified:847370341725852",
+      "category": "beauty",
+      "advertiser": "Roll Shaper",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=847370341725852",
+      "landing_url": "https://rollshaper.com/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/601975732_848892228055243_9068301444981152956_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_TtJBFRRfFMQ7kNvwEZwJLL&_nc_oc=Ado5dKTf0KfShQG58cFtYgGlR-JoyVf--H_awZMDOIc-AdV86tqOV61MYIsi7BJtUjA&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQUpTlxbXWkOmrL2vrLIS8nScpmhNjvW3R6geCrNBedOfg&oe=6B23DE22",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1916412979797942",
+      "product_name": "18 massage positions in one device",
+      "product_key": "unverified:1916412979797942",
+      "category": "wellness",
+      "advertiser": "Roll Shaper",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1916412979797942",
+      "landing_url": "https://rollshaper.com/",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/936169679_3297014417153526_8300550511274572062_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=HElvyKxpMGQQ7kNvwFJ_XKB&_nc_oc=AdpEQ1pUVIexYafSp8NK5i-D_xRcIQWuz3SYRC0rbTuEvnJ6vvdkJRnVoVnd2udYGZM&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQU5HWTPNJ4FDSmWnMyij8vMJ-BAqod9BGcdQsIcuHX4PQ&oe=6B23DA75",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1009099738922589",
+      "product_name": "infra knee support",
+      "product_key": "unverified:1009099738922589",
+      "category": "other",
+      "advertiser": "Pulsio",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1009099738922589",
+      "landing_url": "https://pulsio.eu/products/infra-knee-support",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOdJXYHYJ99GiW2GyEsMokXKnD99Iw8iKfeEaaYzMs7pK1dqtxKEEDGwxI2z0kIbqcupMzEEzj0Z7NXIWBlSpdYwioLyuNHTfQ3Q4LaW1pVwA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=663QUVJtx68Q7kNvwHrgbio&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzYwMzYyODUxMjQzODgsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8cfdde0d539790d5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yMTQ4MEJCRjU1RUQ0NzJCOEQ5MzA0NkFFQzBEMjI2Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzBEMENFMEUxQTJGMjQwNzNCMzk0NTQ4QjJDQUVERDVFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIvKSQqeaWBBUCKAJDMywXQEwqn752yLQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4SzhQO2XFhrMJjKF4kiAskbirqAK-P6cI0qGKNbOjHRZMHNC63YtW08sfqBPJ9Un4T2IafZRqN3Z-jgLhdqelmR314qIHfo5r0DLzxUDP6KHnZjPMrKTJPMiSo&oh=00_AQUp9ls9Sif3m7Yn_dwzF5xny_y0FNC3DMpw715nw9POag&oe=6B23C9EF",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "1450111396465929",
+      "product_name": "final call to save up to 85 on magicpro 2 0",
+      "product_key": "unverified:1450111396465929",
+      "category": "other",
+      "advertiser": "Dr. Steven Muller",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1450111396465929",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": null,
+      "video_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOPzmDFexv7awJvFUY-9MiYYdLbxjhlBsLvUiIjYPFpS3bn2-QjzLvd9xBbgUDkrRK7_B0MhrSo_uys7CzsujkwI1hH1FA6zmNRNbtEHi0qmg.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=rLcJkOiod5kQ7kNvwF03L65&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDUwMzAwMTAzMjM3MjAsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=94c2006f8d199224&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81ODFDMkVDQTAyNzM0OUE2QTg1QzA1NEJEMjI3NkU2Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ5RUFEM0YyQzRDNzREMUY5MUJBOTEyM0VBMENBNEVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQjKTH6I-RBRUCKAJDMywXQEw6XjU_fO4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_QodCZ2GFYQfbR7wqzBTH2Xf5tE7eWtrurJD65w8iHk3C7FrVmwPqK9oGAJETisDN5uP5dkutGdvi0QCtXgDqwdZgnBSEYP_cXKdu73VCVITpRfEhNeWNwyrO0&oh=00_AQVBlHHYsPyWwFazp0TqaUnDH2M17bAnaJ64B701LCjjHw&oe=6B23D1E9",
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
+    {
+      "ad_id": "2423576011717743",
+      "product_name": "support balance comfort",
+      "product_key": "unverified:2423576011717743",
+      "category": "other",
+      "advertiser": "Healthy Habits Hub from Expert",
+      "source_country": "BG",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2423576011717743",
+      "landing_url": "https://myvitality.store/discount/BF35?redirect=%2Fproducts%2Fmagicpro",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/888619625_1603101934315441_5581057530307565781_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BS5v7jaA0K8Q7kNvwE12_Xr&_nc_oc=AdpYOUfuursJZFNZLj84KkEfMvQE6fOa6bSto9Vp9nmOkhST5XkjPRImArL5ELudaYw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RQflLjrJkbtWamMHHZTGDg&_nc_ss=79389&oh=00_AQWBHJfki5cAtX2IxMADYDy1Mf_mD0ZgsCFvRXPgQsnkgw&oe=6B23E0E5",
+      "video_url": null,
+      "first_seen": "2026-12-13T03:15:26.681562+00:00",
+      "last_seen": "2026-12-13T03:15:26.681562+00:00",
+      "active_checked_at": "2026-12-13T03:15:26.681562+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BG"
+      ]
+    },
     {
       "ad_id": "1327828775834263",
       "product_name": "choose from one of the world s leading b2b ecommerce platforms and enjoy trade assurance that applie",
@@ -4219,25 +6275,6 @@
       "landing_url": "http://itunes.apple.com/app/id561941526",
       "image_url": null,
       "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQP-mxm3bjYD6R1w5xMf4r1Fl4wIOQ__2KmlTEDNgjMZvpEIXVQaO4M0bMFa2RxdlxElam4hGQf7hpRPsPsPkPoxl9CsQcmXPt9YIB5Z-v3TAQ.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=35C_Hp3LIHoQ7kNvwHTMpWa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMjMzMTc5MDI2NDQ3NjksImFzc2V0X2FnZV9kYXlzIjozMDcsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d66c7f33f70c5263&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NTRBNDgxRUY3MUU0QTdBRjdGMzBCQTA4RDlDMTg5RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU0NEQ5RDc0MEZBQjcyMzk5NTQ3MkU0MDJBNDNGNjhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC2MbQvKasBBUCKAJDMywXQE4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lksDHkpX6AEdYY9OfcqnPQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8i6c6Wqdc54iVkG5Pvdw1WyRUkB6s9PxUwkXCctJQDUjlPb_s_VeI2j03VRtTRS0JCreUQEJvfxRHCoSRKdcWx-mGS3cJRMUbMP5xfB1CxkKnUXySMqBEHzbP8&oh=00_AQV-jzrBij0HYEHxLwxLe3UgZ8x4pluaaTwFeXU2Y1YXmg&oe=6B216435",
-      "first_seen": "2026-12-11T04:42:40.997535+00:00",
-      "last_seen": "2026-12-11T04:42:40.997535+00:00",
-      "active_checked_at": "2026-12-11T04:42:40.997535+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "IE"
-      ]
-    },
-    {
-      "ad_id": "1464937401720744",
-      "product_name": "shifting the focus on women s health",
-      "product_key": "title:shifting the focus on women s health",
-      "category": "wellness",
-      "advertiser": "BBC StoryWorks",
-      "source_country": "IE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1464937401720744",
-      "landing_url": "https://www.bbc.com/storyworks/the-shift/ge-healthcare?utm_source=Facebook&utm_medium=Paid-post&utm_campaign=The-Shift",
-      "image_url": null,
-      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQO0GaAI_Znc50Sm2U4QD3fTpgyHFAr8AEgZ5mUvKdmcwisz0ivUsLIeBA9Yk2F_G2FUeVh-VeL7AWCqonjHBssOCsGAJhKELLSbmIOHx02WVA.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=CjTERRl4rcsQ7kNvwFyyMyy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNTU0MDQ0MDY2NTU4OTc4LCJhc3NldF9hZ2VfZGF5cyI6MTMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo5NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=91eabec6f7035390&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GOTc4Q0QxNTkzNzc0QUNGODc1QjM4QjRCRjVCOEQxRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MxMUE5QzAwNUNCNDQxQTA5RjdCNEIwREQyRjU5Rjg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaE0OvIotnCBRUCKAJDMywXQI4jMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=lksDHkpX6AEdYY9OfcqnPQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4LGxDqYlyLVmtpG_VX5niRJR8Ebdxw6nLukK-d1n-ohYZPxduDlB-Cj83fP8fHJvgHVYgcohKFojmmi9l2w_VG5UBCfHLuaKX26fS0SSKo4BShZWAOKc8ty14A&oh=00_AQUMYgGGKAUhlbYFxxpsyLW_1Pd3bd8SlcyBpSV62gPJ8w&oe=6B214C0E",
       "first_seen": "2026-12-11T04:42:40.997535+00:00",
       "last_seen": "2026-12-11T04:42:40.997535+00:00",
       "active_checked_at": "2026-12-11T04:42:40.997535+00:00",
