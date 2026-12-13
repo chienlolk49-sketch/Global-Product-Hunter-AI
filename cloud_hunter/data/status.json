@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-13T03:15:26.681562+00:00",
+  "timestamp_utc": "2026-12-13T18:02:23.108850+00:00",
   "attempts": [
     {
-      "country": "PL",
-      "keyword": "makeup tools",
+      "country": "KR",
+      "keyword": "hair serum",
       "category": "beauty",
       "found": 30
     },
     {
-      "country": "CL",
-      "keyword": "neck massager",
-      "category": "wellness",
+      "country": "FI",
+      "keyword": "skincare serum",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "IN",
-      "keyword": "posture support",
-      "category": "wellness",
+      "country": "AR",
+      "keyword": "hair care",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "BG",
-      "keyword": "massage device",
-      "category": "wellness",
+      "country": "IL",
+      "keyword": "shampoo",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 107,
-  "unique_active_ads_observed_last_48h": 374,
+  "new_ads": 110,
+  "unique_active_ads_observed_last_48h": 436,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 310,
+  "groups_below_threshold_or_unverified": 372,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
