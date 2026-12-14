@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-13T18:02:23.108850+00:00",
+  "timestamp_utc": "2026-12-14T07:44:16.329026+00:00",
   "attempts": [
     {
-      "country": "KR",
-      "keyword": "hair serum",
-      "category": "beauty",
+      "country": "BD",
+      "keyword": "baby care",
+      "category": "baby",
       "found": 30
     },
     {
-      "country": "FI",
-      "keyword": "skincare serum",
-      "category": "beauty",
-      "found": 30
+      "country": "RS",
+      "keyword": "maternity accessory",
+      "category": "baby",
+      "found": 0
     },
     {
-      "country": "AR",
-      "keyword": "hair care",
-      "category": "beauty",
-      "found": 30
+      "country": "BR",
+      "keyword": "fitness accessory",
+      "category": "sport",
+      "found": 8
     },
     {
-      "country": "IL",
-      "keyword": "shampoo",
-      "category": "beauty",
+      "country": "AT",
+      "keyword": "yoga equipment",
+      "category": "sport",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 110,
-  "unique_active_ads_observed_last_48h": 436,
+  "new_ads": 62,
+  "unique_active_ads_observed_last_48h": 392,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 372,
+  "groups_below_threshold_or_unverified": 333,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
