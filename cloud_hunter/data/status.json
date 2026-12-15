@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-14T07:44:16.329026+00:00",
+  "timestamp_utc": "2026-12-15T04:06:47.572243+00:00",
   "attempts": [
     {
-      "country": "BD",
-      "keyword": "baby care",
-      "category": "baby",
+      "country": "AE",
+      "keyword": "phone accessory",
+      "category": "electronics",
       "found": 30
     },
     {
-      "country": "RS",
-      "keyword": "maternity accessory",
-      "category": "baby",
-      "found": 0
-    },
-    {
-      "country": "BR",
-      "keyword": "fitness accessory",
-      "category": "sport",
-      "found": 8
-    },
-    {
-      "country": "AT",
-      "keyword": "yoga equipment",
-      "category": "sport",
+      "country": "HK",
+      "keyword": "wireless charger",
+      "category": "electronics",
       "found": 30
+    },
+    {
+      "country": "UY",
+      "keyword": "smartwatch",
+      "category": "electronics",
+      "found": 30
+    },
+    {
+      "country": "KR",
+      "keyword": "bluetooth headphones",
+      "category": "electronics",
+      "found": 28
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 62,
-  "unique_active_ads_observed_last_48h": 392,
+  "new_ads": 100,
+  "unique_active_ads_observed_last_48h": 277,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 333,
+  "groups_below_threshold_or_unverified": 230,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
