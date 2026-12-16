@@ -1,6 +1,2021 @@
 {
-  "updated_at": "2026-12-16T11:48:44.739916+00:00",
+  "updated_at": "2026-12-16T20:26:58.368334+00:00",
   "ads": [
+    {
+      "ad_id": "1629952728257077",
+      "product_name": "super deals on dhgate",
+      "product_key": "unverified:1629952728257077",
+      "category": "other",
+      "advertiser": "Gadgets",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1629952728257077",
+      "landing_url": "https://www.dhgate.com/?utm_source=RMKT&utm_medium=120229723083520098&utm_campaign=23852516673580097&utm_content=23852516673500097&f=bm%7Cfb%7Crmkt%7Cyujing%7Cutm%7C0823%7C120229723083520098",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/672341994_1689120152272957_8328882002645211600_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jc6glD6zUf4Q7kNvwFVCGao&_nc_oc=AdojSplF2mnB7KSy_OINUFXAV7xcarAJQUsNTitgkj4hWiG5xkMK6mSDomEEym_IAug&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQUUD8IlwW1gQcY_anAi0-Zv6bP0SZPCStEzuG7ERCciTw&oe=6B28CEFF",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "2205936706704090",
+      "product_name": "educational phone",
+      "product_key": "url:snappory.com:educational phone",
+      "category": "electronics",
+      "advertiser": "Snappory",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2205936706704090",
+      "landing_url": "https://snappory.com/products/educational-phone",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPGiJSoMRlu41CeAWBhCzMpsx7DpSymzUcEy1vmTXZXe41oj9Lzem5TPOpp3VWDDygi4TELsGhhqOcA0EcCGRra9RoifEpJiL3qTA_Pn05vDQ.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=nstdTXtnjOUQ7kNvwEVKTQW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNjg4LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTczODg1MjE4OTg4MTgsImFzc2V0X2FnZV9kYXlzIjozNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2d605352d018949d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTNGNEYyMkMyMDI0NjE3OTREN0FGOUZFRjZGRjk4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkxMzc1QzEzNUQ0RTQxNkNBNTM3QkE3NTU2MDExRTUxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEjab-gfGDBhUCKAJDMywXQELzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzSX8mskpEcL8xr3OYHrz2mBM64GzihnNcrboPO_Ug2Ud1uLSeIpJ0SgGxUrpJKeWFWHD8XEadb_HGJuOuTMWR7UB2YkJhlQrbB4ycfNP2MnVG3IkvcE4zd_bTc&oh=00_AQVKghkHkSNXC4w2qzLMBfpyT0eDlshw84Uc8u5SMsqIJg&oe=6B28D688",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "931153539738918",
+      "product_name": "unidentified product",
+      "product_key": "unverified:931153539738918",
+      "category": "other",
+      "advertiser": "Gadgets",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=931153539738918",
+      "landing_url": "https://www.dhgate.com/?utm_source=rmkt&utm_medium=120232699094340098&f=bm%7Cfb%7Crmkt%7Cyujing%7Cutm%7C0823%7C120232699094340098",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/671026453_790382520533507_1826177613384741476_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4Uatd8Bowp4Q7kNvwEY-Ldk&_nc_oc=AdoDhw5ybOblNK1uOwt77GVueJBeScvi-ZSlt3gSvW7Yfhc2AIzwhOo1hlXqTKun9P4&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQUK7PnoABK-6oNyv24KIj3KPcFXW9axw0KD3PAy8ebbeg&oe=6B28BC6E",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1079173745140880",
+      "product_name": "educational phone",
+      "product_key": "url:snappory.com:educational phone",
+      "category": "electronics",
+      "advertiser": "Snappory",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1079173745140880",
+      "landing_url": "https://snappory.com/products/educational-phone",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPGiJSoMRlu41CeAWBhCzMpsx7DpSymzUcEy1vmTXZXe41oj9Lzem5TPOpp3VWDDygi4TELsGhhqOcA0EcCGRra9RoifEpJiL3qTA_Pn05vDQ.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=nstdTXtnjOUQ7kNvwEVKTQW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNjg4LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTczODg1MjE4OTg4MTgsImFzc2V0X2FnZV9kYXlzIjozNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2d605352d018949d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTNGNEYyMkMyMDI0NjE3OTREN0FGOUZFRjZGRjk4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkxMzc1QzEzNUQ0RTQxNkNBNTM3QkE3NTU2MDExRTUxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEjab-gfGDBhUCKAJDMywXQELzMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy0zqKxmHQFySXxIosQYdCRBZQSqc9Q5yWxeoOEaPGxEDbbD2MGhL822dE3hHjrHs4KUgIu7zNI43vkluBrfWzPe_y-rNIHnrxMfhf214o39Ed6PGEJZu3UqZOk&oh=00_AQXjLhDM-22UtaocSiwDO7QQZmHLw-q7xT01Wz26ETwqdg&oe=6B28D688",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "4188721981444589",
+      "product_name": "teaser puzzles",
+      "product_key": "url:asusualif.com:teaser puzzles",
+      "category": "toys",
+      "advertiser": "Asusualif",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4188721981444589",
+      "landing_url": "https://www.asusualif.com/products/teaser-puzzles",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNfkfbZqh5CUdwlqHCAlqUBGMEo1qqxc8HTlhLkfuOzfROoPoyCFAMSI1xLjvuLZk6OanfrTwkJBK446YON_HnXC8h8if4ugThfo8QJqxZjSg.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=0s9YXUbXY40Q7kNvwEmkHoK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5Mzg5MDIzNDYzNDI3MzIsImFzc2V0X2FnZV9kYXlzIjo3OTEsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=336943da0c765cdf&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DNDQ4RjY1NkYzQ0E2NEJGRERGMjI4OTlBMDY1QUU4NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dEZG9tUnZvaW1qbFhka0JBSkYtMTh5WEZjc2NidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYhcWypZr_DRUCKAJDMywXQFBVT987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U00-qBB8WOKJ8NbIVyvEXUU3jOSmolz2ICHpBoU-DSIKYfF3-u2S2LofmznIA3hqvAqJ11Uw9SOp_kUygxt2YTjKO9QbUeyKpknv8toVeGjfNq0dJEDVQhPCdrM&oh=00_AQXSAuiAKROno-cCNDW-CegVrud40td7SM4t7RBW_n66jg&oe=6B28B108",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1096054132235164",
+      "product_name": "teaser puzzles",
+      "product_key": "url:asusualif.com:teaser puzzles",
+      "category": "toys",
+      "advertiser": "Asusualif",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1096054132235164",
+      "landing_url": "https://www.asusualif.com/products/teaser-puzzles",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNfkfbZqh5CUdwlqHCAlqUBGMEo1qqxc8HTlhLkfuOzfROoPoyCFAMSI1xLjvuLZk6OanfrTwkJBK446YON_HnXC8h8if4ugThfo8QJqxZjSg.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=0s9YXUbXY40Q7kNvwEmkHoK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5Mzg5MDIzNDYzNDI3MzIsImFzc2V0X2FnZV9kYXlzIjo3OTEsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=336943da0c765cdf&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DNDQ4RjY1NkYzQ0E2NEJGRERGMjI4OTlBMDY1QUU4NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dEZG9tUnZvaW1qbFhka0JBSkYtMTh5WEZjc2NidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYhcWypZr_DRUCKAJDMywXQFBVT987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0VttctlLEJDx4PO7oXNux4AaQDutp4w_rujHs8dVIQtFMVw2g6oLvQG7c2Tq6N0ptEx0xpDTg6nZnEyETBxHA_c7KSKW9zz3FM5U5YRkQCpgyHsAmW9FCsPr3E&oh=00_AQWaZ1xavyyCeYkenIPLbDB955cB7yQWytj68UlUa7H-nw&oe=6B28B108",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1231909995853634",
+      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "sport",
+      "advertiser": "Alibaba.com",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1231909995853634",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/906750026_4801674810111448_5421684969153614161_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fejQqk4AonkQ7kNvwFcOSf7&_nc_oc=AdpZHuiqstdVjMN-700PX3MYbdd3ShVeyg-sBtuHJSB5ai7i8L70aoiJzYtuwdFqyPo&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQXnJtflUQ974tYkjwHz6grZjrHhvjvHIZtpQXhFJeTFdw&oe=6B28C2BC",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "792782147217096",
+      "product_name": "bible quiet book gifts for christian families handmade educational faith based learning fine motor skills",
+      "product_key": "unverified:792782147217096",
+      "category": "other",
+      "advertiser": "TinyBusy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=792782147217096",
+      "landing_url": "https://tinybusy.com/products/bb1",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQOca_4lAXRG61awoGLpcpwc4g7CH-_CFaF6X9DzDn4DXyV0UmWjzjhixm4DrB63E7O-GDbUrdNiHVjItVsPtWp_QTWqDjTPEnTBnBMC6MbCag.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=-tuc3sReXisQ7kNvwFHCPgT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MTMzMzQwMDY3Njk4MjIsImFzc2V0X2FnZV9kYXlzIjoyNjgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b789edb1463fbfb9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DMTRENDE5RDE2RUVCQzI1MEMxNjAxNDdEOTc4RkFBOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg0NDA1NzZGNEI1REREMjBGQjA1OUNDNjQ0QUJBMkJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8ouH27tqCBRUCKAJDMywXQDzMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwS0UntYHZ1N5hEQy5x_aXzbhS0C8t5ybeCn8FnZCfTjHVoP3tzSPMnnX92Js222xZ4Jt4fUkJOZfzp_ZdJ7ry214ZQA00er1KOjcsOk8WMrHQoOxY-5F1558-0&oh=00_AQWcUjwENWNsYFghSji0wZN16SMfh4MWxP5PmEKWWooVAg&oe=6B28C732",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1062253543417335",
+      "product_name": "kids washable makeup toy set with portable pink handbag",
+      "product_key": "sku:kids washable makeup toy set with portable pink handbag",
+      "category": "beauty",
+      "advertiser": "Rablaisie cool",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1062253543417335",
+      "landing_url": "https://rablaisie.com/products/kids-washable-makeup-toy-set-with-portable-pink-handbag",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQMLirkQjd2KwMpTDUC4AKuEQ56wwvLYZCgl_hYrU_PD5oJsXpMvcFfiepHoNWenVCk1a2IZ9HaM4yw6m-CRwv-42B2NLtGtt_fqS0LYgK3eaw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=vY9i03_d1tcQ7kNvwF2uwXS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNTc2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1MjE0OTY3MTgyNjI2OTEsImFzc2V0X2FnZV9kYXlzIjoxNDEsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bd1d1d86a5ce98a5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GMjQ1Q0Q3RTI5MUIwMTI2MzkyOTBENUZCOUE4RThCM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRCNEEyNkFFMTc2QjM1QjEwNjg1NTJBNTg0NzRDNEFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGho7DttL6CBUCKAJDMywXQC4U_fO2RaIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7TQpB9Bs3tYc8ratxm3_b-XSFuFy2mtpZG3nNjit4xq0rxhISWkdLKqu6BQkuUV0-HZlYeSKJQYb_hArsf02T15tcaDehYyoJfr5RqxlW3fxce52XB8QO0g48A&oh=00_AQWxJC5P2PIzMtot7nx9Y8DXuOGzyO68PrJKqzXdwkFDqQ&oe=6B28DA94",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1551620265921196",
+      "product_name": "christian gift bible quiet book handmade educational for toddlers faith based learning fine motor skills gift ",
+      "product_key": "title:christian gift bible quiet book handmade educational for toddlers faith based learning fine motor skills gift ",
+      "category": "baby",
+      "advertiser": "TinyBusy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1551620265921196",
+      "landing_url": "https://tinybusy.com/products/bb1",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQN_OTTYYUqD6rY9Sr5R0-UurK923Y23vZRztuHxAGYrGheH5eIjWioe8a9XMADjanbQEm0eahUA38pwdpaXM_vzQAXm4AWtUeRsNhPkqaGhyQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=OZpRt2wP8XYQ7kNvwGjS-24&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyNTUyMzAxNDY1MTk2MzAsImFzc2V0X2FnZV9kYXlzIjozMTksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=eed5b9950a4764a3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82QzQ5QzE5MzY1NUJEREY5RjZEMUNFNUU4MjE1NEZCMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MwNEU1MDcxOEZDMjVFODY4NDFENDFFMEE1RDRENjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACacifWvgei6BBUCKAJDMywXQCghysCDEm8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-R5IQmmLrDl3CMAhb-ePcWb6Gj4rPn8mF09mtl4-nNJEOpaVLUVKZyhr9Y-tY9W0-LIOd0qSV_OEkJ5jJgkSTADiaAOHj5QIlbzFv3_ROhq7obSOxj8WU56-I8&oh=00_AQVGC0c-_6g-DeWeoiF2CHZUa3vJ_0kmbqrGktQvYe8W2g&oe=6B28DF42",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1857731712225643",
+      "product_name": "a few christmas gifts still missing from your list order by december 17th for guaranteed christma",
+      "product_key": "unverified:1857731712225643",
+      "category": "other",
+      "advertiser": "Little Learners Corner",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1857731712225643",
+      "landing_url": "https://www.thelittlelearnerstoys.com/collections/best-sellers",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/930284001_1727012802546628_791896599783753954_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WDstrMYiUm0Q7kNvwGcXQSW&_nc_oc=AdpB0USEFeVuuS6YsYnkt8AMqnyhu5s80g0SCTBV8_Zm7B8_dRN3dhGiZtvvZq5b2oM&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQViSSk0r4zV4JmLT1vRxroUPsl_-8AAq0J-E45JbGOwDw&oe=6B28B068",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "2259167478257861",
+      "product_name": "toddla montessori busy board",
+      "product_key": "unverified:2259167478257861",
+      "category": "other",
+      "advertiser": "toddla.co",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2259167478257861",
+      "landing_url": "https://toddla.co/products/toddla-montessori-busy-board",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQN6DsjYxfU-2FHGjkvTol81nYzBMY0oUcRqTf9eZHrhbvXAtlPerzLGLh4dRbmpaXHpV582dSHSo2HsTIc3MSRw_SZE-4RSbm2402c.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=Fwu4gdqWV7QQ7kNvwFqX5xG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjAzMzExMDg5ODg5NCwiYXNzZXRfYWdlX2RheXMiOjY1OCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=520ac93e1e355ce6&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC81QzQ3OTkxMDAyOUZBRTQ1N0U4Mjc1QTlFNjgyNUFCRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMjc2NjAwNzMzNDE4ODYwXzM3Mzc5NDE3ODA5Nzg0NjYxMTgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJpzjrN6Jq4cEFQIoAkMzLBdANBDlYEGJNxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1AGWswQEA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyyrwe7asDvl--1xr2Kqyr3d0v3apJcWlwmN2r4ArBdLUaSZCqZmKgoCEgBfGSjwDdG_9A53U3ywrKCslL3nRitjy0TDdfJUZx5gmL4fL6ZxpDKu2iTEZuY8zjM&oh=00_AQX3qkkbOmG6naczsV98a6kdFjPZLyMWxOactmKrDODsXA&oe=6B28C92B",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "2523862598093971",
+      "product_name": "toddla montessori busy board",
+      "product_key": "unverified:2523862598093971",
+      "category": "other",
+      "advertiser": "toddla.co",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2523862598093971",
+      "landing_url": "https://toddla.co/products/toddla-montessori-busy-board",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m367/AQM-LljZWmEJefXBnSTzDKz_bazza2RBWkd7IY8AXqhNETDH9M2ZQQzY_BNM4YlXF30usd7DWvWhctaUdIcKoAPn8RbFp83J5anZJyUhQQ.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=O3lHSbvs4OEQ7kNvwFT8AOB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMzc3ODI3MzMwOTMxMTM2LCJhc3NldF9hZ2VfZGF5cyI6MTQ2LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8zvtQPcVTMdHSM_C596lMLslXrDw8Z-FgI6C7T040VPGfyWknDZhKZWKqBZgHaWvQk5kTGQf6jV1HjbRVZ5hqCt6jvPtDlPORcGEzqfvTZpTIQJbEeYeQ4ERks&oh=00_AQX_LdMEMTWpAM2BF8jnTe44X6MyQ_-JYC3VdMB8xq0vTQ&oe=6B28BD4F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1738207334388142",
+      "product_name": "source mother kids toys on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source mother kids toys on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "toys",
+      "advertiser": "Alibaba.com",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1738207334388142",
+      "landing_url": "https://www.alibaba.com/product-detail/_1601920608009.html?src=cpm_fb&sub_channel=dpa&biz=trust_aiWholeSite&link_type=link&field=P4P_AD&comp_id=200070649&p4p_prod_id=1601920608009&p4p_campaign_id=386398086",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/889545237_1797146388284585_8154017203093562056_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Qzw33qxoyU8Q7kNvwEnS2qn&_nc_oc=AdqOpIn5Jn6QMH96z8nmDEfHXgjsszIqfrLgTq0CiSgi7d7g3BcGlbBXtYO-9vLQv68&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQXj8JXCjF1r3CJZKkYnkT5VCcQfSR-dhILZKKSImEhEJg&oe=6B28B7C7",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1006755802527844",
+      "product_name": "bible quiet book gift for christian families handmade educational faith based learning toy for fine motor skil",
+      "product_key": "title:bible quiet book gift for christian families handmade educational faith based learning toy for fine motor skil",
+      "category": "toys",
+      "advertiser": "TinyBusy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1006755802527844",
+      "landing_url": "https://tinybusy.com/products/bb1",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/645260208_913516361703762_7934618710227923484_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TBYsRBnMO24Q7kNvwEzTzpl&_nc_oc=AdpoBkOK60Vd74_yfcedCWf7qoj0aOCfbctkepsT_Lf2LYZvaVeDpNEDclw7KjiJxFM&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQUybMy-8WwnL9KGti4pMNJPIeidXxha97vApIQW6xn7dw&oe=6B28B575",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "4752540925033127",
+      "product_name": "source packaging printing on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:4752540925033127",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4752540925033127",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/905985695_1443362557339414_4380892004133385840_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=0leL3mQ1MWkQ7kNvwE7P7-2&_nc_oc=Adq55a06vDSC1eIN6tUoV216wa9Z2sdlmef_KqaNWFptHr4chO1WIvCuGC5xGnU-GMA&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQU0v63eFDx1nml2lOXqtSxWIAKvjqM2IW2tSmAdKZDOFQ&oe=6B28CF5C",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1470930778125389",
+      "product_name": "kids washable makeup toy set with portable pink handbag",
+      "product_key": "sku:kids washable makeup toy set with portable pink handbag",
+      "category": "beauty",
+      "advertiser": "Rablaisie cool",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1470930778125389",
+      "landing_url": "https://rablaisie.com/products/kids-washable-makeup-toy-set-with-portable-pink-handbag",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMLZ3yDM_u6c-iB_bbsxME5of_VEwWn-LvZwEgD1EC7k9dAesotO0T4hThS1dZxm-wUxqtxs595fuvDYQRZE2KKWE5IUTOLM6bOAyBkY4g23g.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=3McS1pFDeYMQ7kNvwE_lEWn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMjM1NjQwOTA1OTUyMTgsImFzc2V0X2FnZV9kYXlzIjoxMzMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjo0NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=fb0dbbf062d02788&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zQjRENUNGMzJCMjczRkZFRTMxMzYwOTBFNEE5RjU4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE0NEY4NDNDQjFGMTAwQ0VEMDRERDI2OEZDNkY2MDlBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak3rLgorvRAxUCKAJDMywXQEYiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7VGeDLugYAPRc8WJj97GmqMrStqikPVyMIJvqubJQh-SLNl-Z6awn3azNZf3eCYHL-Mx9B4th-fexN-5W59qWjcBrks8OPSHeJxq1raGHYQ8QeUZwcUbIlSe3E&oh=00_AQUCwn3xh7LN1QdXa1_DB-3Lqa8BYjybgmzUtjgqonxeyw&oe=6B28AD3C",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1433773935146745",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1433773935146745",
+      "category": "other",
+      "advertiser": "Printodd",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1433773935146745",
+      "landing_url": "https://printodd.com/collections/laser-cut-files",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/933271075_1479105201094994_5795133005921055529_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=f-qhA-lp0NMQ7kNvwGh_c5k&_nc_oc=Adqi-b5d6CRDr_ExGZhR5U0xnDil3MPcyYIKT5yghcqoiwv17J9xJIcBKfxGsot2Ot8&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQWM8WpZkWCdPRl1BLizXDrjKIcb4HPvaSI2mPGnLZ8i6A&oe=6B28DEB3",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN",
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "2176203876602824",
+      "product_name": "kideo microscope",
+      "product_key": "unverified:2176203876602824",
+      "category": "other",
+      "advertiser": "Kideo",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2176203876602824",
+      "landing_url": "https://kideo.ch/en/products/micro",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/884765695_1116155001399200_1642209465665055116_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PJR97lZC5o8Q7kNvwFoqchg&_nc_oc=AdoNbiPZ5JdU9M3zcjEdSakiEDG4QqRZ3utdQaa1kzAIadpJQD0TDJV4RVD0mtsRmvs&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQVZjOcHk1NPMFvIh6xL3gxbCwmxhwOI-9DZT93zDVxYiw&oe=6B28B534",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "29239260535736576",
+      "product_name": "kideo microscope",
+      "product_key": "unverified:29239260535736576",
+      "category": "other",
+      "advertiser": "Kideo",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29239260535736576",
+      "landing_url": "https://kideo.ch/en/products/micro",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/886312873_1475683537993575_3448564505100592369_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=o-dfCDUxYk0Q7kNvwFOcUql&_nc_oc=AdpSDDWOXuup-okUFEc7wL13QRe4GMfR54m6BWooZhEzcNwuE4maGBHr5_cQXBhR59c&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQWCCk8JhwRrI_GvNM0eZqmM1BlrmWrV6qCX9VJmgyxHTA&oe=6B28C04E",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1632184534634260",
+      "product_name": "christian gift bible quiet book handmade educational for kids faith based learning fine motor skills gift for ",
+      "product_key": "unverified:1632184534634260",
+      "category": "other",
+      "advertiser": "TinyBusy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1632184534634260",
+      "landing_url": "https://tinybusy.com/products/bb2",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMJl8m2IU9LljYSkIveTbiEG3x1PT5Bxp_mUfOpNHY58Dvvk88fPFmq6Nbbq64uxJVtIr13xsWbdccVRnsyHKjbVA1-IvLLmDdS3fdBgS7Jkw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=y-1OZz4V9_cQ7kNvwERsypG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjg4NzA2MTg5NDIzNjM0MSwiYXNzZXRfYWdlX2RheXMiOjMxNywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2524b680f5fd8b7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QzQ0RUMzNEY3RDBGNzI3Qzc4NkI1RjY2MEEyMEFCMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0NEY4QzNDRjI4OTFBQjdCOEVEMzdGNTZGOUMxNUEwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqosyR5rGTAxUCKAJDMywXQDlmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-kju6anKlnyTAfZNsWmPTBHfzwxidN2Aqwo611HnI0g0ih40dW_YS0g5nbkwg7NhcM3MGPnUlEQgdAmyEpWRDiVyQTG3DGMZ9KihGMlpIbUPIFk4DHUPRCmbqs&oh=00_AQWSpAZemK5420_CBUYB_IUn9MH2anec6WMGpsFWQspcIw&oe=6B28AC83",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1172580975451657",
+      "product_name": "toddla montessori busy board",
+      "product_key": "unverified:1172580975451657",
+      "category": "other",
+      "advertiser": "toddla.co",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1172580975451657",
+      "landing_url": "https://www.toddla.co/products/toddla-montessori-busy-board?utm_content=Facebook_UA&utm_source=facebook&variant=42939871723729",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m367/AQPq6E7UwDpqFZiOJG9uPOsQO4kKe6ACrTpxg5AEJeIcOGw6b9tOxsZKfgNHg37sQz_jVLSycI8uddGwSj_1Wy44swPYneQz2_E4DpPDTg.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=pViOzakke1cQ7kNvwFUcn_R&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMzU4MjU0NzkwNzEwMDI1LCJhc3NldF9hZ2VfZGF5cyI6NzMsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8SwapFRpOVECprE3Tt-1NltTuRlq516zM2D2r0EX1shIED4oTqjYKbDxC-nx66l8IQRwlswDYtkJZTRL4F5M1rmqfihROKBqtV8j6R5I5X7x7Y0_GMCtBR7kSs&oh=00_AQXk_EUMlmUBe0qJpCKe8xLZyCArMcdB3pHTCT5cUFbYvw&oe=6B28AF84",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "2149080705877097",
+      "product_name": "worldwide shipping bible quiet book gifts for christian families handmade faith based learning",
+      "product_key": "unverified:2149080705877097",
+      "category": "other",
+      "advertiser": "TinyBusy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2149080705877097",
+      "landing_url": "https://tinybusy.com/products/bb1",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/711475322_1671565524171845_7631102971636932470_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=p0D6_KU_9DUQ7kNvwFlzF_I&_nc_oc=AdpRhdhJzDPju46l-knv0S-30dIboFLYKz0DH3pLA-M6Mtt82tuemdkip6AbguqRHtE&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQUVGlZtISBeIQQ1dfNdBWkW8-4xKs0NvTmPn4QyLsXGbg&oe=6B28DAE4",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "4736589099995490",
+      "product_name": "kideo microscope",
+      "product_key": "unverified:4736589099995490",
+      "category": "other",
+      "advertiser": "Kideo",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4736589099995490",
+      "landing_url": "https://kideo.ch/en/products/micro",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMfBiu9-d8yqwWVRiSugJD96HCSNqlfBf_zEeSnO1Gnp37iicCVQdK7aEPWvsz2Lacc3anBYWnRuI7zH_J6nVNvjxdDGmyhK35fx2ieEfRvhQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=o4eE9qqQNI4Q7kNvwHbha5Y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMDExMDY5NDkwNzY0NzAsImFzc2V0X2FnZV9kYXlzIjoxMTAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5cb6918f14d3dcbe&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQ0NkI5N0FGN0FFODMyQTU1QTJBRUUyN0ZFMzZBMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzcxNDMxRkEzQjY2ODgzMTdEODM2MzhDMTUxNDE2MkI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs1_mI7tz0AxUCKAJDMywXQELiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0ac4Duif4_URzbn5eOhfqLN13evMvYuKKEBOMYEyutVymUwab4v-16zHQVJNiABbAm5l_XwG_2QAdA7K7xYyBXqQe7bieNkzF9n7wwdnR2YIfqZZxvaY-crhgo&oh=00_AQXjBGj6WD2F6leA_D3ujuYCNydwOKuIRlkIwcPyXqdUqg&oe=6B28B4DB",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1485379633720603",
+      "product_name": "kideo microscope",
+      "product_key": "unverified:1485379633720603",
+      "category": "other",
+      "advertiser": "Kideo",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1485379633720603",
+      "landing_url": "https://kideo.ch/en/products/micro",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNBGls-aOQgUJltWnEdjlemrndtkxJnPG_Z95XXhJ-z5ul9X85_t5NIMPxwXF1YqYpl2lOC0lnLm6UzXMU2e2WwKTrWr4DE3dmj2Xda2R8GJQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=1P6FVfHpMsYQ7kNvwHwgzII&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNTc2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MDY2OTQ1MjQ4OTAyNDgsImFzc2V0X2FnZV9kYXlzIjoxMTAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=73e984420314b95e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xNDQ5MTA2MjQ1NjQ5QjcwQjEwQUM0M0I5MDU0NTI4RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0ZDNEUyNkZBMDZFRkQwMjBGQTc3QjY0ODUyRDIyNjg3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQsrX3stj_BBUCKAJDMywXQEFiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2JyZ5jz4pSDwb2DuWAKDLVqoszJselOBskkovNPSSzg63Q2GkYgseEdMg32Y3QRo3tqaDiMK7qjIzNa0FFndtqDVCNB0SqyQG-IWWnSR_YqW_Hp2oV4J3mWujY&oh=00_AQVuHyMYrR5qcjfTP_KHuNFPr-e-viyBufQFUMeuPm_NHA&oe=6B28C6E1",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1515685467074371",
+      "product_name": "download now to watch the full drama for free",
+      "product_key": "unverified:1515685467074371",
+      "category": "other",
+      "advertiser": "ngesecondskuy",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1515685467074371",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.rosalva.romanceseries.app",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m412/AQOYdib3Nk6KRtfHZYXNFhesG-E4fXutxHcmInnwD-b7GboxSfVhClSPnLIIxoI1n7ki4bPTt6FGJZtySPhkB-XIn3OKJEdt3Rz5oNrO2Q.mp4?_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=LOPlvFvkIzIQ7kNvwEy90WQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTg4ODEwODE3NTgzNzI2OCwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMTYwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7JEgzqFxsdSIsh8MSynm9pck7IwecKYFnPpNEL1J1ZZSo5OVoNAViCrIbIMgLy9LaTfLrr9tbccMbBipXFJe9nJoJ6KpY0rpsM2hHqcFKuUcJO3HXVotI7HVzE&oh=00_AQW50s-le7OsepnOH2HpJkmr74qbOREQj5YtjKV2y1sYoA&oe=6B28D1A0",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1096307352870746",
+      "product_name": "memoryfjhgfjh15",
+      "product_key": "unverified:1096307352870746",
+      "category": "other",
+      "advertiser": "Ashbtop",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1096307352870746",
+      "landing_url": "https://ashbtop.com/products/memoryfjhgfjh15",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQN2mqqQsnjSfai1K2--l68bifGNtXHBx-aG2T74D53PAG6oUp2rRQoqLbbzBy8tIRqHfkyJFKVx-Uvm4tKTi0DcZao7xf-2ge2HE-sd5rM0QA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=e4CPBmMG8PoQ7kNvwG575pS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNTc2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk0NDk0MjA2ODA0MDk0MywiYXNzZXRfYWdlX2RheXMiOjI3OCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjgyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6652caf6e74ecada&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMzQ2MjZFQTI0NTAzNkNCODBFNjIwMjhBRDcwOTc4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y2NDBGQjY2NERERUM1MjNGQjA3NzlFOUNENzY1MUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbek-SE79qtAxUCKAJDMywXQFSTMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyYOTsMheYryehDB4ldbl8-_7QbeigetJfa1GV1HhBzL0nGCDBARx0RoL5waXd_Ng8t2QE3IqA7J8Whr8pBgq5eb1MvDJM8OwyNlCSZEsxAxx65Ji21KG2mKZDk&oh=00_AQVWh8McpnqQ0A0MA2smu0PEi5iDu2yrPQsl2-oNB-u2zA&oe=6B28BB57",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1808249870450821",
+      "product_name": "a few christmas gifts still missing from your list order by december 17th for guaranteed christma",
+      "product_key": "unverified:1808249870450821",
+      "category": "other",
+      "advertiser": "Little Learners Corner",
+      "source_country": "NO",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1808249870450821",
+      "landing_url": "https://www.thelittlelearnerstoys.com/collections/best-sellers",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/927432469_1705758477791536_4221762807848281571_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nQbNxQmMh_YQ7kNvwHwjZY2&_nc_oc=AdqKTaBhLzj385kx0Ur0A_Bp2HbNhPKHPPVLE-PKLjAdeRPAz9h5tz_qcP9FFdZCoSY&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=H5wnwRFkm9ACjF6g8o6I7Q&_nc_ss=7d389&oh=00_AQUYSNc9FNoVnIs6AI7CG7CFc639-AVNRCY-fgiXyryDYQ&oe=6B28D342",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "NO"
+      ]
+    },
+    {
+      "ad_id": "1327828775834263",
+      "product_name": "choose from one of the world s leading b2b ecommerce platforms and enjoy trade assurance that applie",
+      "product_key": "unverified:1327828775834263",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1327828775834263",
+      "landing_url": "http://www.alibaba.com/",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/505012054_1366630474593269_3441734796776942140_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U7WYpoHvVQIQ7kNvwFdEQIn&_nc_oc=Adqc1eQNktDKiPg_CQHlFhKVyKY0E1PFdc-SNnAP75cPzEs4mt51W7qrlnOLDxWDv1Y&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUOiHQoRNI7cl3Q7EF9T8cGaxgCuuVMbF1OAkFext38bQ&oe=6B28D3EB",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1772659718201153",
+      "product_name": "new living space essentials in the shein home collection",
+      "product_key": "unverified:1772659718201153",
+      "category": "other",
+      "advertiser": "SHEIN HOME",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1772659718201153",
+      "landing_url": "https://m.shein.com/us/ark/default?scene=1&test=5051&ad_type=DPA&url_from=adhub2123413371796873216&pf=Facebook&placement={{placement}}&site_source_name={{site_source_name}}",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/912162147_1158713393244357_1467127407508370597_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4XJuNLm5A7YQ7kNvwGFGVk8&_nc_oc=AdohR-yHdSNNxdrutFCfdHeaI29pmPziLMC0zJPxa8VOiJ6C1x1KmHk1gIMJvgWtOH8&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUBOApquWKB4FIa4puyPakFNipeehq5cuQog6W_DNKJ5Q&oe=6B28B11D",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1118963123874445",
+      "product_name": "source commercial service equipment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:1118963123874445",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1118963123874445",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/864833394_1643636347411895_3295234957728393857_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=N2VH4KkaWNIQ7kNvwGP5AF-&_nc_oc=Adp5Q37D-vY3CmP8umN_pehfq_KZr_tGo_j-kA33y7BNSDUUwnste0gd5aJS8DHeujU&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQXdPzBoHvJ4SY5K6pdcIcvr1zqRrtvtMt1652nDSPVzKg&oe=6B28CD92",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1124542376988530",
+      "product_name": "derby horse desk organizer",
+      "product_key": "sku:derby horse desk organizer",
+      "category": "office",
+      "advertiser": "Maison & Fitch",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1124542376988530",
+      "landing_url": "https://maisonandfitch.com/products/derby-horse-desk-organizer",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/809685288_1057459470611699_9007110114089462449_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=f027g0knqmgQ7kNvwEYInGt&_nc_oc=AdrSxbaRgNQF64u72JJH_V5N_mMEeHFrWwiRXkLETr-IxstIbW2KojdGo73PJEThlK0&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUYntsEsrp8Nw1SzV6X5qlpo2hf537y21Z_qveadu5gLw&oe=6B28D8DA",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1420915793268420",
+      "product_name": "acrylic paint storage rack",
+      "product_key": "sku:acrylic paint storage rack",
+      "category": "home",
+      "advertiser": "Paintbynumbersart",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1420915793268420",
+      "landing_url": "https://www.paintbynumbersart.com/products/acrylic-paint-storage-rack",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNx68lL7_L8UNhSrBmduY4prZYkdbqHUDy8Fhcq38WRFXzx28MS7pjvAIP56BDRUohWKXRxGMfLuh4OHb8ZIx_oR3lY8YWO-cl82NsvjaoTCg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=Pag94eTVCfMQ7kNvwHGmOLT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNTYwMjA4NjM1ODcwNDAsImFzc2V0X2FnZV9kYXlzIjoxMjEsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3ea016af7f97e7aa&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80ODQ3OUVCODlGMzg1OTdBQTE3MEZDRUQ1MTA3Q0Y4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY1NDI0QkY5ODcxQzVCMTQ0N0UxMkU1M0FERTIxQjkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAy5jHwJzgAxUCKAJDMywXQDHEGJN0vGoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzm7Q6-R0RfSFA0W_-JXvMJWsv9IoFYckC0jai3BvjuOq8m4ege0PxR7K90sUKUerxOipVvnDExSpyQ6LoBBE2sX7OEzlq3JyNlDNk_AjTPMKHS7SFhPyuVYM6Y&oh=00_AQVRKordjqEWfzyRJcMD3qsS7X2R78jnP1dC4l2W5FDPug&oe=6B28DF49",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "2201260293761498",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2201260293761498",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/867881340_957204933739330_1885963695142902874_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=RiBVSr4zcmkQ7kNvwFdi0-n&_nc_oc=AdoGW936vrbEXh-MYAIKkMlbL3dRqXD13strK-Djwr6SPLyHCMF6IgzENV4jbpqrNmc&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQW3lQx7HP4qZl-Gi-PUfGpC7oa10scpQF32YwqcNu9yUw&oe=6B28C0FC",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1665553054509218",
+      "product_name": "your vehicle on your desk",
+      "product_key": "unverified:1665553054509218",
+      "category": "vehicle",
+      "advertiser": "wzozz.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1665553054509218",
+      "landing_url": "https://www.wzozz.com/416",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/764693702_1057179930342501_2571908657233528694_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Pld4jGcL1XsQ7kNvwEnv6Hf&_nc_oc=AdqZfV1qMtUhmpPqRpymS_RV2LpJrVs31OXfFFTOn0D7WIwJ0Do0hhvpd74B0f2RHC0&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUgY3wCzG1fpq-F6SjpGbS3B9JxquS1KIEI5MV3wd3NBw&oe=6B28D7A8",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "2115942588973529",
+      "product_name": "score big on your desk",
+      "product_key": "unverified:2115942588973529",
+      "category": "office",
+      "advertiser": "My Custom Brickfigures",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2115942588973529",
+      "landing_url": "https://mycustombrickfigures.com/collections/football-fans-gifts",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/928792055_2770683806681912_6441275684185700300_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2FIB6flfhmoQ7kNvwEuPgUJ&_nc_oc=AdpQxvF5T8JWo_TE92MM3I1u0hYvX79DSB4Wu19wXJpJwsc0x3S6d9gnRZi6ivxzB7o&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQWdSuacsv8wXOfprwkBtOT1CBMzWEmsYHGlDonc-ijj4g&oe=6B28CC9A",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "2324013535109005",
+      "product_name": "magnetic cord organizer holder 6 pack wall mounted cable clips 24",
+      "product_key": "unverified:2324013535109005",
+      "category": "other",
+      "advertiser": "Etercitenal.NA34",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2324013535109005",
+      "landing_url": "https://www.novthra.com/products/magnetic-cord-organizer-holder-6-pack-wall-mounted-cable-clips-24",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNDGMclw-Bc-kYzoBRc5DPJpDmqaifBGrhG0xhLvrhx2rqYyyiWm_w-Zq5NiMwh_eNZpj-Je0MZyMaL3yFkroycaHWKilcwMkcdG0d9bg31bg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=ycuTdrCKLFsQ7kNvwESW-L8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNDgwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MDY4OTg4MTY5NDgxOTYsImFzc2V0X2FnZV9kYXlzIjo2OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7546724dd2c95569&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80NjY3NEMzMkQ3QzQ0NUZEQjlEMkVDQ0RGQUVBNzJGOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdGMjQwNDVGOTBEQjQ1NzBBOEM1QkI5NURBODlGRUY2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbI3-SS6d3aBRUCKAJDMywXQDvEGJN0vGoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8-NLL4M7Idibw89xzEqcDtqmU9cvbDfwS08y--K7wdSKep67Gf_N4dBPmg14cEGmj7ODedTCzyXtkYaBFqdp33JC8-danZz_IPhnoGgWrS63vfcFWWPCGylTLg&oh=00_AQXvj0Se03NIWga-b_GnEbcQgKqDEVkqGWwd7UxaBHcHBw&oe=6B28D81E",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1770807270796878",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1770807270796878",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/865442992_1896902871281181_3628750101150579243_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wv73Y0LgYi4Q7kNvwEbShiW&_nc_oc=AdoPCjCgIeint7pMmVtlKP9P5kJdWfZh2pHmT6uJPjv9EMr1IUGA_mt1LpHWFe9Bfpo&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUDABhg_Nm5MV9Km1lSxtc6zPL9NUmQFmRISewdJa9Jvg&oe=6B28C69B",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1660825299111358",
+      "product_name": "an organizing laptop sleeve",
+      "product_key": "unverified:1660825299111358",
+      "category": "other",
+      "advertiser": "Piorama",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1660825299111358",
+      "landing_url": "https://www.piorama.co/products/omni",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQNMByEERAIlaLig3BinaA4ytbV7NS6_Yu1T2zqi6vXmTE9YyQgBKiTWf97hKbbonQMs1lUXIlnrRJJRbHvcd6a6_EepRAohpo0NFnV1TJFM9A.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=ZPez2HtV-24Q7kNvwFaI5wD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0ODY5ODE5Nzg2NDc1NzMsImFzc2V0X2FnZV9kYXlzIjo3MjgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=551e68945367d10f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRDQxN0IxOURENzIzNEQwQkZENkRCMkQ3QkI2NTdCMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dIX2ZEQnhQd1JENURtc0RBR0JYSkE0Vnp2OWRidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqsP-J35mkBRUCKAJDMywXQDKZ2yLQ5WAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7-mCy7IerseFTG6W5NJjWfQ08zHwJo4vr0IUBcuybU0AHepX4UKRkH0xwvn7NBH7h5la1WI2xIH6a5007osRhyGr8jK3FRwEF4qYk5z8OfwbIGyLNt57rL3rAA&oh=00_AQUIF3qmxcvQRAq_Qt1ux2HTc6vtuvd6wQniraxCxfoRBQ&oe=6B28B3D9",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1686190433368672",
+      "product_name": "your vehicle on your desk",
+      "product_key": "unverified:1686190433368672",
+      "category": "vehicle",
+      "advertiser": "wzozz.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1686190433368672",
+      "landing_url": "https://www.wzozz.com/416",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/764807131_1323682976642290_530754808472858202_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LMMysuIctXQQ7kNvwF_vWcv&_nc_oc=AdrVS8Pn310fDs-fwEU2Y41ppqLxh69_DuavaFOsQ_Y5OmO-S5KUI9zQUj-EaC7zqnw&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQVEPAXA9cmvXj4VNL5VNsX2nKiAsmp4krZ8l7rke3Lrtw&oe=6B28B914",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1515125000464724",
+      "product_name": "acrylic paint storage rack",
+      "product_key": "sku:acrylic paint storage rack",
+      "category": "home",
+      "advertiser": "Paintbynumbersart",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1515125000464724",
+      "landing_url": "https://www.paintbynumbersart.com/products/acrylic-paint-storage-rack",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQN9WuwbIRwqifX8nNi_KHjqQEObgxgrIMtoBp8LmiBA-qmqfe1WxWJMfarXHLtNWLGezrSZgiLdLJC2zR-qf-7QWwjRzcbGzMSOqPDNpIhEKg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=kFjrbbeqx6EQ7kNvwGhZyMR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0ODc0MDUzMDY4NTgyMzEsImFzc2V0X2FnZV9kYXlzIjoyOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b31794e9bf29911e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQTZFRjdFNTc5NUU0Mzc1ODM0RkU3NDZDQTAyQjI1Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Q0NjZDRDA1NzQ0NDQ0RkVCMzU1Qjk1NzQ0QzE3NDA2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbuq56PsbKkBRUCKAJDMywXQDiAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9IT-2W4T_2k63zfvtyptV-a_5tJdB3gpIUUW6sXKptq8LL7QjaHT41RYhFuPE4SRv5UKHzT6vK8fBfxYoE3G6HFhVVzXj_dP6b0-3gQYOX81s3Dd8HT2vEzSYU&oh=00_AQUfqybV9BqRXVDLIgRJgzYKuAuv7SqZ5B9UppM5DlPgvQ&oe=6B28AEA7",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "4555142931387064",
+      "product_name": "your vehicle on your desk",
+      "product_key": "unverified:4555142931387064",
+      "category": "vehicle",
+      "advertiser": "wzozz.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4555142931387064",
+      "landing_url": "https://www.wzozz.com/416",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/768949756_905223425474121_4658052250528777090_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=D7nTXs2b3X4Q7kNvwFw9upL&_nc_oc=AdpvWqWWRn1wosBvAr_Vn2c6Olq-Q6J50CgHXksbuQAP7MXZDONLXtedSEaoeFCvHrA&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQWY0lqqgm79WhXTsZIvqlHu5oTmgSI2h_HntoDWwMefyw&oe=6B28BCB2",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1423070106478915",
+      "product_name": "acrylic paint storage rack",
+      "product_key": "sku:acrylic paint storage rack",
+      "category": "home",
+      "advertiser": "Paintbynumbersart",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1423070106478915",
+      "landing_url": "https://www.paintbynumbersart.com/products/acrylic-paint-storage-rack",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNLg8SS6VWZ_BPoeuvoqFS7x_V5jCU4W6-ICUgPKPmA6K23dDNvIi2YGCFecPIEN5SXPoJS4MUvVXtlk1wGTLbWsowATXckPyzBo92p6Zxyfg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=i5_uFWZTcyIQ7kNvwEgXjJx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMTY0MzQ0MTc4MzAzNDUsImFzc2V0X2FnZV9kYXlzIjozNywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f2020de357dd3abe&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xMzc2NzI4MUIyRTk0MDkwQjFGOTgzRkM4NEQ1QjRDNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0VEQkNFMzdDNTRDNDRCQTE5QzREQjdGMEE2NEVENkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSp57OhNn7AxUCKAJDMywXQEBVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U64Xopg2j4APK0yPTFM4pI-qMQwIeTTixwmAvUkt3aE_hwOuAczoO0ThOiSYzMEJTfHBQUw3y_aoo0fes-CJxtpfrwRJJ3aE-HfpWal1K4TW5hFd524pVe1MLP0&oh=00_AQXejbPJF-TokXIxzHWl9VVk16pkRSrvxntUGgOEwaifDw&oe=6B28B541",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1013813851314105",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1013813851314105",
+      "category": "other",
+      "advertiser": "AV",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1013813851314105",
+      "landing_url": "http://www.puhuisoft.com/",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/928668476_2252130085648853_8332109294538168661_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=i5Wz5jQ6MmIQ7kNvwFQdn6V&_nc_oc=AdpbYripnAqRbo_BZXAuIymiLgHHVQ6JBD6J_UZoFmXRce1A-c-sNZk_hnDrOVw3VsU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQU_iISRwDtbZzqet_URs30gZG6qN3gb7fteWhYMyjrtvA&oe=6B28D4B0",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1431371538807205",
+      "product_name": "derby horse desk organizer",
+      "product_key": "sku:derby horse desk organizer",
+      "category": "office",
+      "advertiser": "Maison & Fitch",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1431371538807205",
+      "landing_url": "https://maisonandfitch.com/products/derby-horse-desk-organizer",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/933423747_1914158786686661_1930239382486994518_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6HJ0K5zDErUQ7kNvwFAEM5Z&_nc_oc=Adr2QgKgctKl7SILIfR1Dw655I63wLUuwdx1mVWnlBE2V3gpso96VW8zYF8YBKRyg5M&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQX9tOSDnNZq9dwDYFZ8YOh0Agw8qaBuDDjxx8SAvwDyxQ&oe=6B28B88E",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1710589217408794",
+      "product_name": "derby horse desk organizer",
+      "product_key": "sku:derby horse desk organizer",
+      "category": "office",
+      "advertiser": "Maison & Fitch",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1710589217408794",
+      "landing_url": "https://maisonandfitch.com/products/derby-horse-desk-organizer",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/935044276_2903745846692672_1292340030716176786_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=devgBpj8DaAQ7kNvwHZBsj8&_nc_oc=AdqtfJZF1k4XOXjSTyTJQsMZB7YkogsaTvc0skmVXPAfs8pvubv2_79hTcE6jtDk9Es&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUr8xB_JfAb51b8dmvNXErVnfKJLHMw1nf8syoOjYnLfw&oe=6B28D60D",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "2263077734620969",
+      "product_name": "chicle party design",
+      "product_key": "unverified:2263077734620969",
+      "category": "other",
+      "advertiser": "Chicle Party Design",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2263077734620969",
+      "landing_url": "https://api.whatsapp.com/send?phone=5214493271952",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/928338861_2368504953688623_1540866719070992385_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WXP_UWmJ8S0Q7kNvwH7A5A6&_nc_oc=AdrdydQWAX6wlZC5xGSL70FFeqUeJJZMta5uDGOJTtxevVdMcLU2gz4NWnBU2QC8ZBY&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQVRDV5vCRls0mSyR_DunZEz0V_bqkUolN-VkFga7Ah5Lw&oe=6B28ACCD",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "3053537071678669",
+      "product_name": "xxl mommy got hired by her baby daddy",
+      "product_key": "title:xxl mommy got hired by her baby daddy",
+      "category": "baby",
+      "advertiser": "Popular Short Series",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3053537071678669",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newreading.goodreels",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQPtIbXJ4FdgvsMfoTn0JyEZU1s_w1Fx2By0sXDUk4zLlTU6jgTruIzmHOcdDs-KcnFWnuLfR0p5ypCC7_moMWSVjlFvMDhL09f7d5FyJRz1XQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=_suYiCtryw0Q7kNvwGg3YEL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5MjQ0MjI0MjI1MjU4MDc1LCJhc3NldF9hZ2VfZGF5cyI6MTcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNTg1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c1dba31b153e0227&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NEQ4Qzk5NThBMDA0QkJDQkQ0QTI4QTFCMjlEQTZEQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdCMTlEMTFCMkQ1NTQxOTZBRUZDQkMyMDk0ODQ2QjZBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2qe3K8d3yZxUCKAJDMywXQJjE7peNT98YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxZuBx8tsdiHZnuBvScKdgWzM_WYl7VKaf7uXGREJIq63PPYoFVae21xW6tBQbd_qa2i6gsqv74aeY4hAdr-k6LqS5Se9dNn_IY0FEDegl2veMaqPfkbY4RcfGs&oh=00_AQU-mc9nD8d0SgE3cuAxXJG9-C7FwYDe2nK22XNmD21Aqw&oe=6B28AD95",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1155737790653748",
+      "product_name": "tool box business card holder mini tool chest desk organizer multi purpose storage box for contractors mechani",
+      "product_key": "sku:tool box business card holder mini tool chest desk organizer multi purpose storage box for contractors mechani",
+      "category": "home",
+      "advertiser": "Bisnftwrem.BS02",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1155737790653748",
+      "landing_url": "https://bisnftwrem.com/products/tool-box-business-card-holder-mini-tool-chest-desk-organizer-multi-purpose-storage-box-for-contractors-mechanics-diy-enthusiasts",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPuhSSt9XBatwPuYoirU2su_h7ZcN73eniZQG8oqSOK38k1i6MpdeOmXrlu4GT5DdpziWIvdmWKSnunzMBa8_qesvJmEbQJb5Gl9aHJxL8tQQ.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=c4c0llCHHLgQ7kNvwHEaAL7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MjAzMjQ2Nzk2NjY3NDgsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5bbc3b8c59bbb59f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENzdCNkU3OTNEQkU0RUE1OEZDQkU5ODk4MzM2MjM4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlDN0IyRUZGNEZDMTRFMDNBQkM2MjQwRjZGNTMwMEE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4sPDWiaiOBhUCKAJDMywXQC1mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1cTKzSCERYTgLsHkeILJQmZ6jmww1fVD25n5Ni9_QokbzExbGasWch9tPd3FybcgwX_htMpzGdeaehhCOvQHwnelszviWpCFIO_XvYumi-ODLExUWVtvPrrtFM&oh=00_AQWMcQiKW1TQ7uGTxwPEb_iHj_o9Jx9Jdspk7TMZUwbKQg&oe=6B28C978",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "41030106566602487",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=41030106566602487",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/933524478_1537920724920614_663827866334039036_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GOIUZPYDnpIQ7kNvwHCcZ-9&_nc_oc=AdogaBhnab920OFvJMJMnOpkVYRfs_7iqhZRb86W_wTw5N1dNziO3gFOifW-vDyzQqg&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQWp50crkxsLZy4fntWfeIH-gTOXEZTgoRXhjMX-8sII7w&oe=6B28D5F2",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "991858266904144",
+      "product_name": "score big on your desk",
+      "product_key": "unverified:991858266904144",
+      "category": "office",
+      "advertiser": "My Custom Brickfigures",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=991858266904144",
+      "landing_url": "https://mycustombrickfigures.com/collections/football-fans-gifts",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/922144485_4599230663628691_8343544180485266936_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TdvMMDxX_FgQ7kNvwH_C1p1&_nc_oc=Adrz4WzuuQeu_XAmRy9v30q1TSPf06yxVi_B-8lG75o1rC1pzh6_-RryVyGACmxbUjA&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUou12dXWqH5sNb8ZfUdttDxX4gh6DZtOhvTij3bZ0mdw&oe=6B28D9E6",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "970507459381056",
+      "product_name": "your vehicle on your desk",
+      "product_key": "unverified:970507459381056",
+      "category": "vehicle",
+      "advertiser": "wzozz.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=970507459381056",
+      "landing_url": "https://www.wzozz.com/416",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/768987615_1700174314544039_4560962786793149799_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FkG1Poa3VTcQ7kNvwHmdwlR&_nc_oc=Adr9KtY1cFTnhJCWDbWAc70rKdZ3thNHUh6323jVi5iKj_QJ-SOfcovZ-kxfoyy1Hlc&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQVA6IP4zJ695CfX2CoWyXWaduZ-eV_4I2lUUNj9bw1x5g&oe=6B28BFFF",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "2106357386643612",
+      "product_name": "unidentified product",
+      "product_key": "unverified:2106357386643612",
+      "category": "other",
+      "advertiser": "boillo.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2106357386643612",
+      "landing_url": "https://www.boillo.com/1289",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/774201526_1757016735483548_8476371627734942559_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=99uATd_3Uo8Q7kNvwG6Vw8w&_nc_oc=AdqJnSe1dFWgYSMtleInWu-8xtvlxvbHUwS7QSi9pUygaptvGhy9bpnawP5FB41vYXg&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQUABhGQHXx8WKTTaiihxVRaelIQqfhCuugF0KEilfuDig&oe=6B28AF8D",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1195201953066948",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1195201953066948",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/930415806_4594811930757835_9204316839194136403_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SZN03i616gUQ7kNvwGAOR4T&_nc_oc=Adq53Aqnh-QLnraNRrFs8o6n0uxMFRG3P_cELui031nyMGe6ZKyUriSr3wiZCGkhce4&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQXHr4-Gqj2QU72TKzeEuyJF-MKlYxSp2Ie5Zx_XYTdvvg&oe=6B28CB08",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1499037219965905",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1499037219965905",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/933003932_2018034929154818_8315182191683002139_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=jUnj46VQDr0Q7kNvwHkfBw7&_nc_oc=AdqIu9moktbNeZmUfZhPMjYbUZ5zm_aLpHbx_3LQpS6mOfBynw5O8h-qdMOJJMdBz3Q&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQXyC-j7iA0wYh4yMmWQRmZ-w3JfVR3WHjF1IAJJQ0we2Q&oe=6B28ABCD",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "3089339811400773",
+      "product_name": "acrylic paint storage rack",
+      "product_key": "sku:acrylic paint storage rack",
+      "category": "home",
+      "advertiser": "Paintbynumbersart",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3089339811400773",
+      "landing_url": "https://www.paintbynumbersart.com/products/acrylic-paint-storage-rack",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQP-rZ13UqGe1m_JXk-QvzCIebi-2szNTHlm09PXhmmIljXeCSjITKbU86INobtGhvoraKYbNAAnv0G8iRNgYnqKsW4ZcD7mk-4wmquDC54p-w.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=i69UARTkFCYQ7kNvwFXR_Ej&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTI1MDg0NzI0NjY2MDQsImFzc2V0X2FnZV9kYXlzIjoyMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3737eeb92fc36c60&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81OEMzMkY1RkU4Mjg0NDIyOUY4OTI0Q0IxQzkyMTU5QV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RERDA4Rjc0NzVCRDRGMzRBQzNCNDE0OTA0Qjk0MkJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY8r7k-tSBBhUCKAJDMywXQDd3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U64jIt06rHzzJVuqxErnSf-77qT_-TVLn_P5KxCUx2N9SmbHDv5mUnmTw1UdEnvJf4gqxJe5-GEiQgjCrZflDDTktSL0TSw1-Bq-gPKidvt-VXipMerDqvXeA_Y&oh=00_AQWRwLVoS3kwxqRG9LZn-KQAVJawMrbV2RiYTTTZlfXxiw&oe=6B28C3D7",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "1800778411714031",
+      "product_name": "tool box business card holder mini tool chest desk organizer multi purpose storage box for contractors mechani",
+      "product_key": "sku:tool box business card holder mini tool chest desk organizer multi purpose storage box for contractors mechani",
+      "category": "home",
+      "advertiser": "Perpetualing-c",
+      "source_country": "MX",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1800778411714031",
+      "landing_url": "https://perpetualing.com/products/tool-box-business-card-holder-mini-tool-chest-desk-organizer-multi-purpose-storage-box-for-contractors-mechanics-diy-enthusiasts",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQOtLjuZM2BvblaKIcixg4DrJ3VgYONsXg4l31RfoqZVur8LLEBXpnUXXYyv6Kn8ucLCTbKgSWPcAPYgJOOYdUMxq2k3MtVygd3ensrwJT3wuw.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=94p31n4LyLgQ7kNvwEgbFUm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODI4MzEyODk3OTQwOTgsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=dfbf13a083615436&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MjY3RURDMjEwNzc0MjhEQjIyRjUyOTg1QUU1RUQxMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc2OUY1QTBDMTc5NTQ1QzJBQzU0Q0RDMzY4RDU3MUE2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk-Ouq_NeFBxUCKAJDMywXQDJEGJN0vGoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9RN9Yx5mEQi3wNNx0wlca78kQ5GRBxITGuK2hoCXGBFTq9A-0oJWkekwwxhYg5qDotFe0ukpwTCe-jGVAcVz8LM6qo25_UnHEjKzbaHGmmx7eNc-m5RFQnZkSk&oh=00_AQXKm3Ulrb7bUIoP90XWrgnmLk2bhyNfux-jjX_NfB-gnw&oe=6B28DB08",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "MX"
+      ]
+    },
+    {
+      "ad_id": "951253054241328",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=951253054241328",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&cid=21",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/370010502_1511543489660957_3973499175446705416_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=a_ob8VAH3YsQ7kNvwEgP46K&_nc_oc=AdplU-jOQQK6s_Ys0KdxewVYe1Q9RMk9v4LposibjwXF4qwuSLBr5NqyTq9vWV8IGUo&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQXAR_QQHd4Qh4mf87pi4xr0Ti1Bp1dcYGTYrA2JTn64pg&oe=6B28C564",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1844928726659635",
+      "product_name": "unlock unbeatable home deals",
+      "product_key": "unverified:1844928726659635",
+      "category": "other",
+      "advertiser": "SHEIN HOME",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1844928726659635",
+      "landing_url": "https://m.shein.com/us/ark/default?scene=1&test=5051&ad_type=DPA&url_from=adhub2080539897420435456&pf=Facebook&placement={{placement}}&site_source_name={{site_source_name}}",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/932136209_1695837268737872_3394970308939632790_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vfeQdcTaSIcQ7kNvwFbO1xv&_nc_oc=Adqeuh0NMdBnEWWNBBVilTgViEnXdw4G6gwYAHmB_3b42s458ZFKFbwsIPtPjCLvZB0&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQWnNZsEyz38zXmSrUIzhtgff69w99zy1StZyuoQ5_AFPA&oe=6B28AC24",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2261126467783152",
+      "product_name": "china ningbo international stationery fair 2026",
+      "product_key": "title:china ningbo international stationery fair 2026",
+      "category": "office",
+      "advertiser": "China Ningbo International Stationery Fair 2027",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2261126467783152",
+      "landing_url": "http://fb.com/187132954475426",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/774151787_1065762676386667_2011691853976721030_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NvKpyW9BJvUQ7kNvwHrgjts&_nc_oc=AdpIF4g1Hdapj7knI0wcFXuxB8Rmnq6JteUlcq-pvPR6WsanAfnBnWFHdTPuQlMAiVY&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQWUm3ULctaWg4q3AMKQxjESw3Fg0hCPjgD-tuUJ5697hQ&oe=6B28CABF",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1281369843860566",
+      "product_name": "personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "product_key": "title:personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "category": "office",
+      "advertiser": "Callie Gifts",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1281369843860566",
+      "landing_url": "https://www.callie.com/personalized-bright-paisley-floral-doodle-letter-name-magnetic-bookmark-clip-school-office-stationary-supplies-birthday-reading-gift-for-bookworms?utm_source=facebook&utm_medium=cpm&utm_campaign=CAPS241489&utm_term=10498&utm_content=21054&aid=%7B%7Bad.id%7D%7D&asid=%7B%7Badset.id%7D%7D&cid=%7B%7Bcampaign.id%7D%7D",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNSBm3R6YrKms5DwqtCh_ft9F7BlhDC4BkmTuE5zEiMz3qzMcdLTQAJf94bp2LpO_szteFzXie99TchnbJSpysC2jmB6mg1QKusulHAD0aPeg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=MvH49jmFzrQQ7kNvwF86fm3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDg5OTk3NDQwNjc4MzEsImFzc2V0X2FnZV9kYXlzIjo1MDksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cac8a433e80678bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjQzODU5QzVGNDRENDRFRjBDOUZENEZDMzQ2REQ5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDkzRTIyRThCNjQyNjYwNkQ3RTNDRTdEQUU2Q0E1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu4-qR6YPdAxUCKAJDMywXQDDVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3jHNVhrMPrPssoGWbxHOt8DgEjqEDZxqdr1ndcwbTYm6bEzcChxoodxtED9d_yTErCySZM25Vcf8qVUNwOiE_2aXoY47sDtXyehdKXMibd9OoZq1fukLU1mq1A&oh=00_AQVZGOxCJ0t0fxRVqi1Is9ja2Bvyo_f_VfDa2Qh9OZNmnQ&oe=6B28AF41",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1347120526846935",
+      "product_name": "personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "product_key": "title:personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "category": "office",
+      "advertiser": "Callie Gifts",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1347120526846935",
+      "landing_url": "https://www.callie.com/personalized-bright-paisley-floral-doodle-letter-name-magnetic-bookmark-clip-school-office-stationary-supplies-birthday-reading-gift-for-bookworms?utm_source=facebook&utm_medium=cpm&utm_campaign=CAPS241489&utm_term=10498&utm_content=21054&aid=%7B%7Bad.id%7D%7D&asid=%7B%7Badset.id%7D%7D&cid=%7B%7Bcampaign.id%7D%7D",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNSBm3R6YrKms5DwqtCh_ft9F7BlhDC4BkmTuE5zEiMz3qzMcdLTQAJf94bp2LpO_szteFzXie99TchnbJSpysC2jmB6mg1QKusulHAD0aPeg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=MvH49jmFzrQQ7kNvwF86fm3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDg5OTk3NDQwNjc4MzEsImFzc2V0X2FnZV9kYXlzIjo1MDksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cac8a433e80678bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjQzODU5QzVGNDRENDRFRjBDOUZENEZDMzQ2REQ5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDkzRTIyRThCNjQyNjYwNkQ3RTNDRTdEQUU2Q0E1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu4-qR6YPdAxUCKAJDMywXQDDVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzNmoM6P8nIXBwYEFz7Lok8vgNHRK2FOsJjlHSzRZzol_wvf9Tyzx5fLmpmHeF8OmRjkWtT9E377hYpQ-p6Kb-Susizz_C8pbMm6pqVEx6zrGTJGy_XjSJiixI8&oh=00_AQVp8Tni2cvGMQitc3GNe1YXZ9px7X9M2HOqm-hN8yrHoA&oe=6B28AF41",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1569810308130121",
+      "product_name": "personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "product_key": "title:personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "category": "office",
+      "advertiser": "Callie Gifts",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1569810308130121",
+      "landing_url": "https://www.callie.com/personalized-bright-paisley-floral-doodle-letter-name-magnetic-bookmark-clip-school-office-stationary-supplies-birthday-reading-gift-for-bookworms?utm_source=facebook&utm_medium=cpm&utm_campaign=CAPS241489&utm_term=10498&utm_content=21054&aid=%7B%7Bad.id%7D%7D&asid=%7B%7Badset.id%7D%7D&cid=%7B%7Bcampaign.id%7D%7D",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNSBm3R6YrKms5DwqtCh_ft9F7BlhDC4BkmTuE5zEiMz3qzMcdLTQAJf94bp2LpO_szteFzXie99TchnbJSpysC2jmB6mg1QKusulHAD0aPeg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=MvH49jmFzrQQ7kNvwF86fm3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDg5OTk3NDQwNjc4MzEsImFzc2V0X2FnZV9kYXlzIjo1MDksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cac8a433e80678bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjQzODU5QzVGNDRENDRFRjBDOUZENEZDMzQ2REQ5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDkzRTIyRThCNjQyNjYwNkQ3RTNDRTdEQUU2Q0E1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu4-qR6YPdAxUCKAJDMywXQDDVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7nEV6PEJv6FavM5LVR1NLkCekQBV508dzwsvb1s-229TPt2Va27rTU9KbkGa80UbY5HUfcgOi0BhLo388mwk11mkbZt_xEnu17yPRbT693wWbJhw-zNXzLPUaA&oh=00_AQVyJi0MzqKH7XO2zCjq7e_hasbtVtybapn4hClujEgNjQ&oe=6B28AF41",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "775073432330159",
+      "product_name": "personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "product_key": "title:personalized bright paisley floral doodle letter name magnetic bookmark clips school office stationary supplie",
+      "category": "office",
+      "advertiser": "Callie Gifts",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=775073432330159",
+      "landing_url": "https://www.callie.com/personalized-bright-paisley-floral-doodle-letter-name-magnetic-bookmark-clip-school-office-stationary-supplies-birthday-reading-gift-for-bookworms?utm_source=facebook&utm_medium=cpm&utm_campaign=CAPS241489&utm_term=10498&utm_content=21054&aid=%7B%7Bad.id%7D%7D&asid=%7B%7Badset.id%7D%7D&cid=%7B%7Bcampaign.id%7D%7D",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNSBm3R6YrKms5DwqtCh_ft9F7BlhDC4BkmTuE5zEiMz3qzMcdLTQAJf94bp2LpO_szteFzXie99TchnbJSpysC2jmB6mg1QKusulHAD0aPeg.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=MvH49jmFzrQQ7kNvwF86fm3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwNDg5OTk3NDQwNjc4MzEsImFzc2V0X2FnZV9kYXlzIjo1MDksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cac8a433e80678bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NjQzODU5QzVGNDRENDRFRjBDOUZENEZDMzQ2REQ5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IzNDkzRTIyRThCNjQyNjYwNkQ3RTNDRTdEQUU2Q0E1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu4-qR6YPdAxUCKAJDMywXQDDVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2MuxJ79FlFgDNhmYmmC4CtDYq3WlYVA0QiVXwlq7JIC312ueqphv_hHDEbACkY7z2tP524KBVPt9Pvk4UWht5mMgCotlStr9oQEJ4CvOr6YrEvZ9erZBa39twI&oh=00_AQUHDnLknkaKlY__0OfI5v66uLwhtQJirQIUAQnArFrSwA&oe=6B28AF41",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1140016765042629",
+      "product_name": "aliexpress",
+      "product_key": "unverified:1140016765042629",
+      "category": "other",
+      "advertiser": "AliExpress",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1140016765042629",
+      "landing_url": "http://www.aliexpress.com/",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/850370169_3260580577665392_60208309602844838_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OKz7--QFrj8Q7kNvwGDMrsm&_nc_oc=AdrJdc7YJH0MZJ8wD7BX3Zj1ztw9tE4I-yQ8j8JBOXtyqcWXfyAVhN_uy4HZXEmQ0Eg&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQUAZU7_t6OhNOnGWpl0gAy4FfeNoLNPHncdVbi8nq8k8w&oe=6B28C1A8",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1596497338947610",
+      "product_name": "one brand more printing choices",
+      "product_key": "unverified:1596497338947610",
+      "category": "other",
+      "advertiser": "ACO Office Supplies",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1596497338947610",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/896599320_4691018251178550_2897716204104951642_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=zbs8ugQYLQwQ7kNvwEGJbHS&_nc_oc=AdrDWWEcxomGPcvSxUyM3Tc2rxOC8jPgbrNyZXLTiknBs9mtyrzDcWwvL7bV6XwMcXU&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQX9yB1X3q6Qaaf0STXjabWteVhZR321TJvMxScAM6r12g&oe=6B28BD41",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1307321324760652",
+      "product_name": "10 days to go",
+      "product_key": "unverified:1307321324760652",
+      "category": "other",
+      "advertiser": "Canton Fair",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1307321324760652",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNF4nj2yDq-W8bh6SaozDWCMmAc17FxbMxm_bBN2AaaUJNavxiPTAM-S-hmOg7GWqOKXme_Ys8u7a0uAafDQs03LaxcsFOQrNOFS2wxTOtRZw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=tRT7Bc-nOBoQ7kNvwEj_cvf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoyODc4MTY2NzI1ODEzNzE3MCwiYXNzZXRfYWdlX2RheXMiOjczLCJ2aV91c2VjYXNlX2lkIjoxMjM3MywiZHVyYXRpb25fcyI6NTY0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2604952b8a5d2746&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84RDk1NUJFMEVCNjI0MzlDQUFCQzY2MDZDMzIwMUNDMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzcxNDhEN0U5NTc5MzQwRTFCNzkzREM4QkMxNTg1M0Y0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak6bfPw7GgZhUCKAJDMywXQIGgUeuFHrgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1p2QywP3PxyHb17lFpQAYim6d97Mlo7tpC2iG0FHEejt1rSlVL_sCRyWODAZZfAxyLA-WRi3FTHtsWUNbu03hoO4TW_iQ3u9thCib3flu7Rn-1owCktWE_03Fw&oh=00_AQVV2FKWEekVQkpx2zgiyZvll0xSct8WJ4fAqp9vdMo3aA&oe=6B28D664",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1470924867930181",
+      "product_name": "unlock new user exclusives on shopee enjoy up to 99 off and free shipping on your first purchase",
+      "product_key": "unverified:1470924867930181",
+      "category": "other",
+      "advertiser": "Shopee",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1470924867930181",
+      "landing_url": "http://shopee.ph/",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/935660217_1901279111325135_5747165853265297788_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Yx_OTgFDHBYQ7kNvwHAFrqh&_nc_oc=Ado25JaFf3Q_tTvFcVAAnvbRSuH84RNDDP4GI8vniTJJkGYLpkOYLxYS3TKgvT67GZw&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQUhkXPcFXe18GcwSM2yyPLjIYLcKjBd-zTYrAqP9XGqlw&oe=6B28C5AA",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2130840421133298",
+      "product_name": "mission start",
+      "product_key": "unverified:2130840421133298",
+      "category": "other",
+      "advertiser": "Police Chief",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2130840421133298",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.slg.policewar",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOfFDq-Ge4YKnhJHCVS4E1shJ3BVO_enK_BZ7Lh_ocePtgcTUlWs-dKxyB0hIvVGiVm3OFikBEXMOoHQvtMv6WxcQsdXDIj-A5Mzm--PIyMpg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=fbkpytNL3sQQ7kNvwG-S7js&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4OTI2NjgzMjg3NzUwNjIsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4d66effdfa1fd38d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NzFGNjJBRDQxMUE0NEJFQUUzMTkzQzJDQTA4MzJGNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg4NUFEMDk5OEZCQzQxRDZBREExMEEwMDlGMTFEREIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasttD25dfcBhUCKAJDMywXQEQMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0zzg3ny2B7k5EpnWu7uLKaiuxrL_m0-k0de8M7feEjfVhmrBU3G-vxFS2A2sKAR5piRzh_gVw48lfggZYjb1R4bccZT5xyhbl7_yELjdLLI3VLErwBGhxQrhms&oh=00_AQX77IXtUzcJt8FGGYbLJL6DfQp-uooSIW5pUHSDFVLZDQ&oe=6B28BD0B",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1053940397051328",
+      "product_name": "get aco product catalog",
+      "product_key": "unverified:1053940397051328",
+      "category": "other",
+      "advertiser": "ACO Office Supplies",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1053940397051328",
+      "landing_url": "http://fb.me/",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/748396659_2049032989340487_1135920777008389091_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=m3GWE-igXgoQ7kNvwF-JMB8&_nc_oc=Adpp0lw30_fE5A40LLurmHwyo4qyAfY5NCCU8f5Gh5E-PtCILs5VEdoGY9bIlLughco&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQUP7NNMmo71ZBLkgyZsEjW-6SBLUsZ0nhzeQe6B7oZTaA&oe=6B28BD90",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1547425213315791",
+      "product_name": "groundingwell bedsheet",
+      "product_key": "unverified:1547425213315791",
+      "category": "other",
+      "advertiser": "Charlotte Miller",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1547425213315791",
+      "landing_url": "https://www.groundingwell.com/products/groundingwell-bedsheet",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/768860390_1691946971859137_2304181129701811299_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=J_krjc1anCAQ7kNvwFRjLRM&_nc_oc=AdqV04QgRvCG0lVdoiyBWJaAiLW2AVebZbtaM5z5trkq9yqZWz0iZAIwxA09l2ZBsHY&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQVHp3XZyFbe5tIs7v9obYc9B2ll-3XHlz3nI6SQVWMqQA&oe=6B28B8AC",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1886774132336374",
+      "product_name": "all in one place all by aco",
+      "product_key": "unverified:1886774132336374",
+      "category": "other",
+      "advertiser": "ACO Office Supplies",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1886774132336374",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/901025526_967950402664203_8966602438224523404_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xJPlHbCZKUQQ7kNvwG0aVAa&_nc_oc=AdrNU4d3pDAk8eRs07zAR3K4kMxHxD1tqV5sCQC_8p6wo-_z79N5T-Swt_jIPJRxfsY&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQWab4tFidZNQ64QM55T2QL9MQeQUoA0fLtnD8wVobpFBg&oe=6B28C809",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1040923768293601",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1040923768293601",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&biz=aiWholeSite&field=P4P_BRAND_AD",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/929604483_1579613893972745_8909521207567094046_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=i85Zve36JCkQ7kNvwHLVWYk&_nc_oc=Adrvys6BzA9zq-bPm9AmFY9FDzNWPPmfgW2Ol11KTbVxu_7AgT5zdDuXaPXaAqf_msE&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQUeFpb5YqNqdn9VjxaZB2nlBGYLMzFVUH5UMT1pGjubVA&oe=6B28D8B0",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1940281613360024",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1940281613360024",
+      "category": "other",
+      "advertiser": "ASTA Office Consumables Manufacturer",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1940281613360024",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m412/AQO_-Sh-GJzHfMaU_bofkwqnwEpwuFKRbj3unvxFIsNqlTJ2VzOmfwsxIFCrEGnXQ7v0kfQ3rDXFWNNgO70Dn4o.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=lpCnyBwz1WgQ7kNvwEgcKHB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTA4MC5hc2ljX2hxMl9oZF9wcm9ncmVzc2l2ZSIsInhwdl9hc3NldF9pZCI6NzQ0MjEzNzMyMDEyNDYyLCJhc3NldF9hZ2VfZGF5cyI6MzkxLCJ2aV91c2VjYXNlX2lkIjoxMDY4MCwiZHVyYXRpb25fcyI6NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8BqgYq6i90KcrDGalNfSjwLR822KuKZSPyJJfVa2PMIshILg3TFTPnuSyn2OKhGDbpKmDNrmOa3gf2cFb91BnZt0V0igOWhSNXbIBzNqh9qQveAsEcrqULnMho&oh=00_AQWX4g605HJAtu7hfTPLge4rwiPURxB7r1ywMa1fJP2b-Q&oe=6B28BA6F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1819290562693521",
+      "product_name": "mission start",
+      "product_key": "unverified:1819290562693521",
+      "category": "other",
+      "advertiser": "Police Chief",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1819290562693521",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.slg.policewar",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPuQyvwq5p3_0CF6dkmgenm9gBia1w3ec8Sx6yVxKEfdzyTDzmcOPl-M-CRNqNFsawAisgzsnAIIr1pgSfoRfP67n8VEJk1XieU8CgH8Qt0TQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=YJ6yIDUCE18Q7kNvwGeSh5Q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMTU0NjE1MjEzMzk4ODcsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjYzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2c3d54860b730de6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FODE5NTg0MENFQkE0RjJBQTQyNDExOUJGODk3MTFBMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUwRUFDQ0MzQ0UyRDQxMTZBNTMxMDcyMDg4NDNGNDJGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe1-v7s6D7AxUCKAJDMywXQE-VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U80c6SteW5-98bGT0hlZJ6HFRyU0sUv1IVJnY4zADciI6F5rqxtnuXfrMsAIAE5UnWOtch6GwwgDipLJedFiOa-S8kOdeBfeSEFvaCUmG7JEd3oPo5wMitv8S7E&oh=00_AQVJDFIn-T_hIGGdiy9886EShFcZaiThalXigJVOKQKRMg&oe=6B28C21A",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "4164683803662979",
+      "product_name": "hd streaming platform",
+      "product_key": "unverified:4164683803662979",
+      "category": "other",
+      "advertiser": "DramaBox-new drama&movies26",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4164683803662979",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.storymatrix.drama",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO6mwxmcZoPfAB_AaLYWAYfgC-ZRL8OkPHdgGOS_NAvro8b3j0WjlP9B4sp2kNnWwYIk7NQlLSwbtlKSKMaeQpbY_bMaWHUeb5uY51rJklxDQ.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=jHrG6KD2ZGsQ7kNvwHko1wX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM3NTk2MDE1Mjc1NDkzMTEsImFzc2V0X2FnZV9kYXlzIjoyOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2NTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2197957d36fcd0b3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84MkVFQzUxRjUwMDQ0M0UxOEY0OTVDQ0ZBNUI2ODgyNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MwNjIzNDIzRjhEMjQzMkVBRUFCQTRBRkFBRURFMkMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-td-YztWtDRUCKAJDMywXQJnjmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9-qwAWHlTIsT3IhRmN3DZJFnTaxCdQzgZ2__VhZegqzr2a4OhpVbfwSgK-rPN1i2Q2kdfjaceQjed5H0RiNMLUzkHxQbFSLJDCMF7bDqwJo-MzKfcQ1Z2Vc9tE&oh=00_AQXJkbS07akjnf5YMIJ1DmSGBhkRT4ONQakVfjyC8mC8Iw&oe=6B28B610",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1338873401188006",
+      "product_name": "aco office supplies",
+      "product_key": "unverified:1338873401188006",
+      "category": "office",
+      "advertiser": "ACO Office Supplies",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1338873401188006",
+      "landing_url": "http://fb.me/",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/647169678_2062205494627108_2055746915299667297_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=hCTJBhNxaHsQ7kNvwENKxVS&_nc_oc=Adpdvmc0WuJjIab7nE-MatIWhqLpWROkDgq9CbSagsQ7p3sEI41hlo3TnJGJzDYDTGM&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQXSxl0yDg65t2PI5RpLjajMXek3cLcvGQroOu1fbbILUA&oe=6B28B0F5",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2960136037718447",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2960136037718447",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/907564848_4682886341958653_1459923868559778480_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=lj_Syo3h_RYQ7kNvwHrY1YP&_nc_oc=Adol6T2uznOzwVHA4R2Pjfi6LmPAjzvSZmXTaopltsQKKuRrTWAj7EvKmH4v-RR6XgM&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQXBcySjJkr--j11fzVnpjJZ_RYyrptm0XtD17qzPlTWqw&oe=6B28C9BB",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "3143653139359709",
+      "product_name": "contact us",
+      "product_key": "unverified:3143653139359709",
+      "category": "other",
+      "advertiser": "Shandong Ruanjie Hygiene Products Co., Ltd.",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3143653139359709",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMwnclStH7nQr_yAJy-7k9D7sN5Wkq13TD7bz-yqlSyxaUE_B3b4jVv_51h7GQHZD5d7P5eew0lldb5Wq1VgLlHg8fmZGtrnH6on4BYBLpcCA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=OFtVlEJRy7MQ7kNvwESRDog&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTE0MzkxOTU4ODI2NjQsImFzc2V0X2FnZV9kYXlzIjo1NSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96fdddfa8bfd98d7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MTU1MDk3MEJEMkI0QTVBOEQ2MUREODQ5NDU0Mjk5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk0QzlFN0EyNDFGNjQ3MDRCODE0OTY3NjgxNzQ0OTg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQksD5-PfJBhUCKAJDMywXQDxVP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwHiJrLr-mmHKiE1cDsDVGbQnCsYyYSDHfC6MHoehAnYcU9l4apIMX2L1X3f8rbgNEXZMuTNPW7AseI-G_OdkCg_dez0JbYoPlOhUZE5q93PDt5S_MHm0OCUjuE&oh=00_AQVVHDT7_C5g-a2hs5ZDWyKkBcLi2yicrww5hUg-XfVSlg&oe=6B28D805",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2681663032292077",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2681663032292077",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/865652340_1841220803684626_8845035281262896107_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=eiJ8conBTFMQ7kNvwGLXUxI&_nc_oc=AdpUZaxdayUMtYbP6w59D4kf_ok_bDQw1Qg3rloE9ztMWL-jA2RYKQAxSuQDy_eTIGg&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQWPJUEJL6K6RnnZROe6QAlX1hMXncLfPUTHd345lyOKnQ&oe=6B28AF4A",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1115071801519491",
+      "product_name": "download for free",
+      "product_key": "unverified:1115071801519491",
+      "category": "other",
+      "advertiser": "Mitch Emma Etzrodt",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1115071801519491",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.dramago.bitedrama.app",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO15yS8kGrTEQ50BK_BNLr8YBVBYmNCo5jxUJLUvZ8iPEGaazhO8_4DtEtm3VzGRSX5i3kw8t0srrvs2GaDq2D_L9P-3SZSTF3AWVmrK1w5dA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=AqhFNFEQvkcQ7kNvwGQYeo8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4OTA1NzU0NzIxMjg0NjcsImFzc2V0X2FnZV9kYXlzIjozMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjkzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1dc69f765706a337&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FMDMxQTRGRThGQ0U0MTE5ODRCNzE5MEEyQzYwODJGQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGMzFENTZDRTA1QzQzNUI5OTlFNTA0RTI3RDc4OTQzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACamx__2_N3bBhUCKAJDMywXQI0mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1Y69gXdwUdFUjKVPopavGK5zSaJF_LfPsVvov0Ibl3iwVAW0wJu6mFf4fYWeaVAUpgYcLC3bTCE6LdV1bEHxUdBBo7TDOhrP0I3es_O8kUYd_vRy3375BY5aDo&oh=00_AQXXO8pcdUFKXtf5iyMU1YRfQ6_68SRdYkQXOZX1ehlfYw&oe=6B28CD5F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2178709183005915",
+      "product_name": "crafted from ethiopia s finest black seeds",
+      "product_key": "title:crafted from ethiopia s finest black seeds",
+      "category": "toys",
+      "advertiser": "Purely-Nutrient",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2178709183005915",
+      "landing_url": "https://purelynutrient.com/pages/ethiopian-black-seed-oil",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQMElA_t5UaiEUCoZdwQXMxDsdDfu7ViiuKL5l8F6e-j_OXoQuLQbLwtck7z78AbLFQLZHhopyKSE8WAhMpmRIttdRlQLIqxX1--380DSvqgHA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=UQDsEj9dfkgQ7kNvwFHB_hF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MjYwMDk1NTg4ODA1ODAsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzQ0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3289b2eab2aa4896&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNjQ4QzI0N0E5MDE0RjAwOTRCMUI2Q0E4N0ZBQzY2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJCOEU5NkIzODQ2NDRDRkM5QzY2MEQ3OTFDQjZERUVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaIxZaq_fKQBhUCKAJDMywXQHWGp--dsi0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5Dt16-s6SBLgeWbLFc4jV9NCjnJFyFhRgvB3zekX5ydh3DJqXhyf0A-khBAyBxT-vvQx9Z61ZzzKuyNa-R-nY588tBMsSNouzQ1TDBurBjnkAXPVwcNY3z1EH4&oh=00_AQUXZG8teFLAH0ncsxx_SXsLptxRRLIppwcebvvoxWGLvg&oe=6B28DDB2",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1002860486180615",
+      "product_name": "one-stop chair parts supplier b2b only",
+      "product_key": "title:one-stop chair parts supplier b2b only",
+      "category": "beauty",
+      "advertiser": "Boyer Alves Yfn",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1002860486180615",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/848119348_1103332909164225_2961639237766228502_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=tUmayJCyzjkQ7kNvwEtIcCM&_nc_oc=AdqcP_4-TT0qFnJXv4mQN0OlLqGZN9YLqA6sdCAt9WuTDfJhnc_7k6jqcs-Api6YA38&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQV5QVW2Jqadt1jaIXTlxZW-879k7PjdZcXf5Fv70j4euA&oe=6B28ADBB",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "1164720762870026",
+      "product_name": "source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source school office supplies on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "office",
+      "advertiser": "Alibaba.com",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1164720762870026",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/905846550_1176607275327926_6357343411185812675_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sg9ah_swThYQ7kNvwFTFzmd&_nc_oc=Ado1qkXpDwqNxG94AECmVZBYpDoqY35RycQLsvKqG89nbJz4-Rb7Y3t3uUFVtPPYq_s&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_ss=7d389&oh=00_AQXvsN_W2oC_-VX1QOj-v-lAMHXVihxAJQlMsLJHNPPydQ&oe=6B28BFCE",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "29749451157996165",
+      "product_name": "medical supply delivery in your own car a ranked readiness checklist 986024 webm",
+      "product_key": "sku:medical supply delivery your own car ranked readiness checklist 986024 webm",
+      "category": "vehicle",
+      "advertiser": "The Consumer Knowledge",
+      "source_country": "SA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29749451157996165",
+      "landing_url": "https://resultsfordeals.com/p/medical-supply-delivery-in-your-own-car-a-ranked-readiness-checklist-986024.webm?arb_ad_id=3814945&utm_source=fb&section_id={{adset.id}}&ad_name={{ad.name}}&utm_campaign=arb-1435937&arb_direct=on&section_name={{adset.name}}&campaign_name={{campaign.name}}&placement={{placement}}&arb_campaign_id=1435937&network=facebook&campaign_id={{campaign.id}}&ad_id={{ad.id}}&short_name=fbk&site_source_name={{site_source_name}}",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNRbAgqXyCiGFK0HQk32d_EArQirR5QSvjRnQuzx07q66wP0rAdg3NHiimoDJB5uoWqeaG1UMO4zrebZdvQe_WExkSW6rbc2dPF6X3eT0VtWA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=m22DQVN7-ewQ7kNvwEnZjqZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzA3MjUzNjE5Mjc5MTUsImFzc2V0X2FnZV9kYXlzIjozMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a10f67c6e69f68a3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTNCQUQxRTQ4RjA0QUJFOEJFNzJFMDVCNUI4MjY0Ml9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RGRjc4RUYyQUVCOTQ0RTM5RDY5RjVCNTc4NURDOUQzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWm5TsveecBRUCKAJDMywXQCAhysCDEm8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mOB8FG5iEcYpP6DWVcpIGw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U83O4VhIi29saT0e75jzl2UJmXhrtULeW64jKGeU_xFln17pQzJ_z_NcoKJ34wfD0knWudz1G3aYq2wb08d7EhGl0wnAUBPfsqOljj6ubaYJNg0un4iBoHCtJi8&oh=00_AQUIqVdmQESfg26TOBnlblZxKoxIx6zO8HcOT8Zz08mLpg&oe=6B28BBD3",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "SA"
+      ]
+    },
+    {
+      "ad_id": "2104442396884951",
+      "product_name": "paint plant grow with kiddiejoe",
+      "product_key": "title:paint plant grow with kiddiejoe",
+      "category": "garden",
+      "advertiser": "FarmJoe Grow Kits",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2104442396884951",
+      "landing_url": "https://shopee.ph/Bulk-Order-Special-Prices-Customizable-Labels-FarmJoe-Kiddie-Joe-i.77690322.43386584216?extraParams=%7B%22display_model_id%22%3A288074072134%2C%22model_selection_logic%22%3A3%7D&image_ids=ph-11134207-820l9-mv6z5dq272125a",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMk67IV1uk0VVI5PMI7_7lLdDsWGfSoOF33Rfz7Hk_NkOIoffG5nHZt8eCEwDN4vSjDPGSZYHzT-UgJR1mANA4O8ieDC7tEC9OD2J1FRa7rAQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=rvSyMOcyOFwQ7kNvwEcowcy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MjYyNTU3NTk0NDcwNTEsImFzc2V0X2FnZV9kYXlzIjo3OCwidmlfdXNlY2FzZV9pZCI6MTIzNzMsImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ce0cf1850c95ecf2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83Q0YwQ0FGMTIwOTU0QkI4QkVDNkNFRTYzMDc3NDk2NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdBRjg5M0M5MEE2QzRGOTA5RDhCOTdGM0YxMDY5NjcyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW0LS-gcuIBRUCKAJDMywXQEJMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6zAuIqhrSjDeS_yzFn7tYM8Tqj_M0l6DauLAXn6yIxP4wBZeU3xuL56g33CAJU6-8iAQ1tFezewb9kcnTQIayRwh_qkX_VSt8WcMSkTpUiiveCH5rvGRRUVxyA&oh=00_AQUhamTYFy9NQGrpd-oor3QHnbtm77cCihv0-dtI6vucZA&oe=6B28C488",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1662272872012826",
+      "product_name": "the story archive",
+      "product_key": "unverified:1662272872012826",
+      "category": "other",
+      "advertiser": "The Story Archive",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1662272872012826",
+      "landing_url": "https://facebook.com/61591899837381",
+      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.35426-6/927966185_3078958929120289_4309300646758200215_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=4Rokm8bEn4oQ7kNvwE6-Qkw&_nc_oc=AdqhQuQYhPh1MBDUcFMbRB_q80ZG91WfxWTT9SVtcEhYI9umwnqiR7U4FAetWG349Hc&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_ss=7d389&oh=00_AQWopob9-S-e3NbYVWtyX7bpF0xVXRB-mw4fV3etxNIB-A&oe=6B28C58B",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "30204740809128658",
+      "product_name": "easy plans for everyone",
+      "product_key": "unverified:30204740809128658",
+      "category": "other",
+      "advertiser": "Vision Marketing",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=30204740809128658",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.timberly.wood.plans",
+      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/906970048_1398173032396350_8534745177775993021_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DAfSA_HKTFMQ7kNvwF6E8xE&_nc_oc=AdoAgOtKFs0LmjECseIDDtqFG_iXAkBNkc67BRTHEHMGaY1FAnKxTjUR2rarGkbA2nE&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_ss=7d389&oh=00_AQWXa-1GSxg2Mt8f1LQgBQn0WojF4xzAW26g7g1n7ItWKw&oe=6B28B129",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1669068471683033",
+      "product_name": "portable high pressure water sprayer 3 3",
+      "product_key": "unverified:1669068471683033",
+      "category": "other",
+      "advertiser": "Slimdescent-U",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1669068471683033",
+      "landing_url": "https://www.slimdescent.com/products/portable-high-pressure-water-sprayer-3-3",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNcTSw54hvD_7UXFVXMUtK4oCN-MZzWadtJ4IrtAvZ1k8IWm61DnGQRHHzdmPKJ4t7SFm2Q27q2udRvhjDsTY78wyV00-je2DF5-XzHu3Xlsg.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=-RSr4yRHRzIQ7kNvwHx15H0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNDQzMzA5MTE3ODE2NzEsImFzc2V0X2FnZV9kYXlzIjoxMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f24375a21153deb6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85QzQwREMyRkJGNjk0N0U1OTE0MzdCRUZEOTNFMTI5QV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhFQ0YyQTZDMjA2NDRBMEVCMzRDMjk2RTJGQjZEN0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbOzITY6bCIBBUCKAJDMywXQEa7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6HzTGl8JfLAttdqL7KD-aEW7Rk6M1tsD6UxKGIE27yCfU15cDke2TWcfsFHI8EUDNkOL3weTZ5W_frs_pWljhXcoYSCqnWWE1fkTTtfdqthyaueE-rQmh-szyw&oh=00_AQWfT6S8bQejcw4le1dy6DAR5FA5hrhRVF9pNLnozPnapA&oe=6B28D818",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2376254296521375",
+      "product_name": "weed puller tool",
+      "product_key": "unverified:2376254296521375",
+      "category": "garden",
+      "advertiser": "Copicemicros_HH",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2376254296521375",
+      "landing_url": "https://www.novthra.com/pages/news-weed-puller-tool",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8VmoPvqQ_3dOee4_B79FowYcHXRXSrvG5hXSi1FXWvd4Nd0eHjeCQQ_mF7W6oBXGsnYkIgolY-YxktMkmEJs63r_P_COa83WbyqHpfD5EUQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=wsmhDuHUkhUQ7kNvwETR7aa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MzMxMTgwNDgzMzk4MDgsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=221b7b8b26fa1b41&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NDQ4MDgyMDcyQzI0MTNCOTJENjdCRkVGMEZGQTFGN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk3QkVFMjBGM0I0QjQ3RkU4RDc2MDQxNzIwMkI1MTA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAnYDa35CUBhUCKAJDMywXQEI3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2V9oppTAQzdxjIrovaBOd4zLPt26XQ1pnJRpSQKH732-kUoBZRatpKBoUMB2wRqhF2feF_BBbNH6Snq10ckQjOtUIJrnz6g8Pf8DDdBxNBeWq5jliQ_si4RLts&oh=00_AQWhqazhje5KRMzY2Qpo_j5g7avEm3X9I10v1gthcnzlBw&oe=6B28DB25",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1184042394142742",
+      "product_name": "battery powered hand fan with turbo function perfect for clearing leaves removing snow and taking with you",
+      "product_key": "unverified:1184042394142742",
+      "category": "other",
+      "advertiser": "Gentlume",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1184042394142742",
+      "landing_url": "https://www.gentlume.com/products/battery-powered-hand-fan-with-turbo-function-perfect-for-clearing-leaves-removing-snow-and-taking-with-you",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN4cRbIh6mGU4s69uOUbXAYSuLm-ZgoMjt6_5tFdQbHZbU8SxpJSZbSbShlWnJjwFdyWUp-syIECX7s2KpGTgOikt0aOykSw0HFhuNLNeTX_Q.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=ZKXuZQqP8m8Q7kNvwE9IFL_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzOTQ3OTE5MTkzNDM2NDAsImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2e58a1f1f2cd17a3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DNjZEODA3NEJEQjY0NzFCQTg2MUI0QjNCRjQ4MEZFMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUzRDhDQ0VBOUEzQTQ2MzE4MzIzODZEMEE4MDEzQzc3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaw4JrOyaP6BBUCKAJDMywXQFiogxJul40YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2vsyOsoD59OYTs2PHnjpClazr4uyYlxIebvCaFlIk912wYLl5s6MOytwPNAd_YqxcFeyrbRyJXlX_rnWMQut--ljkLgBaaHHAMKTKILq6MtXd2liu7wcZBo8qI&oh=00_AQVrJTEWMDbIdkzS7McINFenWfm4psBVdWUKPpCI9u-l-w&oe=6B28D28F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1851453762644231",
+      "product_name": "claimed as a bride by the feared dragon valerius evelyn sinclair is urged by her ex-fiancé knight julian to sp",
+      "product_key": "unverified:1851453762644231",
+      "category": "other",
+      "advertiser": "Boddorff Graves Brooke",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1851453762644231",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQPCo3jUoJRC3kI20M1Q2VNZcvXCaqhBJACx34B92YaxNvhv4pakq3IdPoxLr9FjP-Ek8sb3KlxrwnaZaQcr1e3aQUR5W59V2-PL85-Bsw6YAQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=tMfqVbHRlZkQ7kNvwG4gMqj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NzI5NzE5MjQ1Njg4NTgsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTA4MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bfdb0c9e52b759f3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84RjZFRjU1RDQ1MTQ0NjU0OTg1NEI2NkJDRDFBODdFRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFFNjI0RDNEMjI3NzRFMjk4MzkyNTg1OTY0MDVDQjJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07MOU5OP4BRUCKAJDMywXQJDh3S8an74YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0_KuQvZ1-2rU7CrlVixvDGGh_6yHjymy1J24kuQ6Zg4XGNqzq3Bc7dDDsz3Q-EHwGbvmsIM_1BNUnzgr4w1XzDErb9g4zRDrrNfXi5go1fUKSj347Sh2sehDl8&oh=00_AQUgIzGyF1KTycXQFTrq5OejkjpyXmDwcVtEIwExZeccjA&oe=6B28DAEF",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2926636934390370",
+      "product_name": "battery powered hand fan with turbo function perfect for clearing leaves removing snow and taking with you",
+      "product_key": "unverified:2926636934390370",
+      "category": "other",
+      "advertiser": "Gentlume",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2926636934390370",
+      "landing_url": "https://www.gentlume.com/products/battery-powered-hand-fan-with-turbo-function-perfect-for-clearing-leaves-removing-snow-and-taking-with-you",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMUEZXy3tpkQdfekXOEgu-ZHA1m89u0O8nD7tBJB73EPltrx-_PZxEm0Q-JnjcowBjFW2YV0ivERQ7AlqMLjCAG83SHOv2m6X-Qb1CrtFRJWQ.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=TWWFgyg9ESUQ7kNvwGKFInR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyNzQ0NTE2NzM0NTM0ODksImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5c5f55338aa0f10e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQkNCNDQyQzRBNTA0Njc3OEU2NzBGNkY1NDM1QjYxN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQzOEY3MzEyNUM4RDRFRjVCMTIzODlCRkY1NjMzRjY5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbizvDAwaaKCBUCKAJDMywXQFc1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2zoUf3S7FeNZC_Dv8uI1kr2x684kID0cwhQg2_J0ymSIP3SZ_aRjjCqMARYtfEuj5JSyiUTZYic3Kz_IcIFadbqth4bLprEF5j2uWQuF6yvTFVxxX-tvxX2ZcQ&oh=00_AQWnw4uG6VWl8mtYJfpA9Lx2eMDGCL8POemX9-jb8oVCug&oe=6B28CA68",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1640210037349504",
+      "product_name": "this pocket-sized turbo fan makes cleaning so much easier",
+      "product_key": "title:this pocket-sized turbo fan makes cleaning so much easier",
+      "category": "home",
+      "advertiser": "Enquireget.er",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1640210037349504",
+      "landing_url": "https://www.rivlume.com/products/cqnja-6",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO2WXs5mFIhUKa_a-_YfFVzkSx8tncrvialp79tP2bYNYu-5F135as3AsqZwrWhhaCNWWgeublIyKkzj7yHIZxklJbsIPeAhfJGETylfEIuQw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=Ta7IN8Z0L2QQ7kNvwH02nKF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3OTgyNDI1NjEyODg0MjUsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d5fd252a4b0c2ce6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84QURFRTFGNUQxQ0Y0ODZGQjc5ODUyQ0I5ODlDRDUxRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlGQzJFN0M1MjEwOTQyNjk5MDE3NzMxRUZCQ0FCMDczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbSo6-Rv9-xBhUCKAJDMywXQFc1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyNlJD6krEK31yWczI1flRxf0WYNBOnZkDTyNO-QHqWxB3nD641SkWq4Vkm49YG50tHeDWHidvbWAEw_4zdj9LQRs1mkFm__4zqr4lAbH2aazx8pzWGvNB5M1vM&oh=00_AQWrOWRsZYJAQ0sb6WgVUapCXLSL2WWCdodYK1b8uVZigg&oe=6B28C099",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1934118387943817",
+      "product_name": "weed puller tool",
+      "product_key": "unverified:1934118387943817",
+      "category": "garden",
+      "advertiser": "Copicemicros_HH",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1934118387943817",
+      "landing_url": "https://www.novthra.com/pages/news-weed-puller-tool",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8VmoPvqQ_3dOee4_B79FowYcHXRXSrvG5hXSi1FXWvd4Nd0eHjeCQQ_mF7W6oBXGsnYkIgolY-YxktMkmEJs63r_P_COa83WbyqHpfD5EUQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=wsmhDuHUkhUQ7kNvwETR7aa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MzMxMTgwNDgzMzk4MDgsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=221b7b8b26fa1b41&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NDQ4MDgyMDcyQzI0MTNCOTJENjdCRkVGMEZGQTFGN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk3QkVFMjBGM0I0QjQ3RkU4RDc2MDQxNzIwMkI1MTA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAnYDa35CUBhUCKAJDMywXQEI3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5ji8_DNPH9loWzvVq710L2GL1T3fMv_E22XtJXyLNULt5jwdqVcUFh53h3ExFNhza2-NfpzZVmt7syWbl4I6ufhwPLl9R6vt809yEqFfQs3dkywCBIQWzRKeq8&oh=00_AQWiyBx9XA_WflSB2sHoA3ubTivjmFox4Ry6chU_6HSO9A&oe=6B28DB25",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1840305480520369",
+      "product_name": "weed puller tool",
+      "product_key": "unverified:1840305480520369",
+      "category": "garden",
+      "advertiser": "Copicemicros_HH",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1840305480520369",
+      "landing_url": "https://www.novthra.com/pages/news-weed-puller-tool",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQP8VmoPvqQ_3dOee4_B79FowYcHXRXSrvG5hXSi1FXWvd4Nd0eHjeCQQ_mF7W6oBXGsnYkIgolY-YxktMkmEJs63r_P_COa83WbyqHpfD5EUQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=wsmhDuHUkhUQ7kNvwETR7aa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3MzMxMTgwNDgzMzk4MDgsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=221b7b8b26fa1b41&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NDQ4MDgyMDcyQzI0MTNCOTJENjdCRkVGMEZGQTFGN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk3QkVFMjBGM0I0QjQ3RkU4RDc2MDQxNzIwMkI1MTA0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAnYDa35CUBhUCKAJDMywXQEI3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux39M8KLKLxJ1-CoC6g35E3KaM3pm_y4Hjf2A9CCChxH1MKjytTY0plT-Yc4034jqGjOJMZN2AUKTVirwq_RuIawhDt-rF--6Y9g1gPjqkTxXIVRIF670u_Zoag&oh=00_AQVTDB4-YamNg8hQAe4V_PuczeOiedpYNugrAE9p3muspw&oe=6B28DB25",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2521012432037866",
+      "product_name": "high pressure water spray gun with booster nozzle 20",
+      "product_key": "unverified:2521012432037866",
+      "category": "other",
+      "advertiser": "Copicemicros_HH",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2521012432037866",
+      "landing_url": "https://www.novthra.com/products/high-pressure-water-spray-gun-with-booster-nozzle-20",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQM7wKA70m9USmtnaI6yiUucIA-6dLQkdWrqo1giV0hTA3FZmNIc-caj3m55-3633r0G1pGkYzDlb8RXBcH2g0PXHYkWsGqr1lF2qUb1jtCFqg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=9HucQ2V7GOwQ7kNvwF8hA8B&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjI0ODIzMjU4MzUwNTAsImFzc2V0X2FnZV9kYXlzIjozNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=82459958603d72a5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82MEIyMjkzNzA5MDc0MEQ5QTZCOUU2NDRFRjY5QkMxMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0YxQ0MyMjgwNTdENDQ5RDdCQkM0OEJBMjk3RjEwOTVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUtKy41oeZBRUCKAJDMywXQETZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyb2Iq6iCrgSvUIFB88Rl8HbMOKp0yRmNElLWArAmX6vPfoVcvGoesK1Fdg-_W-oWVY-F3ZcVaX51l2Q2LrGl4QHyx4L7FQt0SowQcTM1hMlXGfQrSnABCScS2E&oh=00_AQUVk_sb2u7anSJetBkqClwSdQhX5szWdgziKxDbSQDRDw&oe=6B28C6CE",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1791110155963227",
+      "product_name": "Unidentified product",
+      "product_key": "unverified:1791110155963227",
+      "category": "other",
+      "advertiser": "Tremendousup.Pro",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1791110155963227",
+      "landing_url": "https://www.novtris.com/products/cqnja-3-2",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOo5jHwHYZIFVS7kIEOptg_wcAw7DchplXp0ZPvCGoszSMIWVTYnFVgB4HWdJ2AydSxFYPindX0tItKXVbTdyRzAehMYOxU2rn8ZDiYvqasxw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=8ow9TQeK3JgQ7kNvwHS_WQB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTA4OTg2MDEyNTMzNTYsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6OTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8678c29bb7b2d6be&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CQTkyREYzMEQ5OUM0MTFFOTJBNkU1NEJGRDE1NzM4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJEQ0FBQjM5QzNCNzQ3MTI5Njg2RjQyOTYxODJBNDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY5-bkjq-LBBUCKAJDMywXQFc1T987ZFoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6BK9-mRgVtFpNh1swRNAZ9h0ogs0BpAzeze7L1xIKJqfJ2fB7kZRvuGUsu570R9TYko9GXUYplVv4pgke3nPZwmaJIF_GRnO3fdYezXBGDcZzakZqQ5GWdljpA&oh=00_AQVk0XQctEj9G2PWKzpq5YXsloW01MTtxF7SdgaFougcqQ&oe=6B28E0DD",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2212228346039283",
+      "product_name": "2 pack garden seed spacing tool 1",
+      "product_key": "sku:pack garden seed spacing tool",
+      "category": "garden",
+      "advertiser": "Easiotward.WA04",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2212228346039283",
+      "landing_url": "https://www.novthra.com/products/2-pack-garden-seed-spacing-tool-1",
+      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.35426-6/938411091_1475749903963886_3000294223112373616_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=t_mwat7SSVUQ7kNvwHyAOpK&_nc_oc=AdpWimulivkc-IA4dTmQzprXU3zZ_XEnxvJmG4xydBMvaHjWWRcxlxyfe8Gba4ru7OY&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_ss=7d389&oh=00_AQUuoVYKiBM9hJaL4ioh0NUheuoscG0Zb3rbbJ0GAxssQg&oe=6B28D1AC",
+      "video_url": null,
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2464471310628148",
+      "product_name": "2 pack garden seed spacing tool multi row soil dibbler furrow maker 2 9",
+      "product_key": "sku:pack garden seed spacing tool multi row soil dibbler furrow maker",
+      "category": "garden",
+      "advertiser": "Egoryspecies.YS03",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2464471310628148",
+      "landing_url": "https://www.novthra.com/products/2-pack-garden-seed-spacing-tool-multi-row-soil-dibbler-furrow-maker-2-9",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQN8UGM7JYu8RbcJOjwNG3PuDXjuWY5rnXxZ8uIg7Zo01-tdIx7EodjOamN2yGXCEEInrjSzHnflk2POAlEpVF_yZIncTtn4y3QO231eNn-Rmg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=tCDm_gzikLIQ7kNvwGGLDsC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzMDg5MjUxODE0MjMzNzAsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=64d70d1af2dd0cb9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81QjAyQ0I5NzMyRkU0REM5QjExRTdGNjhFMjg2REQ3N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlGQjY1QzA5NTRGOTREMTU5NDgyOTVBRjE5RTA2QjFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUvM_HvJ3TBBUCKAJDMywXQDtMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7JVexbLk-snYS-dq2vh5x6IEAh5_WFoQw3LfbDwuJkHiUzBfuNvMV501uAF8MKjMptFrJFgAZAKa9632sfngwi3IraeKztqKJHWu3S6rxQrLumuRGtOVkZU0e0&oh=00_AQVpxexmJC8TLi3PZ-TVJUvdHjP4XwlN8M9h0-UA3_G6-A&oe=6B28BB6F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1793078138437664",
+      "product_name": "garden weed pulling tool",
+      "product_key": "unverified:1793078138437664",
+      "category": "garden",
+      "advertiser": "Consequentlk",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1793078138437664",
+      "landing_url": "https://www.megamaree.com/funnel/news-garden-weed-pulling-tool-m-1",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP5btPkEVG2xiv653096U4V5PxSM1ha-lFoLF3yVT4sSf_VosA4DTgkIqPBQT19su2pOrIjniA8nqPYxwAkl1E4fFajZ36egWipNqrt9qRV5A.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=i3QTli_WFcMQ7kNvwGaJeGE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNDgwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMDAxMDU3MTA1NzkwMzUsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f016f7aba80f93d9&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81QjRFMTMwRjEwNDg0RjEzODAwMThGNThDM0I0OTYyNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2ODI0RjM1NjI3MzQ2REI4OTIzMzVCRTZCMDFFODQ2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2tcf1gL_oBxUCKAJDMywXQD2ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0k5JzTQDYvlJ6eXNJXWYljyv62UbD1My8lHm24klEi0sT5cCiwzTzPFOCdEIuVNlThPXPSYwzuWg3c2pfNGm-TPYJM1YqKf9YwMNhkFvDl8a0zlxRry_huEIYg&oh=00_AQWfseLe5cqbhaaJiNBUT2xj5mV3xx4BpgfedCk90qqBoQ&oe=6B28D79A",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1688930709365135",
+      "product_name": "2 pack garden seed spacing tool multi row soil dibbler furrow maker 2 11",
+      "product_key": "sku:pack garden seed spacing tool multi row soil dibbler furrow maker",
+      "category": "garden",
+      "advertiser": "Endeavoried",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1688930709365135",
+      "landing_url": "https://www.novthra.com/products/2-pack-garden-seed-spacing-tool-multi-row-soil-dibbler-furrow-maker-2-11",
+      "image_url": null,
+      "video_url": "https://video-lga3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOZn1Sqn5fwD5l7HX6Kk5xZ5jkbB-YUno0iUcM4pLCtAJwzp9p-OQUl5AVX0AATwwsr-2JFCJXvry9n8ZZJoebVfoV-r7QMBTq3Gvw-Nqm1sg.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-lga3-1.xx.fbcdn.net&_nc_ohc=GWPLSzcnRRYQ7kNvwH_n0Ma&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NjY5MTk1NzY1MDkzNzYsImFzc2V0X2FnZV9kYXlzIjo1LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b7219c338909f7e0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EM0I4MUIyQjhGQ0M0Nzk4QjE2MTdERkEyMzk2Qzc5MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JBQTUxRjM0NTUwNDQ0MTU4MTlGOTlFQkU0ODkzNzVCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA76zE-ombBRUCKAJDMywXQDtMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwloxkOxWC9gTyY9LFsVJLI_2Ld7tQ1R19wJMqqAHERjI9EckeFYcfCN7b25fpek0E7dBLp3SHyraSehHPIiUO53gx_0EyM8edwq437LlPle2ymgDua-nI1IHiM&oh=00_AQUbJcgzDQZkuCSvWo2kwYXBR19eP7IVUXiM6YeptGusBg&oe=6B28E06F",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1855862999072796",
+      "product_name": "multifunctional car wash tool",
+      "product_key": "unverified:1855862999072796",
+      "category": "vehicle",
+      "advertiser": "Enhancew55",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1855862999072796",
+      "landing_url": "https://www.nookvely.com/funnel/news-mu-ltifunctional-c-ar-washing-water-tool-m",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPcSsSAjlrWBFJOaBuTOO0hZeOXXPlqwk0eERfqdk9NB1pT-X8WXQ14PzaPFCw5I75o18tMbD5Dt7Rrt5MCxgQxegMF1AQgKhCLr-JX4Aywsw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=hC0ywOtXKjcQ7kNvwFEFeLC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5MjQ2Nzk3OTIwMzI0ODQsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9a52f9470d32e295&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QzExRTE1MTdENEY0QTk2QTNENDZBRkE0NkRGRUFBNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U3RjRFRTM2MTNEMjRGOTI4NEZFODk3RUFCMDk4MEU2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbI6_v0jZ_rBhUCKAJDMywXQEdMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux7tJLIqpg9-nVUSMVTMqyS4Qt38e1zBo_g1BS-dlm7j93WoT2cnHWS6lS0WNsTWLmO2WNzWebjU5vzBlhoko3eL2FOnZVE961W_d1Hsja-uUxnUpvwGTngH2Ao&oh=00_AQVWq-Klyi0r1ozRrbXHJ7Xq65ZRBJ_JaUMbomhtPK1cnA&oe=6B28C4D9",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1506906661638682",
+      "product_name": "disassembly free water heater cleaning tool for gas and electric systems",
+      "product_key": "sku:disassembly water heater cleaning tool for gas and electric systems",
+      "category": "home",
+      "advertiser": "Preciousrare-EE",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1506906661638682",
+      "landing_url": "https://m.preciousrare.com/products/disassembly-free-water-heater-cleaning-tool-for-gas-and-electric-systems",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOzJczcWwhdaIKLqx9LkQWBPTQ_W7UhqcVwKYapf-vKi607jlU09W5D6MeQN_VTPC0kfJaloWGwsDAjNbksmFsqaL4G1hc7m0clFEbzWmNDVA.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=ahjufNS6FzkQ7kNvwHq-1Xd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTk0OTExNzg5OTE2MTEsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ae6fff1cd07aa2f5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wOUU0Mjc0MUUzOTE0MjBDQTFCMEM3QkEwOUE1RTQ3M19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0RDNEE3ODdBMDI5QjQ0MkFBREE5QUQ5RURCQjcwMEM0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2v9rjjNPyBRUCKAJDMywXQEhRBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7ZJ0KS6pz0G0F8S86hN3h2oLMX3avUDk4joXcbHOcOeabViPs3PbsXGVjiKCEXnwkmDolJ4DGUpH3GT_HCsYDHxukgKtLveoNK8PjRTfVQN63nPpIER1iqT5ug&oh=00_AQVPjdJapdgq2kawLMaU4N25IsC7W6g5kMjtPn5d8UU9Hw&oe=6B28C9ED",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "2266635950559000",
+      "product_name": "weed puller tool",
+      "product_key": "unverified:2266635950559000",
+      "category": "garden",
+      "advertiser": "Slimdescent-U",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2266635950559000",
+      "landing_url": "https://www.slimdescent.com/pages/news-weed-puller-tool",
+      "image_url": null,
+      "video_url": "https://video-lga3-3.xx.fbcdn.net/o1/v/t2/f2/m366/AQPGpTTfYRt3nF5sJEgUhO_VygQk7k7MP22ChC7TPJEnAYHxq_dh9it9_G_mB2-nlnD7zaVC_SeQ1fpz48yiUSI7caGAOoDLqtQ6zHxjPD5AcA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-lga3-3.xx.fbcdn.net&_nc_ohc=qixt7O9M-fAQ7kNvwGsw5ch&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM4MzcxNjM5NzY0NDEzNzMsImFzc2V0X2FnZV9kYXlzIjo5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=70c91bff065867b1&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85QUQxQTFCNkUwNzg0RTBCOTU2MDNFNjdFMjUwMkY5NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMxQjc5QjBCMjdCQzQ4OTU5MkQ4RUQxQTY0QkRBQ0VDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6-JW8q_jQDRUCKAJDMywXQEI3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-OvanK0SnRKNj2LPwkCBmKSenFT_oy8N04okNn3WdEWTCjJB-_9aszZAwJJizNZ22eobAVqU3erHi2y-GrQ59swFFs3pgRqLFG6TFX3rs13uQmGA2n0v8xlnXE&oh=00_AQVOLziTRX6fHMESvcWAJ-zhniZA6EcrClJcbOOGFB079w&oe=6B28C0BC",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
+    {
+      "ad_id": "1168318855572002",
+      "product_name": "weed puller tool",
+      "product_key": "unverified:1168318855572002",
+      "category": "garden",
+      "advertiser": "Endeavoried.EA08",
+      "source_country": "CN",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1168318855572002",
+      "landing_url": "https://www.novthra.com/pages/news-weed-puller-tool",
+      "image_url": null,
+      "video_url": "https://video-lga3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQN8dIuBuyiRt0emYYP15ATKFx8v1hJGF7UXHcoiYoJdmhJA7St7fdG1VH3sG0MXkb16AEQgMGtQ5rGBBzNNO4t-giAtIoyDcBfec9n5_NUGWw.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-lga3-2.xx.fbcdn.net&_nc_ohc=mbVZTIuIsKoQ7kNvwEu3xSR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNTAwMjMzNTQzMjUxMDAsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d83ba7ef06a33f0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EQjcxOUFCMDcwMjk0NzZDQUJEMUM5OUJDN0MwN0FGOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0ZGMUQxQ0EyMDAwRjQxQUU4QjBDMjY2MzQ5MEI1NkY2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY4aTYlfyKBBUCKAJDMywXQEI3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=y--EGivsIDA44SUH_xl4wQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5onfKd4zMaZjoZ0zlDPWXzuDweKHFj5UpRXjnb51lhmCLojAEQVvTzEqf3jAsu0X922aPZzhTPXsZHPilDFtJq1dZSzQaAXTYAjE31qmmJ2zmGA_sXJv2FaBuI&oh=00_AQU3X39lPBxit6GLBXjk9SHU0tghDhK3Oh2BTGn4Kd39sQ&oe=6B28DB99",
+      "first_seen": "2026-12-16T20:26:58.368334+00:00",
+      "last_seen": "2026-12-16T20:26:58.368334+00:00",
+      "active_checked_at": "2026-12-16T20:26:58.368334+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "CN"
+      ]
+    },
     {
       "ad_id": "821447430751066",
       "product_name": "bộ sưu tập sắc son tinh hoa áo dài cưới nam nữ việt",
