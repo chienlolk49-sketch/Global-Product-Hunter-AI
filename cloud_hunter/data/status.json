@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-16T00:16:53.038726+00:00",
+  "timestamp_utc": "2026-12-16T11:48:44.739916+00:00",
   "attempts": [
     {
-      "country": "CO",
-      "keyword": "makeup tools",
+      "country": "IL",
+      "keyword": "duong toc",
       "category": "beauty",
-      "found": 28
-    },
-    {
-      "country": "TR",
-      "keyword": "neck massager",
-      "category": "wellness",
       "found": 30
     },
     {
-      "country": "KZ",
-      "keyword": "posture support",
-      "category": "wellness",
-      "found": 30
+      "country": "UA",
+      "keyword": "dung cu nha bep",
+      "category": "kitchen",
+      "found": 15
     },
     {
-      "country": "US",
-      "keyword": "massage device",
-      "category": "wellness",
+      "country": "GB",
+      "keyword": "organizador hogar",
+      "category": "home",
+      "found": 1
+    },
+    {
+      "country": "PT",
+      "keyword": "cuidado cabello",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 94,
-  "unique_active_ads_observed_last_48h": 262,
+  "new_ads": 74,
+  "unique_active_ads_observed_last_48h": 268,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 211,
+  "groups_below_threshold_or_unverified": 226,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
