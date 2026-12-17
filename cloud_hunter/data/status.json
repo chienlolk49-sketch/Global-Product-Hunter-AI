@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-16T20:26:58.368334+00:00",
+  "timestamp_utc": "2026-12-17T01:35:12.125578+00:00",
   "attempts": [
     {
       "country": "NO",
-      "keyword": "educational toy",
-      "category": "toys",
-      "found": 29
-    },
-    {
-      "country": "MX",
-      "keyword": "desk organizer",
-      "category": "office",
-      "found": 29
-    },
-    {
-      "country": "SA",
-      "keyword": "office supplies",
-      "category": "office",
+      "keyword": "baby care",
+      "category": "baby",
       "found": 30
     },
     {
+      "country": "MX",
+      "keyword": "maternity accessory",
+      "category": "baby",
+      "found": 0
+    },
+    {
+      "country": "SA",
+      "keyword": "fitness accessory",
+      "category": "sport",
+      "found": 12
+    },
+    {
       "country": "CN",
-      "keyword": "garden tool",
-      "category": "garden",
+      "keyword": "yoga equipment",
+      "category": "sport",
       "found": 29
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 106,
-  "unique_active_ads_observed_last_48h": 374,
+  "new_ads": 69,
+  "unique_active_ads_observed_last_48h": 443,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 311,
+  "groups_below_threshold_or_unverified": 375,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
