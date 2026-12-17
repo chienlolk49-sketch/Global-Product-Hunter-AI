@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-17T07:44:54.352041+00:00",
+  "timestamp_utc": "2026-12-17T14:40:05.055396+00:00",
   "attempts": [
     {
-      "country": "IE",
-      "keyword": "baby care",
-      "category": "baby",
+      "country": "SG",
+      "keyword": "plant accessories",
+      "category": "garden",
+      "found": 16
+    },
+    {
+      "country": "LV",
+      "keyword": "coffee",
+      "category": "food",
       "found": 30
     },
     {
-      "country": "MA",
-      "keyword": "maternity accessory",
-      "category": "baby",
-      "found": 0
+      "country": "AU",
+      "keyword": "healthy snacks",
+      "category": "food",
+      "found": 29
     },
     {
-      "country": "TW",
-      "keyword": "fitness accessory",
-      "category": "sport",
-      "found": 1
-    },
-    {
-      "country": "LT",
-      "keyword": "yoga equipment",
-      "category": "sport",
+      "country": "NO",
+      "keyword": "tea",
+      "category": "food",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 20,
-  "unique_active_ads_observed_last_48h": 363,
+  "new_ads": 87,
+  "unique_active_ads_observed_last_48h": 450,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 319,
+  "groups_below_threshold_or_unverified": 404,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
