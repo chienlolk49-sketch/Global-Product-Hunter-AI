@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-17T14:40:05.055396+00:00",
+  "timestamp_utc": "2026-12-17T19:25:02.205764+00:00",
   "attempts": [
     {
-      "country": "SG",
-      "keyword": "plant accessories",
-      "category": "garden",
-      "found": 16
-    },
-    {
-      "country": "LV",
-      "keyword": "coffee",
-      "category": "food",
+      "country": "IL",
+      "keyword": "crossbody bag",
+      "category": "fashion",
       "found": 30
     },
     {
-      "country": "AU",
-      "keyword": "healthy snacks",
-      "category": "food",
-      "found": 29
+      "country": "UA",
+      "keyword": "comfortable shoes",
+      "category": "fashion",
+      "found": 30
     },
     {
-      "country": "NO",
-      "keyword": "tea",
-      "category": "food",
+      "country": "GB",
+      "keyword": "jewelry",
+      "category": "fashion",
+      "found": 30
+    },
+    {
+      "country": "PT",
+      "keyword": "casual clothing",
+      "category": "fashion",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 87,
-  "unique_active_ads_observed_last_48h": 450,
+  "new_ads": 116,
+  "unique_active_ads_observed_last_48h": 566,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 404,
+  "groups_below_threshold_or_unverified": 515,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
