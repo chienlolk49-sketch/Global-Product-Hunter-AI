@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-19T08:13:48.691222+00:00",
+  "timestamp_utc": "2026-12-19T14:22:14.573824+00:00",
   "attempts": [
     {
-      "country": "IL",
-      "keyword": "travel organizer",
-      "category": "travel",
+      "country": "BG",
+      "keyword": "educational toy",
+      "category": "toys",
+      "found": 28
+    },
+    {
+      "country": "DE",
+      "keyword": "desk organizer",
+      "category": "office",
       "found": 30
     },
     {
-      "country": "UA",
-      "keyword": "luggage accessory",
-      "category": "travel",
-      "found": 27
-    },
-    {
-      "country": "GB",
-      "keyword": "camping equipment",
-      "category": "travel",
+      "country": "NL",
+      "keyword": "office supplies",
+      "category": "office",
       "found": 29
     },
     {
-      "country": "PT",
-      "keyword": "puzzle game",
-      "category": "toys",
+      "country": "HU",
+      "keyword": "garden tool",
+      "category": "garden",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 33,
-  "unique_active_ads_observed_last_48h": 750,
+  "new_ads": 65,
+  "unique_active_ads_observed_last_48h": 815,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 618,
+  "groups_below_threshold_or_unverified": 664,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
