@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-19T14:22:14.573824+00:00",
+  "timestamp_utc": "2026-12-19T18:39:17.579229+00:00",
   "attempts": [
     {
-      "country": "BG",
-      "keyword": "educational toy",
-      "category": "toys",
-      "found": 28
-    },
-    {
-      "country": "DE",
-      "keyword": "desk organizer",
-      "category": "office",
+      "country": "IL",
+      "keyword": "cleaning tool",
+      "category": "home",
       "found": 30
     },
     {
-      "country": "NL",
-      "keyword": "office supplies",
-      "category": "office",
-      "found": 29
+      "country": "UA",
+      "keyword": "home organizer",
+      "category": "home",
+      "found": 30
     },
     {
-      "country": "HU",
-      "keyword": "garden tool",
-      "category": "garden",
+      "country": "GB",
+      "keyword": "storage solution",
+      "category": "home",
+      "found": 30
+    },
+    {
+      "country": "PT",
+      "keyword": "vacuum cleaner",
+      "category": "home",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 65,
-  "unique_active_ads_observed_last_48h": 815,
-  "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 664,
+  "new_ads": 105,
+  "unique_active_ads_observed_last_48h": 835,
+  "qualifying_products": 1,
+  "groups_below_threshold_or_unverified": 670,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"

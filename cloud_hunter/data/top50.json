@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:22:14.573824+00:00",
+  "updated_at": "2026-12-19T18:39:17.579229+00:00",
   "minimum_active_ads": 21,
   "active_window_hours": 48,
   "categories": {
@@ -13,7 +13,537 @@
     "sport": [],
     "vehicle": [],
     "travel": [],
-    "garden": [],
+    "garden": [
+      {
+        "name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+        "group_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+        "ad_count": 26,
+        "active_ads_observed": 26,
+        "advertiser_count": 1,
+        "countries": [
+          "DE",
+          "FI",
+          "HU",
+          "ID",
+          "IL",
+          "JP",
+          "MX",
+          "UA"
+        ],
+        "last_active_observation": "2026-12-19T18:39:17.579229+00:00",
+        "ads": [
+          {
+            "ad_id": "2211681279444674",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=2211681279444674",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/906495771_1165453915954243_2680176529145465222_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6g9eu0LEp6oQ7kNvwFkPcv3&_nc_oc=AdrbxjYy809RsxBhEO7D-mL3SeRrbczC1TieiTB_vHgQoCoU0exSdkGH9MJ13Vd8uLU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQUfcF1Q-XFTVQ5i7-tYBEzr-szCp1MRUlwqunxEOHS_WA&oe=6B2AA8C9",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU",
+              "IL",
+              "JP",
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1139352535103200",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "DE",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1139352535103200",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/870180131_1134836622274309_8295286846630989203_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gACoLJagI_YQ7kNvwEr615k&_nc_oc=Ado6cHt-6njgTc37yS9gbfzPjRRmKQkiqMZnYxu17M2mrvQRAPN2OSrpKrjfgsTuhwI&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=5YyPcm3_vPu_m0xEFwRt4A&_nc_ss=7d389&oh=00_AQWsgpurUmwYWJK5HV3-yjft-v-t0gIVTpqxRPfzqSUy8A&oe=6B2C592E",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "DE",
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1153402077603200",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1153402077603200",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/907190848_1559112952647945_938301833548447347_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=foJ2GHTqIUkQ7kNvwGUP-xo&_nc_oc=AdrD2oBTfhpFdI1ArIIQukomboT0ikMkhgPUj2n1dMtH0aOPSpHMy2GD_VHoiZi7Ets&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQVw6M07kE54tke4hNjUcwRNXHWHsUbFRN0DcdxvwkQMiA&oe=6B2C9152",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "4643058992602232",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=4643058992602232",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/866725584_1081354984899851_4826948128038331781_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=XeBIcbwOn68Q7kNvwFvo3sU&_nc_oc=AdoAS3PsNYZJA9TYjJzkT_Aw794maFcTnVOFYmh43Lm8OKxk7Vp8VCiFLPY31SI9djQ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQUR3Z7r4TpQ4Oe5XeNqgwGg177uPNxT-KlgZoVsbHvYfw&oe=6B2CB3F2",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "4548407648763995",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=4548407648763995",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/863186404_952207227615848_8332672992669480886_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FlYCBSBq_lMQ7kNvwFhnWRX&_nc_oc=AdrcMaL4y7hAfjTLZoJxlCnuv-r4FFxlvM7jgSEpC61LgdiG8oJKY-y5zxv4oUSYq1g&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQWeQwyQ9dh99M0TBSTYnphwgjGGve_rJ6xdNi8a1NPcOg&oe=6B2CA087",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1484095086461892",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1484095086461892",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/938575689_1059306603867734_1602434635985512773_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Uqn0thWdiQYQ7kNvwFafOdc&_nc_oc=AdrM4GnUEDAH_Po6JY7aCid02Oubk3YjhCUpJ14IZJ8Nu1fBxDzYWs-FQFDXhSHlY5U&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQWnaLOL_I572zftZB6VrrKEuMxnFXlLW9ZWtQ69uEbFmg&oe=6B2C9D55",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "2160621518183576",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=2160621518183576",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/868206708_1642268047389980_8248727496037535901_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=baOdeREDmM8Q7kNvwEKsUJ9&_nc_oc=AdphGzPk7NZqy8i4JqhdqUrkxzWdLJqAIaMjIf7drByoxFZk3ldNv93GgDorSEG-yWw&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQUmtFE1XXDiJF00-rhfvzafVgwGxaDluN5GNdigreMtTw&oe=6B2C99B1",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1159571829988955",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1159571829988955",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.35426-6/934361378_2095782911082392_5893541166119444678_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TmfQkQ2lAMYQ7kNvwEc8DET&_nc_oc=AdohriKwEX9VUpXvDqeoi4NhvtwnqYSHeMBQCX6NfIE6rfmQNn0JqLNXQFTgy3MAZbQ&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQW5b9bjeHsg9I2eXSXVSlrwxYGtzZ6HoD0LhRo9emMczQ&oe=6B2CBC44",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1121082897177849",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "UA",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1121082897177849",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.35426-6/862806358_3462887260550043_5328115028337791906_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=022nt-6qx9wQ7kNvwFifkGI&_nc_oc=AdpyXnurxveAqgr9CmSW34E4_ZxoxW5RZ6MxFu7d076vB1npWuMhMT3Qou8QleTC3kc&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=LbpqAHGNXntaoNDixbgmeg&_nc_ss=7d389&oh=00_AQVlEAVvD-_kinYsAcXjqwyivoePFo96GlowjR18E8La2Q&oe=6B2C9D79",
+            "video_url": null,
+            "first_seen": "2026-12-19T18:39:17.579229+00:00",
+            "last_seen": "2026-12-19T18:39:17.579229+00:00",
+            "active_checked_at": "2026-12-19T18:39:17.579229+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "UA"
+            ]
+          },
+          {
+            "ad_id": "1454288226145570",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1454288226145570",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/908531733_1171112535603269_5915776110404221303_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_4E_coewdpwQ7kNvwHAJ3xX&_nc_oc=Adp_EFlY_N6_D7jmnZS9KvJ3GuWNlf_FVSjx44zphyZRcr0Xcw3UvJMsaqQkInK75pM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQXtqg_f0Ube7zw94sqH3KJjx1UidCQN8dgUeNpMU9FKXw&oe=6B2AC371",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU",
+              "IL",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "1533794605226487",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "JP",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1533794605226487",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-qro3-1.xx.fbcdn.net/v/t39.35426-6/906685565_1155376027041142_3184546600066320321_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=bVD_R3S9o7EQ7kNvwGEf-DR&_nc_oc=AdpbVPXzpru63YlebEfgmd0uWYDAH6eUEMB4Yhky5mD9KsucmUoqOqfr-qf6J9r5UbI&_nc_zt=14&_nc_ht=scontent-qro3-1.xx&_nc_gid=fkKNRKf8_KLHKTRU64gXzg&_nc_ss=7d389&oh=00_AQUa7j4mvERhqfFCpF14GVQ5iox63UVLoAioiw0w2FH2Gg&oe=6B2BD4BD",
+            "video_url": null,
+            "first_seen": "2026-12-19T02:21:14.782431+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "1571279811704028",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1571279811704028",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/911670888_1100686609456703_7052025818168303587_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q-b7xMu74WQQ7kNvwGfku3u&_nc_oc=AdpGCPGP_NYUAVM8Ja6MJwKNYnC72uaQdVigPFCOJTMXZidsrlOUTY92DJMP_PoK0wA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQUoyo0QMpR02ZwTe22pjNz3FJtuJlR00CsYyp8ju494aQ&oe=6B2ABA92",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU",
+              "IL"
+            ]
+          },
+          {
+            "ad_id": "2115518009068376",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "DE",
+            "ad_url": "https://www.facebook.com/ads/library/?id=2115518009068376",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/865216466_987581354396829_7272312440729270030_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U9QpIyhhx3sQ7kNvwFj8Rz6&_nc_oc=AdrSgPYnZne0NRrgDyMvvaNGzljBWsuca1Jn5lfp9m_lYTffz-lIhZIRLNWGfzlDqGI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=5YyPcm3_vPu_m0xEFwRt4A&_nc_ss=7d389&oh=00_AQVhuWVTIjYigJnAIQJZNeXvH1xRW8FQj2YJv2Ieyi7Dag&oe=6B2C59DB",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "DE"
+            ]
+          },
+          {
+            "ad_id": "1130551802954313",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "HU",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1130551802954313",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/909493334_1506400768248568_2528446585421080676_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DafiqQfMk8gQ7kNvwFyZT2U&_nc_oc=AdovlsJspUXNMqNQGqyDsXv4bC59PojmJCS3b9XSQShIrwZZnKb7pO9nPwJheVJgB0A&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=DPsMcj6m_EgKLoZpEP70qw&_nc_ss=7d389&oh=00_AQVLwcWUoZcL_EOJNVeDuvB9c4A1qhacvu18nZPLK71XOA&oe=6B2C5E99",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU"
+            ]
+          },
+          {
+            "ad_id": "2435582733516537",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "HU",
+            "ad_url": "https://www.facebook.com/ads/library/?id=2435582733516537",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/877552928_2314641522715414_205578149035836791_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=BjoiXrz-QlgQ7kNvwHc5CJv&_nc_oc=Adpl-AG107n3Qd2ve7nhG8Gaz5PpY2Kkf0dpAyzlJ5uSZearG_nbx2efVPsvypdjMaI&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=DPsMcj6m_EgKLoZpEP70qw&_nc_ss=7d389&oh=00_AQUudj6DL_uQHY2TtHepFXJlORxvCytnRLXJprVynwl3WA&oe=6B2C5BC7",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU"
+            ]
+          },
+          {
+            "ad_id": "1093058273526206",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "HU",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1093058273526206",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/867131041_1660192922141389_1948162081144401159_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vvLWkHH-PHwQ7kNvwHtSXxi&_nc_oc=AdoNa2HxPXW7_yqa3ZZitPBC0hp4EX4aXpv_Qnejbc5Rr-F-5GLl7nmDGGNqmz9dURk&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=DPsMcj6m_EgKLoZpEP70qw&_nc_ss=7d389&oh=00_AQXkepjFMVrSX6jU3P-k8xVd2HJw4-AdZE2ZpBb0csRBtQ&oe=6B2C620C",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU"
+            ]
+          },
+          {
+            "ad_id": "28558453847161081",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "HU",
+            "ad_url": "https://www.facebook.com/ads/library/?id=28558453847161081",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/907436107_966737079514637_1680311660360462632_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Wuqc7sgBv9sQ7kNvwG5vleB&_nc_oc=AdpYvJGS2LP6HL0YYGomq0thKn4BGqpgxNyoMZV8R5Ar8qNKhysXK3DZGrf6mKctP4A&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=DPsMcj6m_EgKLoZpEP70qw&_nc_ss=7d389&oh=00_AQUlxZiwcIn7hc1qO5Bqq7C5MWw4QHqJl-Q67HIClr7MXw&oe=6B2C7D8D",
+            "video_url": null,
+            "first_seen": "2026-12-19T14:22:14.573824+00:00",
+            "last_seen": "2026-12-19T14:22:14.573824+00:00",
+            "active_checked_at": "2026-12-19T14:22:14.573824+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "HU"
+            ]
+          },
+          {
+            "ad_id": "1215976760755277",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1215976760755277",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/962064813_1893680514989761_8385547562987178447_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=vYjtnp29V00Q7kNvwF4AV2h&_nc_oc=Adri7hkKaMmOzRGoDnsDP7mdi4vOTIQUEkwn1xeJXHjES8di_9qV4b-PXKESpEFqAR8&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=V-kbQ238uTs2ITtzI3zUSg&_nc_ss=7d389&oh=00_AQUAYwLCjnc1uoGYDs5Ujr7EJA-ihQbsTkZ2bEkjNrC_SQ&oe=6B2C0EEE",
+            "video_url": null,
+            "first_seen": "2026-12-19T08:13:48.691222+00:00",
+            "last_seen": "2026-12-19T08:13:48.691222+00:00",
+            "active_checked_at": "2026-12-19T08:13:48.691222+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL"
+            ]
+          },
+          {
+            "ad_id": "41030106566602487",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "MX",
+            "ad_url": "https://www.facebook.com/ads/library/?id=41030106566602487",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.35426-6/933524478_1537920724920614_663827866334039036_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GOIUZPYDnpIQ7kNvwHCcZ-9&_nc_oc=AdogaBhnab920OFvJMJMnOpkVYRfs_7iqhZRb86W_wTw5N1dNziO3gFOifW-vDyzQqg&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=K3TLGvym9DO77MldPmFGmA&_nc_ss=7d389&oh=00_AQWp50crkxsLZy4fntWfeIH-gTOXEZTgoRXhjMX-8sII7w&oe=6B28D5F2",
+            "video_url": null,
+            "first_seen": "2026-12-16T20:26:58.368334+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "FI",
+              "ID",
+              "MX"
+            ]
+          },
+          {
+            "ad_id": "1086962044365140",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1086962044365140",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/934051314_1872688660600285_796011917797709912_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6e35msqzyiUQ7kNvwFatiSV&_nc_oc=Ados97jeOnjdAu4klm7UMnsI-Ps-6MM4xMMDVJVeNLVnotpSrOfMBjEML_iZGVE9EjQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQXLevb_fbadxuGiLhUgetapv2XpjGQC8Oanb4qOKIib7Q&oe=6B2AC2F6",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "2248856432511341",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=2248856432511341",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/938411063_1574936697989715_160695581610298525_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=VM60PrKjhG0Q7kNvwF8SGon&_nc_oc=AdoDwh4MODj5Lwp03CHRQdI3msm61pua5xGOoKORZ-UVuV1qz6XnU9YGKzCWrWYB980&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQU9fkByYNcMzYkUgxj-lZBDx2tNgHN0tPxvoFFXL_vt8Q&oe=6B2AD553",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "938212289283175",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=938212289283175",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/936173055_1633887964641292_1665830038320158005_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Ueb2_A-8emEQ7kNvwF_YxSx&_nc_oc=Ado1t59PJ__9AxUfA5qS5xN_4cOvKhXPOJz7DbgAq0aqWr6D27fG1eNO3sFfavWd_Oc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQUoTlrD_UOYLt6xzY1ICj81pFsQpXYR4zlGipd5V6tifA&oe=6B2AD012",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "1588196879736814",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1588196879736814",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/934033115_1689002296028009_899218723431518134_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=URxrzhNRIUUQ7kNvwF1Sk3O&_nc_oc=AdqojZmUHZ4aOtOkzxzaiCMiKTBhs4lNYUdvTU6DmBalxzyYG3tG2mUqYNF7RF2bKkk&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQV1jVks3ytnDSDNKZwqeeuTUOEfq7oAje7geHfOZnyD8A&oe=6B2AB99D",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL",
+              "JP"
+            ]
+          },
+          {
+            "ad_id": "1195201953066948",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "ID",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1195201953066948",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-qro1-2.xx.fbcdn.net/v/t39.35426-6/930415806_4594811930757835_9204316839194136403_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SZN03i616gUQ7kNvwGdi9p7&_nc_oc=AdpTY2-B7WU7uL2XKHMZg18E4vBqRMSbEtbBZBQ-4s60q1JMxDqmW8lBEsDgBo_kk2E&_nc_zt=14&_nc_ht=scontent-qro1-2.xx&_nc_gid=lpMprj6-PjHPioa2fMBp_w&_nc_ss=7d389&oh=00_AQXXrx-6P-FNPJ7OG-UP_dTzzXC3DqUxPWGwpZK04coOVw&oe=6B2BA648",
+            "video_url": null,
+            "first_seen": "2026-12-19T02:21:14.782431+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "ID"
+            ]
+          },
+          {
+            "ad_id": "1499037219965905",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "ID",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1499037219965905",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-qro3-1.xx.fbcdn.net/v/t39.35426-6/932577669_1951296486314495_296790105031488928_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GrrDfMYAFDcQ7kNvwF_z99K&_nc_oc=Adrk59aXUdU25JTfepMZb-c35EXFftczsUmjG4-Ls8o-9voWSZ43_yS9o8_tsr9sFlY&_nc_zt=14&_nc_ht=scontent-qro3-1.xx&_nc_gid=lpMprj6-PjHPioa2fMBp_w&_nc_ss=7d389&oh=00_AQWVUrRy9W3ttaWaZYOzyNhEfkRaXsaWCXZvE1ibOQ-8BA&oe=6B2BCF9E",
+            "video_url": null,
+            "first_seen": "2026-12-19T02:21:14.782431+00:00",
+            "last_seen": "2026-12-19T02:21:14.782431+00:00",
+            "active_checked_at": "2026-12-19T02:21:14.782431+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "ID"
+            ]
+          },
+          {
+            "ad_id": "1600487565431040",
+            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+            "category": "garden",
+            "advertiser": "Alibaba.com",
+            "source_country": "IL",
+            "ad_url": "https://www.facebook.com/ads/library/?id=1600487565431040",
+            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/936170467_1970504247647824_9056228971692392421_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AdAK0h314dcQ7kNvwHD3rP-&_nc_oc=AdqrB_LgfNAqv2M-j1FCxoRZhnU5ao2xOJuJxEZsraR0TeCdG3vimlRooiUx1_RsF-0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQX_ljVGpmbMVx2aQyDNqbFysvJYUh3IziDZmDegwCUXLw&oe=6B2AC057",
+            "video_url": null,
+            "first_seen": "2026-12-18T08:29:38.050763+00:00",
+            "last_seen": "2026-12-18T08:29:38.050763+00:00",
+            "active_checked_at": "2026-12-18T08:29:38.050763+00:00",
+            "is_active_observed": true,
+            "source_countries": [
+              "IL"
+            ]
+          }
+        ],
+        "verification": "Approximate product identity, never ad-set count or verified sales"
+      }
+    ],
     "toys": [],
     "office": [],
     "food": [],
