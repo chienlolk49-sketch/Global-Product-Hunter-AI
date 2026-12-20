@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-19T21:45:51.733456+00:00",
+  "timestamp_utc": "2026-12-20T00:11:06.929558+00:00",
   "attempts": [
     {
-      "country": "NO",
-      "keyword": "kitchen gadget",
-      "category": "kitchen",
-      "found": 0
+      "country": "BD",
+      "keyword": "hair serum",
+      "category": "beauty",
+      "found": 30
     },
     {
-      "country": "MX",
-      "keyword": "vegetable cutter",
-      "category": "kitchen",
-      "found": 29
+      "country": "RS",
+      "keyword": "skincare serum",
+      "category": "beauty",
+      "found": 30
     },
     {
-      "country": "SA",
-      "keyword": "cooking accessory",
-      "category": "kitchen",
-      "found": 4
+      "country": "BR",
+      "keyword": "hair care",
+      "category": "beauty",
+      "found": 30
     },
     {
-      "country": "CN",
-      "keyword": "coffee maker",
-      "category": "kitchen",
-      "found": 27
+      "country": "AT",
+      "keyword": "shampoo",
+      "category": "beauty",
+      "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 56,
-  "unique_active_ads_observed_last_48h": 777,
+  "new_ads": 114,
+  "unique_active_ads_observed_last_48h": 854,
   "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 607,
+  "groups_below_threshold_or_unverified": 668,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
