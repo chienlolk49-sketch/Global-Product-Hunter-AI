@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:20:03.061838+00:00",
+  "updated_at": "2026-12-20T10:57:38.505791+00:00",
   "minimum_active_ads": 21,
   "active_window_hours": 48,
   "categories": {
@@ -17,8 +17,8 @@
       {
         "name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
         "group_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
-        "ad_count": 28,
-        "active_ads_observed": 28,
+        "ad_count": 27,
+        "active_ads_observed": 27,
         "advertiser_count": 1,
         "countries": [
           "AT",
@@ -567,25 +567,6 @@
             "source_countries": [
               "IL",
               "JP"
-            ]
-          },
-          {
-            "ad_id": "1600487565431040",
-            "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
-            "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
-            "category": "garden",
-            "advertiser": "Alibaba.com",
-            "source_country": "IL",
-            "ad_url": "https://www.facebook.com/ads/library/?id=1600487565431040",
-            "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-            "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/936170467_1970504247647824_9056228971692392421_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AdAK0h314dcQ7kNvwHD3rP-&_nc_oc=AdqrB_LgfNAqv2M-j1FCxoRZhnU5ao2xOJuJxEZsraR0TeCdG3vimlRooiUx1_RsF-0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=qdxWntrAAOQ3Rp40so08tg&_nc_ss=7d389&oh=00_AQX_ljVGpmbMVx2aQyDNqbFysvJYUh3IziDZmDegwCUXLw&oe=6B2AC057",
-            "video_url": null,
-            "first_seen": "2026-12-18T08:29:38.050763+00:00",
-            "last_seen": "2026-12-18T08:29:38.050763+00:00",
-            "active_checked_at": "2026-12-18T08:29:38.050763+00:00",
-            "is_active_observed": true,
-            "source_countries": [
-              "IL"
             ]
           }
         ],
