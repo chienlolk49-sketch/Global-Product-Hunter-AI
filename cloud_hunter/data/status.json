@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-21T09:39:19.142467+00:00",
+  "timestamp_utc": "2026-12-21T19:32:51.744984+00:00",
   "attempts": [
     {
-      "country": "JP",
-      "keyword": "cleaning tool",
-      "category": "home",
-      "found": 30
+      "country": "US",
+      "keyword": "baby care",
+      "category": "baby",
+      "found": 18
     },
     {
-      "country": "SE",
-      "keyword": "home organizer",
-      "category": "home",
-      "found": 30
+      "country": "ES",
+      "keyword": "maternity accessory",
+      "category": "baby",
+      "found": 0
     },
     {
-      "country": "NZ",
-      "keyword": "storage solution",
-      "category": "home",
-      "found": 30
+      "country": "CZ",
+      "keyword": "fitness accessory",
+      "category": "sport",
+      "found": 16
     },
     {
-      "country": "AE",
-      "keyword": "vacuum cleaner",
-      "category": "home",
+      "country": "PE",
+      "keyword": "yoga equipment",
+      "category": "sport",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 65,
-  "unique_active_ads_observed_last_48h": 992,
-  "qualifying_products": 1,
-  "groups_below_threshold_or_unverified": 812,
+  "new_ads": 55,
+  "unique_active_ads_observed_last_48h": 916,
+  "qualifying_products": 0,
+  "groups_below_threshold_or_unverified": 757,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
