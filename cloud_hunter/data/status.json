@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-22T08:03:44.265193+00:00",
+  "timestamp_utc": "2026-12-22T15:53:40.667044+00:00",
   "attempts": [
     {
-      "country": "HU",
-      "keyword": "travel organizer",
-      "category": "travel",
+      "country": "BG",
+      "keyword": "kitchen gadget",
+      "category": "kitchen",
+      "found": 28
+    },
+    {
+      "country": "DE",
+      "keyword": "vegetable cutter",
+      "category": "kitchen",
       "found": 30
     },
     {
-      "country": "NG",
-      "keyword": "luggage accessory",
-      "category": "travel",
-      "found": 5
+      "country": "NL",
+      "keyword": "cooking accessory",
+      "category": "kitchen",
+      "found": 12
     },
     {
-      "country": "LK",
-      "keyword": "camping equipment",
-      "category": "travel",
-      "found": 27
-    },
-    {
-      "country": "SI",
-      "keyword": "puzzle game",
-      "category": "toys",
+      "country": "HU",
+      "keyword": "coffee maker",
+      "category": "kitchen",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 80,
+  "new_ads": 70,
   "unique_active_ads_observed_last_48h": 802,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 679,
+  "groups_below_threshold_or_unverified": 690,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
