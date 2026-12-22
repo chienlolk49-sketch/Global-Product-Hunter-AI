@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-22T15:53:40.667044+00:00",
+  "timestamp_utc": "2026-12-22T21:06:20.107187+00:00",
   "attempts": [
     {
       "country": "BG",
-      "keyword": "kitchen gadget",
-      "category": "kitchen",
-      "found": 28
+      "keyword": "hair serum",
+      "category": "beauty",
+      "found": 30
     },
     {
       "country": "DE",
-      "keyword": "vegetable cutter",
-      "category": "kitchen",
+      "keyword": "skincare serum",
+      "category": "beauty",
       "found": 30
     },
     {
       "country": "NL",
-      "keyword": "cooking accessory",
-      "category": "kitchen",
-      "found": 12
+      "keyword": "hair care",
+      "category": "beauty",
+      "found": 30
     },
     {
       "country": "HU",
-      "keyword": "coffee maker",
-      "category": "kitchen",
+      "keyword": "shampoo",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 70,
-  "unique_active_ads_observed_last_48h": 802,
+  "new_ads": 101,
+  "unique_active_ads_observed_last_48h": 700,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 690,
+  "groups_below_threshold_or_unverified": 628,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
