@@ -1,26 +1,26 @@
 {
-  "timestamp_utc": "2026-12-23T01:19:19.906849+00:00",
+  "timestamp_utc": "2026-12-23T07:24:30.590551+00:00",
   "attempts": [
     {
-      "country": "IL",
+      "country": "CN",
       "keyword": "crossbody bag",
       "category": "fashion",
       "found": 30
     },
     {
-      "country": "UA",
+      "country": "CR",
       "keyword": "comfortable shoes",
       "category": "fashion",
       "found": 30
     },
     {
-      "country": "GB",
+      "country": "IT",
       "keyword": "jewelry",
       "category": "fashion",
       "found": 30
     },
     {
-      "country": "PT",
+      "country": "PL",
       "keyword": "casual clothing",
       "category": "fashion",
       "found": 30
@@ -28,10 +28,10 @@
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 115,
-  "unique_active_ads_observed_last_48h": 721,
+  "new_ads": 63,
+  "unique_active_ads_observed_last_48h": 695,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 668,
+  "groups_below_threshold_or_unverified": 632,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
