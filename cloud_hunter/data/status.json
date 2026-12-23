@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-23T15:09:32.180803+00:00",
+  "timestamp_utc": "2026-12-23T20:47:52.216331+00:00",
   "attempts": [
     {
-      "country": "NO",
-      "keyword": "hair serum",
+      "country": "HU",
+      "keyword": "duong toc",
       "category": "beauty",
       "found": 30
     },
     {
-      "country": "MX",
-      "keyword": "skincare serum",
-      "category": "beauty",
-      "found": 30
+      "country": "NG",
+      "keyword": "dung cu nha bep",
+      "category": "kitchen",
+      "found": 13
     },
     {
-      "country": "SA",
-      "keyword": "hair care",
-      "category": "beauty",
-      "found": 30
+      "country": "LK",
+      "keyword": "organizador hogar",
+      "category": "home",
+      "found": 0
     },
     {
-      "country": "CN",
-      "keyword": "shampoo",
+      "country": "SI",
+      "keyword": "cuidado cabello",
       "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 87,
-  "unique_active_ads_observed_last_48h": 677,
+  "new_ads": 70,
+  "unique_active_ads_observed_last_48h": 688,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 619,
+  "groups_below_threshold_or_unverified": 638,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
