@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-24T07:20:15.732968+00:00",
+  "timestamp_utc": "2026-12-24T14:58:02.472002+00:00",
   "attempts": [
     {
-      "country": "HU",
-      "keyword": "crossbody bag",
-      "category": "fashion",
-      "found": 30
+      "country": "CN",
+      "keyword": "duong toc",
+      "category": "beauty",
+      "found": 28
     },
     {
-      "country": "NG",
-      "keyword": "comfortable shoes",
-      "category": "fashion",
-      "found": 24
+      "country": "CR",
+      "keyword": "dung cu nha bep",
+      "category": "kitchen",
+      "found": 2
     },
     {
-      "country": "LK",
-      "keyword": "jewelry",
-      "category": "fashion",
-      "found": 30
+      "country": "IT",
+      "keyword": "organizador hogar",
+      "category": "home",
+      "found": 3
     },
     {
-      "country": "SI",
-      "keyword": "casual clothing",
-      "category": "fashion",
+      "country": "PL",
+      "keyword": "cuidado cabello",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 60,
-  "unique_active_ads_observed_last_48h": 661,
+  "new_ads": 44,
+  "unique_active_ads_observed_last_48h": 620,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 612,
+  "groups_below_threshold_or_unverified": 576,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
