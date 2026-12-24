@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-24T00:57:18.535075+00:00",
+  "timestamp_utc": "2026-12-24T07:20:15.732968+00:00",
   "attempts": [
     {
-      "country": "KR",
-      "keyword": "kitchen gadget",
-      "category": "kitchen",
-      "found": 0
+      "country": "HU",
+      "keyword": "crossbody bag",
+      "category": "fashion",
+      "found": 30
     },
     {
-      "country": "FI",
-      "keyword": "vegetable cutter",
-      "category": "kitchen",
-      "found": 0
+      "country": "NG",
+      "keyword": "comfortable shoes",
+      "category": "fashion",
+      "found": 24
     },
     {
-      "country": "AR",
-      "keyword": "cooking accessory",
-      "category": "kitchen",
-      "found": 0
+      "country": "LK",
+      "keyword": "jewelry",
+      "category": "fashion",
+      "found": 30
     },
     {
-      "country": "IL",
-      "keyword": "coffee maker",
-      "category": "kitchen",
-      "found": 0
+      "country": "SI",
+      "keyword": "casual clothing",
+      "category": "fashion",
+      "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 0,
-  "unique_active_ads_observed_last_48h": 688,
+  "new_ads": 60,
+  "unique_active_ads_observed_last_48h": 661,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 638,
+  "groups_below_threshold_or_unverified": 612,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
