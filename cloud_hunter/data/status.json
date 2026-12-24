@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-24T14:58:02.472002+00:00",
+  "timestamp_utc": "2026-12-24T20:35:24.294933+00:00",
   "attempts": [
     {
-      "country": "CN",
-      "keyword": "duong toc",
-      "category": "beauty",
-      "found": 28
+      "country": "SI",
+      "keyword": "plant accessories",
+      "category": "garden",
+      "found": 12
     },
     {
-      "country": "CR",
-      "keyword": "dung cu nha bep",
-      "category": "kitchen",
-      "found": 2
+      "country": "VN",
+      "keyword": "coffee",
+      "category": "food",
+      "found": 30
     },
     {
-      "country": "IT",
-      "keyword": "organizador hogar",
-      "category": "home",
-      "found": 3
+      "country": "CH",
+      "keyword": "healthy snacks",
+      "category": "food",
+      "found": 30
     },
     {
-      "country": "PL",
-      "keyword": "cuidado cabello",
-      "category": "beauty",
+      "country": "IE",
+      "keyword": "tea",
+      "category": "food",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 44,
-  "unique_active_ads_observed_last_48h": 620,
+  "new_ads": 80,
+  "unique_active_ads_observed_last_48h": 629,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 576,
+  "groups_below_threshold_or_unverified": 589,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
