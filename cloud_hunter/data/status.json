@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-26T06:16:11.077496+00:00",
+  "timestamp_utc": "2026-12-26T13:28:24.797913+00:00",
   "attempts": [
     {
-      "country": "PL",
-      "keyword": "makeup tools",
-      "category": "beauty",
+      "country": "IL",
+      "keyword": "crossbody bag",
+      "category": "fashion",
       "found": 30
     },
     {
-      "country": "CL",
-      "keyword": "neck massager",
-      "category": "wellness",
-      "found": 29
-    },
-    {
-      "country": "IN",
-      "keyword": "posture support",
-      "category": "wellness",
+      "country": "UA",
+      "keyword": "comfortable shoes",
+      "category": "fashion",
       "found": 30
     },
     {
-      "country": "BG",
-      "keyword": "massage device",
-      "category": "wellness",
+      "country": "GB",
+      "keyword": "jewelry",
+      "category": "fashion",
+      "found": 30
+    },
+    {
+      "country": "PT",
+      "keyword": "casual clothing",
+      "category": "fashion",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 75,
-  "unique_active_ads_observed_last_48h": 818,
+  "new_ads": 72,
+  "unique_active_ads_observed_last_48h": 822,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 733,
+  "groups_below_threshold_or_unverified": 736,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
