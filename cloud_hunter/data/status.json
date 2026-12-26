@@ -1,26 +1,26 @@
 {
-  "timestamp_utc": "2026-12-26T00:16:31.910997+00:00",
+  "timestamp_utc": "2026-12-26T06:16:11.077496+00:00",
   "attempts": [
     {
-      "country": "PT",
+      "country": "PL",
       "keyword": "makeup tools",
       "category": "beauty",
       "found": 30
     },
     {
-      "country": "SK",
+      "country": "CL",
       "keyword": "neck massager",
       "category": "wellness",
-      "found": 30
+      "found": 29
     },
     {
-      "country": "ZA",
+      "country": "IN",
       "keyword": "posture support",
       "category": "wellness",
       "found": 30
     },
     {
-      "country": "BD",
+      "country": "BG",
       "keyword": "massage device",
       "category": "wellness",
       "found": 30
@@ -28,10 +28,10 @@
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 90,
-  "unique_active_ads_observed_last_48h": 743,
+  "new_ads": 75,
+  "unique_active_ads_observed_last_48h": 818,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 668,
+  "groups_below_threshold_or_unverified": 733,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
