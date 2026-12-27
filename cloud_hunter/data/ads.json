@@ -1,6 +1,1167 @@
 {
-  "updated_at": "2026-12-27T14:57:08.342114+00:00",
+  "updated_at": "2026-12-27T19:38:49.321591+00:00",
   "ads": [
+    {
+      "ad_id": "1006247668834341",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1006247668834341",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1sWPnDoDXFwkHX9L-SixSTFLQUdzvaY46Twk08IbrNsGLff1w60G9ztxO5-49_mrwJgQ1j7OPJ3jf21pwdjXTaMzvrplzQrglb597ekYEl69jS67klHmvm06FM&oh=00_AQWh5U8mCxYLu6M1aKR-4DRqS6xqQvzA-nOBwjqUqNNVlA&oe=6B337768",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA",
+        "ZA"
+      ]
+    },
+    {
+      "ad_id": "1950436729455742",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1950436729455742",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b24d43796e5d5ac4a5cadb8",
+      "image_url": null,
+      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3OQ-NWaOsGul3kSqgU3En76zTr76nJsBU23J8JSsxjj9DVnMukUHvbgn3uwDQ4fAZl4XqYHbk9YFnuvQHjjBwLVdXVJ4ZHEVtsIDGGmUfqXCDLsJBVnkN9EvBY&oh=00_AQU4nykVHCDma8IsfjTJ09oGV1e-r5t-8YY6Sk7dKG-Zrw&oe=6B337768",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA",
+        "ZA"
+      ]
+    },
+    {
+      "ad_id": "1150745387790193",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1150745387790193",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3O0UiGTjizyjFYWzdvTmlmnBWp0Q_-3QaccFUjagkDHpF13rTwiysErJLiKeSIQkun8KVLvVlhlNr10i3DJ5wGOdD9MuLT_YgesfIDZdE3pIugETkvW_49NFu8&oh=00_AQVqAgWNyI4Y1exEnGuaXrlvVudAbVvFfEUl_KHL1wQFvw&oe=6B337768",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA",
+        "ZA"
+      ]
+    },
+    {
+      "ad_id": "1179568835008692",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1179568835008692",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMdQhlqwbSJmNfcPEd0xq5HbGxKBz8ZvZRuDCxuEwC2iJpXaebu51no9MUWMHNrGw-Q-DDXN60r4JAmxXHronxzkt5z5T-zTwsr4UamrElBrg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=riVyvok_w_YQ7kNvwEvWif2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODQzMjEwNDU4NzUyMzQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4NjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7cfc3655a529809b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTk0MkY2QjE5QTM0NjYxQjgzNjY0Mjc2NDAxMTFFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY3N0JCMTA2OEIyMDQ3ODQ4MEU2QzFERDQxMDZDNTIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEqPrw166GBxUCKAJDMywXQJ00IcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5XZlbF0PpQsibeMsGlj2m7TMWs1gANdnp-WRX5l1hVuMuBLQ-Rg3jagl_Y6XEOXo4esi_Cow0Q9RfqfQRWdRPU385grP0dfHib64XmrCx5JJrNbZwddZnw-5FA&oh=00_AQUaJR4Xr2vHyjfe5FrBmqV88Cw9ROtESYKlWfOQKr-z2A&oe=6B3390E2",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "1546265680648300",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1546265680648300",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b24d43796e5d5ac4a5cadb7",
+      "image_url": null,
+      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMdQhlqwbSJmNfcPEd0xq5HbGxKBz8ZvZRuDCxuEwC2iJpXaebu51no9MUWMHNrGw-Q-DDXN60r4JAmxXHronxzkt5z5T-zTwsr4UamrElBrg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=riVyvok_w_YQ7kNvwEvWif2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODQzMjEwNDU4NzUyMzQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4NjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7cfc3655a529809b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTk0MkY2QjE5QTM0NjYxQjgzNjY0Mjc2NDAxMTFFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY3N0JCMTA2OEIyMDQ3ODQ4MEU2QzFERDQxMDZDNTIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEqPrw166GBxUCKAJDMywXQJ00IcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn5keSIwNKal7233pv7SmCdOO_4bT1VsBfFREBm-PfQTup3GUafw93xeTveekN0J8HTDVIvKLmTVoeaZhHlBjkdiv0_bIIhBvG_vYqGDKeBy-a7RErYxHHuHhI&oh=00_AQXSAx7xtFvji_x2xPIH_Fo2bAB0SIErgEuFP7JQ4aWuPQ&oe=6B3390E2",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "2798512583900882",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2798512583900882",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOozjzkr1HIQUUeKciCr4CAbtEcuHsXnLKgBpZs20QDRNKdoBWY_C0xqDpOGSzSeeEKgNGAyvPPRMiUhFNJa1ySI9aLwdwwijMVnl1P_okmoQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=1LgRTG7dVmwQ7kNvwGV38Fl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyNTE1NjUyODU3NTYzNDIsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3ODAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fed888681cffe9fa&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MDhGMkU5RTA1NTA0RUY3OUY0RTJBMkMwOTZCQUQzRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE5REZDRkE5NUZGMDQ1QjNBMjA3MEU4MDIwRjREQkVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbstt7QrPL_BxUCKAJDMywXQJvSzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0lX_Ie5nMN0FBU_aCge6VB9mxpKanOWsC4WuovWxYyFfZK4o44Q3pM1luhKlxcA5SOLeV-k9bc_LoRFRT8V7uluxxa77fj3qp-WS4BRwx7EDK-49QrblAQ0ERM&oh=00_AQWIelO7P-Y9ZEKoObPfCyblOElCWINrjntT_AfM4KyCbg&oe=6B339DC0",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "4475519439429804",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Gavin Rogers",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4475519439429804",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOdsb1Rvj5VWdgQvpiYDZ4XHm9Gf9dQA-480fNvMPstHGwi33fEu6NAKI86jilLMznBYgbP4qaCu0ynVhNp-mPO4RKV8RHE2_peSSwiVx_FwQ.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=yzjv5V79H1MQ7kNvwE6ctP3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDg0NjYxODMwNjc5ODIsImFzc2V0X2FnZV9kYXlzIjoxNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3MDcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7672e147d37f6fb2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80MzU3Q0I0QTAwN0U0MTM1OTY4NEQ0NEU4Q0M3OEY5RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlENjZCQjA2OERDOTQyNDI4OEZCRDFDNzNDRDAxMEJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACac5cSj8srIBhUCKAJDMywXQJqtdsi0OVgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0k7xqlvaU_K5pIuO6n_1s3WKACOYmXcsReUQFntnqSOPevFYhOV4PICfILqWGsIjIdlw7nsUf0dM8xJa-peZ__nqWmT4wDillT2KLXT9Q0QEswmf7Fd60BPgss&oh=00_AQV2AbdCBA04mBzC74xcU8mIrIxH4s0lGcBmgClixCYFnA&oe=6B33730C",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "3211686209030726",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Rebecca Clara Perez",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3211686209030726",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b29f569d91ece2150668bd8",
+      "image_url": null,
+      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux063Ug6TPmttcXJMReT_9In_vjSGut5iix4XsjYSW8_75ZpzcUzhSFYRyR2OVjMbETuRe86ZIGrycPobC8lH0xFS90kADONmgUn6zwCSGxEzLKmYruR8KmvZ3w&oh=00_AQW0lou3sELKdaEZs5lQDc97M0xNNcCH9z-TYti6UYnNYQ&oe=6B337768",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "1153882580970090",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Leah Phillips",
+      "source_country": "UA",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1153882580970090",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
+      "image_url": null,
+      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7fR09dmgvatceJBf6-Fzzxkg6uAq3FFdq54mVdg0x2qIPI_8uExGd3TK6uJMJNPa3dSpr7aCO4h6MfMdWMrvlR6jccmr4664sd6A6X5jDtnKR3RaXE-VV5juc8&oh=00_AQVF086RC4LuLyahjDgkXPi7sSK_R3sD-n7Gk2VpEEdiEg&oe=6B337768",
+      "first_seen": "2026-12-25T00:44:06.466083+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE",
+        "UA"
+      ]
+    },
+    {
+      "ad_id": "940939855283285",
+      "product_name": "source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
+      "product_key": "title:source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
+      "category": "home",
+      "advertiser": "Alibaba.com",
+      "source_country": "US",
+      "ad_url": "https://www.facebook.com/ads/library/?id=940939855283285",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&cid=201951502",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/371073839_609774564663020_236545064580478677_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OvoriMRr4lkQ7kNvwHWJA5R&_nc_oc=AdrbFGq_B-MzqxxGJAUh_RHdLw5Qs5iW-jjlMXkF6qrNsKEpCNB5Yj_n0yhIfl9TY1Y&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=ZfDdh6_4uRsm-fU_hMV7oQ&_nc_ss=7d389&oh=00_AQZbq6zWB_5k30lawXp4NtkmaoKvsZXJiIs0qEv1j20ooQ&oe=6B363071",
+      "video_url": null,
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE",
+        "US"
+      ]
+    },
+    {
+      "ad_id": "1835938797612524",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1835938797612524",
+      "category": "other",
+      "advertiser": "iHerb",
+      "source_country": "US",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1835938797612524",
+      "landing_url": "https://www.iherb.com/",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMtCm4ppgDJqN8EOfFM8QhHs14fwX306gnWnDpxEhAN5yQnWMHgjdJ-I5O2RuMu8YXlJm25ADzDJAnrqTL9Qa_v1LyTrK1ugyk0uY-UlffXZQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=YpSScbLe05cQ7kNvwGS_w-v&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODAxOTY5MDI5MjcxMzAsImFzc2V0X2FnZV9kYXlzIjo1MzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce9d434abc8a384e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RTQ0NUM3NkJCNjUyOEQwRjU5MUY1Qjg2MjU3MTNBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNDhDNEE3QzNEQjRFNjBDMDcyRDI3Q0ZBNkNFMUE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07LvAjMWpBhUCKAJDMywXQCXwIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=ZfDdh6_4uRsm-fU_hMV7oQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U347ZEvzh9sgGiKAAQugMsFOhOG4Imw1QAn8cus_8pUBMhmnVFaNfWpZZRRX2mP5kKKGJK1Uv4KRkAZICoKkJ9oQgqmAdN3E7XUvzwcSx-Ef9MDAamy82uL0NFA&oh=00_AQYO7GKc_HuCtwFUxqeZb5QEZW2yJaXlpM1jSDc7aXwWsw&oe=6B364352",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE",
+        "US"
+      ]
+    },
+    {
+      "ad_id": "4440214929528908",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:4440214929528908",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4440214929528908",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0Go_cHoh35Hs-pOrPa45N6yyy_H_zicyKkY5M6qjMSXAFnGSzYTn17BOIJPjGp3UpIlDXkiWjNPTySbSnqo__x96vzuCnpwFz3xfxvYxLbHs5wOwkJ0jin8-xE&oh=00_AQbEsPjyVWNXNyYGX_JXVy_0Tk2ELTgwYa5crM8dl6m53Q&oe=6B36450C",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1345858650664910",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1345858650664910",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1345858650664910",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3eXoHhMu_oKUXuZLZRuTKm17rwSsxgkmKeIj3yXeNOzTDmmdLVLbY4cBkl-L78J3e-OT-fm-Cm3hAlU4L3-61gqYbfr3k8pP7ipxRV-qe6gqIopAhT_V4TCm_s&oh=00_AQZ9_JADIz3IH9ye5jpCzC4Q_YOJMpxZ-ntU__8nn7slJQ&oe=6B36450C",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "954313893590454",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:954313893590454",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=954313893590454",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwZXeLFKwzMj6w4rs8J000n3ZtrDGn9pzuFdsyJWhGLI765gMNkZnK5HkFmeSslxBQ9FXhI92Bv0vwmUXdNDs6ruOc6KBRo5vtoO0Zri3lB5yE5wI40SpsMJrmY&oh=00_AQbkMF-_-x2_A3TXFBTDy0u0lDp7iN2cUbjnFSG9ZKzytw&oe=6B36450C",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "2314611546004338",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:2314611546004338",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2314611546004338",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-8EZthmU_YQ1DOmlPeQh8StfyxjA28f6yFTEc2YvBzkF4SMeUDJXK8VdZfH4qyUrMpsHZKB72PlLg7ITg1_gfQinS9TEGXZYMK5s1S4q7MbN0Qbjf9PgXKv1eM&oh=00_AQZmVZrYGXQZcw-yP_x9UZdw3xAWueVsgK3bwP3LpGDSaA&oe=6B36450C",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1101659782211363",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1101659782211363",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1101659782211363",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=4h_x_L4lR3oQ7kNvwElr3LP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoyMTgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8yTau7UV4O1h5y8mejm90M9Dbvyk7r3AY8XP7d-7EW0L3K7a6-ravX1VlGO86nriMZRsvs63cXsFx0OeGojO8gz_eaiztr1rP9VYOvoeWiaC_bY2Dksl-BZj8E&oh=00_AQZrobHcLxLEGcR8sIo9t1yeb0FDnN32gcZVbe4TOMfTXw&oe=6B36306E",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1389133515882737",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1389133515882737",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1389133515882737",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=4h_x_L4lR3oQ7kNvwElr3LP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoyMTgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8qeCPSMopDcHHByIvgsccr6VoQuELyxzAFnbLYeE9X1zxzwjGXe1OPjRmUITN_AHMn6EMFISOirZWaJk3_2bW59i6iIKSGSKvo1Ys7DUQK46ZyAwCE2DRGGO0Y&oh=00_AQagmpwggj9rALGActR7DrQL7Q7_ojBE6wEq-Yu70II1Qg&oe=6B36306E",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1449622317090610",
+      "product_name": "maldives resorts special offers early booker deal huvafen fushi",
+      "product_key": "unverified:1449622317090610",
+      "category": "other",
+      "advertiser": "Huvafen Fushi Maldives",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1449622317090610",
+      "landing_url": "https://www.huvafenfushi.com/offer/early-booker-deal/?utm_source=facebook&utm_medium=social&utm_campaign=eme-earlybooker-june22",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/722224814_2167149360728919_5035253090572642673_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C9ZndbKYa9sQ7kNvwGkBw_O&_nc_oc=AdqouLC41eCARKuDeSjaZks2baCs0dSqrdqD9NGFLq_YU7Eq_v4QouPg1MebrqxzOFQ&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_ss=7d389&oh=00_AQatx_deMXcg5sweb9u29mK8qINVCfRHz7qCJInfPzzbPw&oe=6B365821",
+      "video_url": null,
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1193745806639165",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1193745806639165",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOw62wm7aEqQ94IUlFLNeZqJwGBTs6V1EFHlZmJzZoQDDHcmFF6_hXRUUJ2tCAOiptdeoKfMRg8_ABAObBLYJQlz1U6xL2ug5tlLBVaviQfUQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=ZTrcYMyibEwQ7kNvwGT1Nhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5Mzg5NTg5ODc0ODYxMDYsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8751aab7e2cf940e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQ0U5MUNBODZGN0E0NzkxODcwOTkyQkRGQjE3QTBCMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IwNjM3QjlDRDBBMzQ2NjBCQ0Y0RkY0NjUwRDE5RjIzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0jveaot7xBhUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyIKJqqmsJOneRDzKF2OqaSqPp27S2PH1CZPvHCMSFV0Esuze8SMn3cDa6sOZm0-zWflO9wPSdTAvYgTC0mGoeqqQd4KdRD5-wrljn0SapGoWO5kbervQz8aRNg&oh=00_AQZml_VDuyj2zBAsyZHYocYodMdJu3QFSiF7GuOfcY-THg&oe=6B364CB4",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "2119251579463355",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:2119251579463355",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2119251579463355",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMnbcKNDqqGuaC5w8f8ACo5TRS3G-TmVt6jKOKbPwEA1_3sPYizJvhRcFOi6mYFyJngCLDdHJUew5YWoJrH0hHmib1Sj4zq8HJ0v2Xm0HZSBA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=vjxC9YQFbDoQ7kNvwERSTPW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNzk0NDk1Mzk1NDQ1NzUsImFzc2V0X2FnZV9kYXlzIjoyMjUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=59b06b8b41de1b0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QTQwNkM2OTY4MTc5RDgyNzE0MEU2NTM1OEU0NjI4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkyNDEzOTU3QUNFNDRBNzRFMDg3OUNERTUwQjcxQTg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-l-K51IzfBxUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxkLRNwUlPsOpwjR_cbs_wzFjBA1tAkyTphGbXty7nGvOro0Uv-1JrqBSG0D-waOVJz34rnp7OyRCi2sSd3YvRLwObCeNkaS2_xYQOWfdzd7JcfYropccUI_UlA&oh=00_AQbOXcVmVC5KztsN7-El-ueEXfxI5w-h_2p9iMz44N6WXw&oe=6B3645FB",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "4134993996803101",
+      "product_name": "look strong again",
+      "product_key": "unverified:4134993996803101",
+      "category": "other",
+      "advertiser": "Michaelll Fitness",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4134993996803101",
+      "landing_url": "https://betterme-chair-yoga.com/first-page-generated?flow=4190&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id=120253222815930072&utm_content_id={{ad.id}}",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO4I6WPjjg3K_ttWKsfAPtRJVgT7czH1XNSM1rQFU83-aJ0iN2GsAkcXahWlCezi_b5tWvpshf_nvFhxmUD5-Iz-wUxcoHkuNXKFV46-en9fg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Qh5wrAE5EiYQ7kNvwHOeybL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5MzAzNDM5ODcxMDY2MzAsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6c2901329e2362f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83Nzc2RDU3RUU0QzQ0OTQ1OUVEMUUzMUUwNDU1NUJBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2ODE1QjkwMTA5NTQ2QzA4MDcxRjJFOTAzREQ2RUMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaMzZLTkKj7DRUCKAJDMywXQEGMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2yPeo--unsfxi4lnGIWRolg9Zmp4PaRgpx7oLL1_Ng1e-lYq0ZY5HH1_2tFtkcMIdxE2L4yEc72YAJli6NYSRGGEOvIH39D0VsTF95Nmmx2Isjo3rhx-vag79s&oh=00_AQaCI-qkfOHmrhaOvhkgMN6BooGjCiTcrDfSoCwMgyiKgw&oe=6B364DDD",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "2475323149940028",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:2475323149940028",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2475323149940028",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNWamY5SbNeHCac54P6oGjmlamlqdUKgYPmzVe5TvwqD7WKfhMAdvqG6W6O0Yk8kVoJaIAvpV5JEqqibN2bhjB1llv0Q3EhlmJu7kVgz-a4FQ.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=z-j4rfOg2DYQ7kNvwG_t6i0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTg4NDI4OTgwMDc3MjksImFzc2V0X2FnZV9kYXlzIjoxMjMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b06ff1875b0c613f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NTRCOEZFNUY1MUUxMzlEMUU1MjRBNTYwNjgwOTFCN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0NDY3QTlFMTBDMDg0MUY0MjQzNDZDMEQzMDc0Qzk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbimrj31cWEBhUCKAJDMywXQDZhBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1bAMF8kF9n242o1RsHBa2a8-kzOC7T4c2Qu7qcAaoDI7BOk4XHlZJ_lzbrlUKWIffehcrOFgMPdnJm5KPlDpaUkaeq8QxzwHjRh_MZbIeuyzg869jPCuKyBc1I&oh=00_AQb5HqFe4ngUEU9tgjSpo2MIOXbLLPdkZslAhQhfigGhlg&oe=6B36322D",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "954967484346960",
+      "product_name": "unidentified product",
+      "product_key": "unverified:954967484346960",
+      "category": "other",
+      "advertiser": "Huvafen Fushi Maldives",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=954967484346960",
+      "landing_url": "https://be.synxis.com/?_ga=2.250861318.1253160976.1713419575-144917172.1691990842&_gl=1*gv0dmh*_ga*MTQ0OTE3MTcyLjE2OTE5OTA4NDI.*_ga_SGYWRW7BG6*MTcxMzQzODA5MC4xMTguMC4xNzEzNDM4MDkwLjYwLjAuMA..&adult=2&agencyid=44444444&arrive=2024-09-29&chain=16065&child=0&currency=USD&depart=2024-10-09&hotel=75445&level=hotel&locale=en-US&productcurrency=USD&rooms=1&theme=RBE&utm_source=facebook&utm_medium=social&utm_campaign=eme-huvafenlongstay-sep24",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/724958268_1534072108069744_3691699925116194095_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LXZ888x3w8sQ7kNvwG5mNSY&_nc_oc=AdoI8BQNI7g1hv4C3OSM8zq3-qm9fDXjzG63Kf_5DyPGRsbFdEdCms4eGb8DsPhvOu8&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_ss=7d389&oh=00_AQadrSzT_9IyNZsRgZm7oanRlKv8ADPOC8ujLYvGFI4Odw&oe=6B36470A",
+      "video_url": null,
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1063693246530283",
+      "product_name": "tone your body with pilates",
+      "product_key": "unverified:1063693246530283",
+      "category": "other",
+      "advertiser": "PilatesJoy",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1063693246530283",
+      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
+      "image_url": null,
+      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNlRN70bOMd3Xca8VzwuQZklg4B6oOfRMrnBLTdGkWQzJ98oZ9H_igA6N66HwWUAwR7jsAiEkJejc9qWURsaw7eCmkmhIutd1a2pywVhyjYg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=bV1mTtaUUeMQ7kNvwH7C8Q2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjY3NDMyOTM2MjMzNzg3MSwiYXNzZXRfYWdlX2RheXMiOjM0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4813ae7c5d5d1e3f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QTQ5Nzc3NDhFRjgwODRFOEJBMkRBMEQ3RTI2NkNBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVCNDVGNENDRjM5NUEzMzFDQTMwODNCRTQ4QTlBRkJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaewdShkdOyAhUCKAJDMywXQDfdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Y6_2OPvakujuU52e6n5KAMiiaJU7VVXS20t12hmhGRJVqnzKl06YNhmz9CdgyxK9X5i_FLRLq_XVHqnjdvVirNi7ata655jPYgohIC-2TIl-4EfDl6Esn0v5M&oh=00_AQaNi4aKbtdfSwrAcS0WtdUS-JWTNjjDGZZwum522tkPpQ&oe=6B36437A",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "2344165346153398",
+      "product_name": "the strongest person alive is a cleaning lady",
+      "product_key": "title:the strongest person alive is a cleaning lady",
+      "category": "home",
+      "advertiser": "Alexander Lee",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2344165346153398",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b2cc9ba6b9f53063acf34cb",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=9bMNBwjHe5sQ7kNvwHZ9K-P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-wdXJKDEEI7_A3mxeycAozpB47z8A--qz1g0BeTd_gFBKgF5BHzYqJc2jEbwE_5-gBqv3YhO0gZWvppWl6Ia5zBNGAvsTA8WKYPd-_ZVaKyCHgfBOUHo6XNGDM&oh=00_AQZuflN4LXgWaZ1u7gL5jGESml0ys_3seJi2qQj5l5bi2w&oe=6B3652A8",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1914604269713063",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1914604269713063",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN4BVyrmNijRtTv8F0M4mYlQ8qFWaPOyTXYUggvM-KCE11IYwgylSDZnHiPJUDE6zytaj5wndnmNQR4OjEGdAnyRRN-4viij_PxSI3kE1VyBw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Jf_paCQk6DkQ7kNvwFu2C28&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjk4NTU2MDc4ODYzMDksImFzc2V0X2FnZV9kYXlzIjoxMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=98c6b48a7628ec2b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNTdFMzU2MDY2MDg0MzA1Qjg1OTZGRkJGOEE3MURFRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JCRURGREYwN0YwMzRFMkFBNjAxMTRCQjJDQjZBODNGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKx8T21oL2BxUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1SLPW-htYuhdOyoFqJ-hxaZkjtTC6nHV4E6NWFm85BUj-ASdo_5teZMKXj3I3Yrll1yNDnr68eYALVrCfGbav16W-dxVUPFMgae9czCoWfdJj86Mj9cbQ3zeTg&oh=00_AQZyZIG3MUGw9HGX89RaxEECpFN8_ZTpuAPmOzPyKasnZQ&oe=6B36596E",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "984765887830370",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=984765887830370",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZI-LvgpcXNk_SR0Hh2oY7k3UuylJkLPOrRyg2WkCEKNcnVUE_cEaVzvV2ZsGQURoe9_182MLg8ooB87xOBzx73-tuEIOtm4ShC2_tKkMUog.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=pYZCHfaqbJwQ7kNvwE-zkN1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MDg2MjI4MjQ2MTUwNjIsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=eea99873a4b340fd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NDM1OTRFMTI1RDA0NjEwQUYxNjQ2MkU5ODlEMTlEQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFFN0VBQTBFN0ZEMjQxNzlBRkMwRTZFQzY4MDU2MkI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasss-AlsLbBRUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5usY_vP4r4jwjgFVOOIhlbr4zoAT0yK_EEFMM7iT0w_5QX6ocYMMdpTIENmSuFzfPh_UGA2gMNI0clHd1qZgBCFtxwuABrJk0DiuF8qpJYHYGxS65aOD4T5Y0A&oh=00_AQbc1mKNQnuqy_GRfG014kqMQZIBefrNRYAw1JQhl5ApJQ&oe=6B364181",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "1191068886836747",
+      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
+      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
+      "category": "sport",
+      "advertiser": "FCW2 0918",
+      "source_country": "PE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1191068886836747",
+      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
+      "image_url": null,
+      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOUIXK3gC-Bgf66N6_g1en8qKOKKtfapN6nxfUpLVPUnoVyOJykm2cmG8OwtW9vH9PfOd_Spj2a5i_RTR2MTSdz8ct6CPvRQ8P3CZNon3PcHw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=65Bvs_MagD8Q7kNvwGfptn_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzNjM4NDM5MTc3Mzg0NDksImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a184909d35ebb10a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FRTAzQjQwMjI0OEM0OTM5QjA3MDk3MEQwMTlFRDM4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZCMzhENjg5MkYxODQ2Mzc5MDg2NDRBQzE4MzA5MkJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaix6vQ6fmyCBUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U61fV3Zavu2y7sKN1MlvCxXhTVuUN-2teJTlSzCYVa-RYPjJXHTlhLLlhs3wHHlvQBJ-wCKif1_TXIDJGNgwRQnrCe61YqSlmXxnhY2vEMLR1Jz5x_ITGh5WPv0&oh=00_AQbo55wA1RCpCccku6-7oDYuCbLPZIGrrkgQYc17lh5qWg&oe=6B3645D2",
+      "first_seen": "2026-12-27T01:42:19.445747+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT",
+        "PE"
+      ]
+    },
+    {
+      "ad_id": "956177785330658",
+      "product_name": "caption this 1 day old otter pup sleeping on mama",
+      "product_key": "unverified:956177785330658",
+      "category": "other",
+      "advertiser": "Sun Gazing",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=956177785330658",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-iad6-1.xx.fbcdn.net/v/t42.1790-2/10000000_289596022736493_5194184751188218283_n.?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nYDXB3QCkFYQ7kNvwF7aOL3&_nc_oc=AdoR46ZBSA3arnRNm1mVFMPsSNN4jFMUXgdz9Ovb25-9sJlZjGkvL9pDqTjUeTObPD8&_nc_zt=28&_nc_ht=video-iad6-1.xx&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_ss=7d389&oh=00_AQa-TNcUOZuwdFL7WVWOja6IL0KVF7W5qjSYyPTglFkfkQ&oe=6B3726CF",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "2039608263367277",
+      "product_name": "unidentified product",
+      "product_key": "unverified:2039608263367277",
+      "category": "other",
+      "advertiser": "iHerb",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2039608263367277",
+      "landing_url": "https://www.iherb.com/",
+      "image_url": null,
+      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMtCm4ppgDJqN8EOfFM8QhHs14fwX306gnWnDpxEhAN5yQnWMHgjdJ-I5O2RuMu8YXlJm25ADzDJAnrqTL9Qa_v1LyTrK1ugyk0uY-UlffXZQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=JnqTit-wE5YQ7kNvwFEunnW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODAxOTY5MDI5MjcxMzAsImFzc2V0X2FnZV9kYXlzIjo1MzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce9d434abc8a384e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RTQ0NUM3NkJCNjUyOEQwRjU5MUY1Qjg2MjU3MTNBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNDhDNEE3QzNEQjRFNjBDMDcyRDI3Q0ZBNkNFMUE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07LvAjMWpBhUCKAJDMywXQCXwIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw9ix_pixLqWHDTdMbkbRH0_-4f6I-nqqPGfidoRxWcFqCvtYJck1U9HSd9X49vYLApP09R2tEH5Jqtlzy0B56Ty2lTzPxm9AAom232aN7DGG0_AsDG0X7RIP7k&oh=00_AQbYAUE8dj9pY9fe7NQ08GR8YzOOPtYnqEDSr4TA6zaCfw&oe=6B372452",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1610326477192828",
+      "product_name": "complete your look today",
+      "product_key": "unverified:1610326477192828",
+      "category": "other",
+      "advertiser": "VeyesBeauty",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1610326477192828",
+      "landing_url": "http://veyesbeauty.com/",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/782615968_1043659744944391_3086500513075013121_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6vvr-ZVPxxMQ7kNvwGH9L3S&_nc_oc=Adog_aSXeJ6VuQs650P-TWsE5c0OfSs6DDPXqNz1Ln2XsZzUCEn-jsAogGAeM288_JY&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_ss=7d389&oh=00_AQav9_TyjxoFdWEoKHLHftK30q1QX5S0sn86ph3qy-K-Og&oe=6B3722C7",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "996551753500223",
+      "product_name": "unidentified product",
+      "product_key": "unverified:996551753500223",
+      "category": "other",
+      "advertiser": "Monster Legends Community",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=996551753500223",
+      "landing_url": "http://itunes.apple.com/app/id653508448",
+      "image_url": null,
+      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPUcEYXFxVD44NHfosIJ8Q4CvYpodEd4Okpi2GsdK21r2NTESiRqOjtcGY7QQcmlBornQ64bHWrEbgcaLH8B2HI-wBbx1uEZo_v-j7rbGZ2gA.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=v76FsBhimhUQ7kNvwHcgBaT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMTMyMzU2MTgyODE5NzgsImFzc2V0X2FnZV9kYXlzIjo0OSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a9d1514a0f3fc1a8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQTg2QUNCRUJCMEQ0QzQxODc5MzREOUI0RDUzN0VDN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNENjI3RkM4QUFCOTQ5OEZBMEJGMTY4ODlCODkzODgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb056HZ6576AxUCKAJDMywXQD4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyT9yiAIOk4164RK1EfVGQvRLIy07NubCiw4hE7gSAQ7HWfSfNndKChM5ej2bw9BD_7w90jjARzaHj5l68SN8s57CQLYDXbS16ztU0Qy6B_fxkPurTC8gQLg3c4&oh=00_AQZjUkusHN0jVQ-jXeR4e49nCBpsWgTrgljaHCam0FXyVQ&oe=6B3754BC",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1139362785259643",
+      "product_name": "get ready to battle",
+      "product_key": "unverified:1139362785259643",
+      "category": "other",
+      "advertiser": "Monster Legends Community",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1139362785259643",
+      "landing_url": "http://play.google.com/store/apps/details?id=es.socialpoint.MonsterLegends",
+      "image_url": null,
+      "video_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPzHkFra5SweuipVQAYflPj5AubiEAoUj6jl7ayWKzrLc7-7IKVs9DoGJg4uApgybxcquEocKRz_PfXBuEqPA1GEQRThpaO2J20t6lFok2bQw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=Gt3HMq8XWFUQ7kNvwEX9LFo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMzI5Nzc0MzgzNzcxODgsImFzc2V0X2FnZV9kYXlzIjo1NTYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cf7aa8f4eecf9379&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NTRFMUUzNERGNzQ2NTU1Qzk3NTJEM0RCQzUyNjU4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dDamxUeDc1R1NGbUtaa0NBSzZTVmk4dTRnMDhidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIk9jj3diwBBUCKAJDMywXQD4Yk3S8an8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1hUqiQoHd3_BBEjY-xQZcCq2AZWpOQzI3o3hf9QIig0Ha1KVbl8zZZcb6n7ixwO7lMpaKPdwOR5kQw7I8gjKrrmWiQB1_XsB_TMbHSRdAHNReq7JeyQ9qU29XQ&oh=00_AQZXa3Sgdql2Em191eA_Nv_pimzG6oWyVILrR5We7B8kIA&oe=6B372911",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1634202101585523",
+      "product_name": "download to unlock all",
+      "product_key": "unverified:1634202101585523",
+      "category": "other",
+      "advertiser": "Cinematic Reels",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1634202101585523",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tool.ai.drama.short.movie.watch.series",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOVmlqPK2rg8R8SspeWhTOPHsw3OdTGRWQRCosVUQbTM9WabUnCrDFJEG9cUiJVFXclb9SZMu7J0KaDx8aM0CJJzbc-h1rWRWLEknVsq2Z9Dg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=178l5OEFPCgQ7kNvwFFQWi2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjQ3MjQyOTAzMDM5MTIsImFzc2V0X2FnZV9kYXlzIjo0OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEzMjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6ec9bf80a5266269&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zNjExODkyOTFCQkY0MDJCOEI3OEE1OTZCRDYwNzE5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU1N0U2M0Y2Mzc4RTRGNUI5QTVEMTY0MDEyNjdGOTAzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQ3tn8yLv_AxUCKAJDMywXQJSsIcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0v-8xxIbXH6YOLZH_Dufp_NTYwBRV8dnPuponMNhTMeQ345-n7isSu3I2PLLDGIoZgJAM7EHWxsufbSofLcGZ6dttt1gXy2oRyOATJUkQbO6q8HR5eEyAaC47M&oh=00_AQbDrmPwblXabLZiG575FIXrh9pWzDtKmHvbJusVR4hCxw&oe=6B37330E",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "28827352996848752",
+      "product_name": "will you save innocent lives",
+      "product_key": "unverified:28827352996848752",
+      "category": "other",
+      "advertiser": "Elvefa Organization - الوفاء",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=28827352996848752",
+      "landing_url": "https://care.elvefa.org/baby-milk/",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOol4j2KyBMT3pffbh9Y0StinWQNK4pudTmpGQlaJotCGCVbfto65924_y0HQf6V8cn-SWE-6eHaojUbd9KABG0LRn0HlCzvgNREP_VTU9JLQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=cQfefJar2wsQ7kNvwGpDheB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NzIxNzE1NTQxMzM2NzEsImFzc2V0X2FnZV9kYXlzIjoxNjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3a3e8f6ae713ba8b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjRERDVCQkJEQkU0MzgzOTI0MjhBMEZGNEJEMDM4NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEZDOUVDQTdDMUVDRTFCQzA2NDg1RjI1MUIxNjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO2rj_-vGlBhUCKAJDMywXQDf3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwskjFR0spDw2UVB5pRXvAJ5LMSI1FgRs_Er1UB9p69Fk95aMWpgo-5_qtFLOf9dXSghzWYBcI2noXvXjYg4LG8HDSbIXlVkYMelR0-8MYBrA5wnELwCl3jvrek&oh=00_AQYPvBnHE9Z1W7fCA6YV0XVP89xvPNf1-vcEspH5l0oiaA&oe=6B374EDB",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "5340874286138974",
+      "product_name": "will you save innocent lives",
+      "product_key": "unverified:5340874286138974",
+      "category": "other",
+      "advertiser": "Elvefa Organization - الوفاء",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=5340874286138974",
+      "landing_url": "https://care.elvefa.org/baby-milk/",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOol4j2KyBMT3pffbh9Y0StinWQNK4pudTmpGQlaJotCGCVbfto65924_y0HQf6V8cn-SWE-6eHaojUbd9KABG0LRn0HlCzvgNREP_VTU9JLQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=cQfefJar2wsQ7kNvwGpDheB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NzIxNzE1NTQxMzM2NzEsImFzc2V0X2FnZV9kYXlzIjoxNjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3a3e8f6ae713ba8b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMjRERDVCQkJEQkU0MzgzOTI0MjhBMEZGNEJEMDM4NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwNEZDOUVDQTdDMUVDRTFCQzA2NDg1RjI1MUIxNjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO2rj_-vGlBhUCKAJDMywXQDf3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_dRueeBiOStl42Ri83LvWpPJh64SCZ7aJSDk27JXgxdO-IT9kJP8LGJqcIN887703RQJP6wM9jutdWyjJncE5XK81o1Apj6I7EnjG6eigtqL6u2zkMc40YyOJ8&oh=00_AQaKdJLsrxxoRERoX0w4-W6hJYa2xIUGph-ffqiwswgtPw&oe=6B374EDB",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1098286193110244",
+      "product_name": "prescribing information",
+      "product_key": "unverified:1098286193110244",
+      "category": "other",
+      "advertiser": "XOCOVA® (ensitrelvir)",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1098286193110244",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1651194329698010",
+      "product_name": "continue watch",
+      "product_key": "unverified:1651194329698010",
+      "category": "other",
+      "advertiser": "Hayden Arthurocl",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1651194329698010",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.drama.streaming.video.watch.app",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMIL4YC-dvnOS0CTJ7bZ_gldaovjiWqVyrZotBoa5i5NVGTSrhRDWWue7OIUkQwCZ55rrROHETe_ch-RtFfwKCYCRmKdwAmOeRm_-ANNx0QSQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=oXCo5uCANXIQ7kNvwGhxktk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzg5Njk2NDUyMjA0MjcsImFzc2V0X2FnZV9kYXlzIjoxMDQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo4MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e81b12109a34aad7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQxNTU5ODRDMzJCRjI2MThFNTQxQTdBMkZCQUZCQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMwNEVBQjgwQ0RCMUU1QkVCMEMwODNCM0VDQkYyRDg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWieiR4fiFBBUCKAJDMywXQIn5EGJN0vIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2UecKqz7ddPen3jFtVHy1_vreMDHihnumjBr1T2vKTpT625PyFIxlGiBco2Guu4dxL3WVT51nsMZILgTPs8pDngAlXZyqY0WOkPadICa5JBJ-Z1chYvPuOLhd0&oh=00_AQYOxX2uJodi1qAWbphRKZZtHNmC9Xy02s6FbDnKem8SpA&oe=6B374C4B",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "4694517097435027",
+      "product_name": "kick-start your ai journey with promuse",
+      "product_key": "unverified:4694517097435027",
+      "category": "other",
+      "advertiser": "ProMuse.ai",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4694517097435027",
+      "landing_url": "https://promuse.ai/onboarding",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPN5IkH6lVMHM7kQvxneRoKsuU-hUmQsga6KfixrjpiWp-MDikA5_f4rZvEulH1RhlQzryLK_JIBwonvq2b6vY6b9caJitHjwHiEStCy6MOqg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=X79Jui_YNtYQ7kNvwEw-d3T&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwNDU5Mzc3MTYwOTgwMTYsImFzc2V0X2FnZV9kYXlzIjozMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjY5NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5b8ba3905fcb8f6d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzI4QjAxMDVFRjU0NDgzODU0QjEwMEJGNTYyOTBFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc4QzJERkEwNDVFQjRBRjI5NTIxMzI2OTJCNjIzRjRCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAz-fsn7GiBxUCKAJDMywXQIW_U_fO2RcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7BZS_thwB5Myvy7_rLxisAniYTFBc9nN1sP3BZ1rpAQdr0uflUclD1jmuJahBcNXg_6RYDXAAtOoBv39RmETznnWy38dMJ4McE4FJn0KwewSe4fpm7XfwpxelY&oh=00_AQbvYIZ7iOQzK-LtjHGB9fTdPpZlL5wlkNgiUHq9JWyyjg&oe=6B37565D",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1753844002500018",
+      "product_name": "a little friend to love cuddle and care for",
+      "product_key": "title:a little friend to love cuddle and care for",
+      "category": "vehicle",
+      "advertiser": "Babeside",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1753844002500018",
+      "landing_url": "https://www.babeside.com/collections/best-seller?ids=df36e95b-b0bf-4f99-a907-f4ace2d9cf31&show_page=first_page",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/802457475_28191810817113277_2513445020209193291_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wd6vLiT64aQQ7kNvwGF6RvJ&_nc_oc=AdrQwRfyma2Iwt4kRrU8SRzmU2AE5F1lDSIjR_qgaxKCy9fs4YnVgSKy2MDOVYtoZ0M&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_ss=7d389&oh=00_AQaAYOPqAghO46zHCs711LC-DXgMuM0J08zei_sIvHsM_A&oe=6B374ADE",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "2355960298145408",
+      "product_name": "shop smarter with the alibaba b2b app explore millions of products connect with global suppliers",
+      "product_key": "unverified:2355960298145408",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2355960298145408",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/780161645_1901694570801841_1412676233141382614_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=5oXs7b-Z5wYQ7kNvwHcz_96&_nc_oc=AdpOkKSZj7QJzwSxkI5tCTy1s3azxDWcXPrL1uGC7fOwx6T__sbVa8fQilynGTb5kgQ&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_ss=7d389&oh=00_AQahAF93Dulo9tG-veQzKJQgNVulI0UGIqyuTsDJe3QcrQ&oe=6B375710",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1089122957479595",
+      "product_name": "just when you think you know what happens next everything changes",
+      "product_key": "unverified:1089122957479595",
+      "category": "other",
+      "advertiser": "Mini Drama",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1089122957479595",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.reel.drama.app",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPSaOUNbluTuj4lo2cHK-V2g-XDaOxW31jbWIQqzGl3264wZxezxDWKOK_DiqdJqK4JGg00uCxFZ0-2cD4MywjZgwFGbYgAGZbQgUU3CBJmZQ.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=PVTMube1FOIQ7kNvwFtrg8Q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2ODI3NzA0MTM1NzgxMjEsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEyMTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2d559d452b4edb0c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80NjM4RUM1NjQxMTM0ODhBOUNFN0RBNUE0MTE3OTQ3Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzU4RUUyMkIzNzc2MTQ5MzBBNjVDRjcyM0VEMjBBMzUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSnuvLkJ79BRUCKAJDMywXQJLs7peNT98YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxBycL1xoOPxPnQ1KEjUDN3lBnMfwpqcZWBKmqELto7OA5JH9fxSK-R94yX1_5yff79FnogO8yLCyo42YYv7MImK7EQF_hCzt4p_HRVDycigXUGfUOtIhk2whds&oh=00_AQZk37Jg8cqAQ0pIEzDrT33J2HnGVwMn72xQn0OC9bZ3hg&oe=6B3726FB",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "826348220087147",
+      "product_name": "unidentified product",
+      "product_key": "unverified:826348220087147",
+      "category": "other",
+      "advertiser": "Venicci",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=826348220087147",
+      "landing_url": "https://venicci.co.uk/upline-3/",
+      "image_url": null,
+      "video_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOxG3uD259CdN_07WVv6H7zaH9tHcpliPMMewMy0C7m7MHagKFb0BbjwIY0IlA4ASKbl9qcct7SQeL14qwdXPgMe9cAtizZ0XQjwhNT8XalZw.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=V3DEXLfdtp4Q7kNvwFx1Uwp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNDA0LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjgyMjc5MTIyMDkwMTE3MiwiYXNzZXRfYWdlX2RheXMiOjI1NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e290c2cd28a96cbd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MjRGRjVCQjlCMEQyQjNBMEUwN0Q4MjYxOUNGMUZCRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZFNEI4MzM5MzBGREMzRTdEMjAyNEI4QUYzMjcwMTlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo1JGn4JT2AhUCKAJDMywXQCIUeuFHrhQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2bU_x507n3ChB7X3hNSQsW-oAm-jHHGHr5ODYZoYgJrMl1tYmicV80NQeFbejvGxNZjJduqnXdUlNG6bgO_hpUqh2CBaUN0teWjPpfei5xJsRNhy7ebmKRNPy8&oh=00_AQZ2FSNuBfH8HMPFps3qz9wS12Sy3IpCG-EIJY0IBjcIWw&oe=6B3749ED",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1074192252044161",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1074192252044161",
+      "category": "other",
+      "advertiser": "Tile Home-Match Puzzle",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1074192252044161",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.tile.home.match.puzzle.game",
+      "image_url": null,
+      "video_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPCM9AfcqSux0VlUU1IAM_KhN84DMJ_nfe9e3W6zlESzFtOZXMrMsbSBnBM1-RLTdyvHL4OQu56JmhH0wDZeBFMxZs7mmkz7DxkcX8CvtmaUA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=_ITLw23DvYQQ7kNvwG9gFVL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NDEzOTM2Mjc1OTc4MjAsImFzc2V0X2FnZV9kYXlzIjo5OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ff7a8e931b264dda&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDRENzA2NUE2NzRDRDAyNEFGNDc4QzM0OTY0MUFBOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJENEM4NzFGODVFQjRCMDdGNUE3REJENzBBQkUxMzlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4r-DB17XqBRUCKAJDMywXQE21P3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwWR4Vii85UDkatMFEAJ8USfOJsYaB4YX0F14RUjgvWLMEf1LDrgRphLsVuBfEl8zl1CCIw7QHbhaQe6UV6U3yo9PO1zO4fxS2n98kHhJ1RTarL71P0BtlvNf7k&oh=00_AQaSyhC2qnZqNFwQ8HMN_xouEPrtQkAo8632DnooeC4nKw&oe=6B373D27",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1866121794534668",
+      "product_name": "which dragon are you",
+      "product_key": "unverified:1866121794534668",
+      "category": "other",
+      "advertiser": "Dragon City",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1866121794534668",
+      "landing_url": "http://play.google.com/store/apps/details?id=es.socialpoint.DragonCity",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPSLIAwa6CKzvoiTGn5GI2rdxBCs99XWl37QXGCF6Wjxm_L_jco90Kci8w9xE6QAavISNhxaHK7gM2HcacT1iBcUyz2RqebBYSfuHOCw5j4Dw.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=mTVEE7Z6lLAQ7kNvwFl89o0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzE2LmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MTE1Njc5MTQxNTEwMzEsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9e0b709d56df6837&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80M0RCQzhENUU4M0U0OUMxOTJGNjYyMjg3QzlDNEQzMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRBNzZBMUU2NzZEMTRCODJBMjdDNjFEOTMxOUQ2NDU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbusZ3J6rCvBRUCKAJDMywXQD4QIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxlYZlEsoGte-BcV_Oq6Ai8-IczUKnGiSvEBH56zvEmhEALXqoPWXrhjYMUHjoTtVLYB4-1gT2ARcQlPR5vVgz2qRUiXxz2BJ0XTPcMDweSfZShE2EILTm3op0E&oh=00_AQYaWkk6ac6Y2kSUZxbJoab1WfZBpJ24fRgEJt3u2PhRXQ&oe=6B372293",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1527880285758800",
+      "product_name": "continue watch",
+      "product_key": "unverified:1527880285758800",
+      "category": "other",
+      "advertiser": "Hayden Arthurocl",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1527880285758800",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.drama.streaming.video.watch.app",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNFJIrUB27ntU987bc9-mB_aXPBqbjD7MX1WOt_OVjo2iPesWKY9RBjU67YwYsxOqd9RlK5mUO82ZdW1opbh4zLe1QlIFNFtalmOLs5QmrBgQ.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=Hihm4TY1ME0Q7kNvwEBaKDE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MTAyNzY0MjM5Njc4ODQsImFzc2V0X2FnZV9kYXlzIjoxMTEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo3MDAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e0ec5a7ab2795b40&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83NjQ1Q0I2N0JBNTZCRUZGQTRENTExNkFBMjk5QUU4MF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMwNDEzRTUxOUVDOUU3MzdCOEMxQ0E1N0ExNTA5NDgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYksmU8qiBBRUCKAJDMywXQIXgzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_qI5iPFbedc4a05VJWTI7d9FxGKynYxoyqaKXVhX71_8RzOV2akFKrR5X0JX34kOs_bJjmvLT47efJgNcV7K5YdaD9pdiG-oY_XtWcd7BBSdROK3hg9NRDBLMY&oh=00_AQa3-YJlVkKAX4nbQ82qJcRyH7Y3nFTSkmaz0YHFjxqCJw&oe=6B373E15",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "996297593075729",
+      "product_name": "mafia boss meets his secret twins he has no idea",
+      "product_key": "unverified:996297593075729",
+      "category": "other",
+      "advertiser": "Fr-Ty9",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=996297593075729",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.zyhwplatform.shortplay",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO5dWUlXuezqJlf0BST8guqG6SZerGzb9oq9PmeV2bXRqIDkZQTBbVhTXh3wuPAF9oZLM5y3jSXwFT_WYnpPxFqcOBpoJp9Pnvp-u1yrwG1Yg.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=I1nEkP2v8_8Q7kNvwEqv4Pc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzMzE3Mzg0ODkwNTc5NTUsImFzc2V0X2FnZV9kYXlzIjozMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1NjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8a5f3fc665821a12&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENTNBOUQwQzg5MzA0RjIxODMyMDM2MjYwRjM5QURDOV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk4ODMzOEM5QTY1MDQxMTQ5QUM3N0UxQkFCRDNCMDVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGypf5sM3dBBUCKAJDMywXQJiCiDEm6XkYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwRcpD2ef91FFMir_JrIsUJFr5J-OPl6XGIcY8o46phR4X4h1cwDuljCpFAmtCZ3PvshQCeC5NjauYAByiNIdRUJKtkHxMLTzY8vGh1UJXLzIifpOneIwvgwEFE&oh=00_AQYfrQ3XHVki2XMugwVT1cFLQ3tQKaelLS8I9F1fO8yPUw&oe=6B37320B",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "923405057229448",
+      "product_name": "watch free episodes on pocket saga app - valid for limited time only",
+      "product_key": "unverified:923405057229448",
+      "category": "other",
+      "advertiser": "Pocket Saga - Romance & Drama",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=923405057229448",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.pocketfm.toons",
+      "image_url": null,
+      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNXE0h2hp4C5pKQEOShFD1i7yGPKTTK946y2BsullUq3uFOufqWvYW3Bwls3-y6F682f5WGqstk7O1nzc0OOGPJx3FXmmAuYtAK96VjCPngEA.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=DFRD9d9FJbYQ7kNvwHAyPFn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzNTUwNTY2NTUwMzEzODksImFzc2V0X2FnZV9kYXlzIjo4NywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIxNzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6bffe694621ff1b5&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENjNFOUJFN0JGOTc0MzAxOTMwRDBDNUE4QTQ5RjVDOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVDRDNGMkE1MjA4RDQ3NzI4NjhFNTMzMkFDNjg3RUYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwSIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRhpcHRjX2RpZ2l0YWxfc291cmNlX3R5cGVGaHR0cDovL2N2LmlwdGMub3JnL25ld3Njb2Rlcy9kaWdpdGFsc291cmNldHlwZS90cmFpbmVkQWxnb3JpdGhtaWNNZWRpYRUAACa68cq1q_quCBUCKAJDMywXQKD-VP3ztkYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8UcrIJKPcp8ibEABGHYmt2BWoZHsjxrgknuK_Sfv6GinZ6qat7zX_sDPmW2q6Ibep5YyYFPO_AFQER2Whw_YHYAz7kk_TtFdSkP2KwyvrrdEzR4dBTtqraZl_c&oh=00_AQbPO6aKUkv-Aq5qeEYoVRANDqnp0I-jFpLD7Opig0QUYQ&oe=6B374F41",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1138335379031108",
+      "product_name": "continue watch",
+      "product_key": "unverified:1138335379031108",
+      "category": "other",
+      "advertiser": "Julie Holler Jacqueline",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1138335379031108",
+      "landing_url": "https://play.google.com/store/apps/details?id=com.vibeshort.visualnovel.android",
+      "image_url": null,
+      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNKatJ7xgWPOi4BmQQFEYilvc6yZbP9O64cEKgjNIe8CdKHW3kQkSGC4IVtWddWLzhhcgenXM7d18uov2SA7XTE9mkPT9YtdDpeMpFjQE-MnQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=ycl51vKrLbsQ7kNvwFXZ4IG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MTM4OTQ5Njk3NTk1ODAsImFzc2V0X2FnZV9kYXlzIjo2OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjkyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=2007e46ecf5989d7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNzlFOEVCOUVCRDE0NUM2QTQyRUMxMzhDMUJBOENERF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0UzMzM0OEUzNDY5RjREMTVCOUFGNUFBOEFBRDEwM0VEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa43ajVyu64BhUCKAJDMywXQIzYzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2i_LOJUJ5XrLQoJP9e6O4PR5-sOBssIuaZkdtae3Dc5WTk5lGVShGioPQaA2kovE4zMx_o8xAXv4SpEtabUvxIyuKNU8PEiL_gdJ9YVrqzaLL3sRjsU-H8t0HA&oh=00_AQYVM_oj_NhsFK0FI41SGjR7dwGHA6GbqPVgIw9ERHD4kw&oe=6B3740AF",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "2556214351508885",
+      "product_name": "see full prescribing information for bavencio bit ly bavenciopi",
+      "product_key": "unverified:2556214351508885",
+      "category": "other",
+      "advertiser": "BAVENCIO® (avelumab)",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2556214351508885",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "26881676701432097",
+      "product_name": "unidentified product",
+      "product_key": "unverified:26881676701432097",
+      "category": "other",
+      "advertiser": "International Elephant Project",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=26881676701432097",
+      "landing_url": "https://www.internationalelephantproject.org/donate/help-baby-elephants?referral_source=FBAD202503IEP3&type=r",
+      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.35426-6/637178290_1164379275607015_4139417164634959278_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rezFuAvUuuwQ7kNvwFeXhkw&_nc_oc=AdpQub41WeE9_U4dL5RnwOJ4xxtYy119sIwMinKlC0rQdWqsjz8TSe12Kv7vEu-T5lc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_ss=7d389&oh=00_AQZxRLOVnHT2lPdx-4ZIGzs5HzYzacnaMWV5UJFW13vxsw&oe=6B374401",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1092340380292147",
+      "product_name": "see full prescribing information for bavencio bit ly bavenciopi",
+      "product_key": "unverified:1092340380292147",
+      "category": "other",
+      "advertiser": "BAVENCIO® (avelumab)",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1092340380292147",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "4737991233105216",
+      "product_name": "download to unlock all",
+      "product_key": "unverified:4737991233105216",
+      "category": "other",
+      "advertiser": "CineDrama",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4737991233105216",
+      "landing_url": "http://play.google.com/store/apps/details?id=com.emera.tool.ai.drama.movie.short",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOqgvkJ07dKgoASv4eY5u9gyP4rjkwx1vwzJyzIQSfSODAIEze7qVOf8w9V1dPkuVzXUSzCdAV207ISkJl2J_-l9nHRFg6ltLNBSHLnRhwTKQ.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=u5dJlpZ4g5oQ7kNvwH_mC4O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5NTA0OTA1Njg2MjI1MzQsImFzc2V0X2FnZV9kYXlzIjo5NywidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzNzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b4608d0705ae95ef&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xMTQyQUZFRDg0MjUwRDAyMkY3MzVBRENGRDdBMjI5RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZDNDlEMDE0NzlGNDM4QTQ3NEJCQjg0NzhGMkI2ODhCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaMh4zkk929ChUCKAJDMywXQJVuIcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2ukFlHjunjo9XAClj3QjaPGtyXc5e99R94TtLf-wwhjr1S3OPG5kJiub6sZI-TC74G-qI6L-ELhScb5-ggnCbUS1GGVb88PD0VLnTPe_Hmxj_7t663769o1neU&oh=00_AQb1jjbTOoBceY7RFwNCAR0bE6RtMccUNNn7w59RvkJ_mQ&oe=6B3748D6",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1665432755132459",
+      "product_name": "chapters - interactive stories",
+      "product_key": "unverified:1665432755132459",
+      "category": "other",
+      "advertiser": "Chapters Choice Game",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1665432755132459",
+      "landing_url": "http://itunes.apple.com/app/id1277029359&cms_atid=695a32284d62b601f58e0faf",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNvSV7P7LOFHwaKarR69pia_Q6s6Okb0W7T7fVSFFN0sZDQwOmuL0xDiAU_sBrt8hYxQSeUy94bcIdcHkkl2QOTVZkghGkHEuk_BIOULDGpYQ.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=kc_iGwL-yi8Q7kNvwGPTBCd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4ODM2Mzk3NjYxNDU1MDAsImFzc2V0X2FnZV9kYXlzIjozOSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d1f96f33df8a5a86&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNEMzQzUyRTU2NUU0QjYxODRBOUFFNDhFRTNCQUUxOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0NjIxNDMzNTA2MDQ4QzhBMTI4NjYzNEJDQTNFNkJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa456ryocrYBhUCKAJDMywXQE3IcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2Ax-r61aR64vIy_Iw9gzbm73tTsAAEMUDpcbu0AjDJ2r6752cXdEgfOYL8Qk7ykbgJ8mOJ6sPPRCh1CnIQOjtBPBlRJk05CDSappGEL3GvqDxsovOqFs_6T6zI&oh=00_AQZOzkIa298UtM8sOexHuIgce2Z82I_n8NMRKbYxELpaag&oe=6B373CC4",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1835330630927843",
+      "product_name": "pearl is a good girl three jobs a dying mother zero luck talia voss is the opposite a mafia que",
+      "product_key": "unverified:1835330630927843",
+      "category": "other",
+      "advertiser": "DramaBox-new drama&movies30",
+      "source_country": "IE",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1835330630927843",
+      "landing_url": "http://itunes.apple.com/app/id6445905219",
+      "image_url": null,
+      "video_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNJE1x64krio17mJjKyJaQtdr8DzErUO51fJSgCyksg4I3pBeRqjLCQ-fvJt-NooYRyaw-QydbfTnXamHE6Uh2Gw0Ug-GkTCzjlAMiCYs0V8A.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=bWkd3pE3amwQ7kNvwETyeqJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4ODI2NzEzNzkwMzQ0ODg1LCJhc3NldF9hZ2VfZGF5cyI6NDIsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNzA3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f8a5830b8cac5202&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zMjFBMkRDNzc5Mjg0RTJGOTBEMkEzRDMwNzQ3NTIwQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NBOTY5MjEzMERERTRGQThCNDNEQjc4MDFCNUEyQjYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqup-4yu-0ZhUCKAJDMywXQJqvVP3ztkYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=kcL4cnJaNRXab8mqmGJrRA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-hgCRYwXXvkEdcm1nSTbgN__GDRLLihxaeYzEkwK0b3Om72Hd-0ZMyKDTDZaDPeXIv5siC79IW8HSkjA14dvN9h7ZpZhIG6NOQIQ3uXr6x5oNL_66h7uLiEaC8&oh=00_AQaH0ORRDYMc5gCZNu7InJhLi5oWwYg0HTK0ctjlBcfufA&oe=6B372B56",
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IE"
+      ]
+    },
+    {
+      "ad_id": "1990558048585102",
+      "product_name": "your next practice begins with the right foundation",
+      "product_key": "unverified:1990558048585102",
+      "category": "other",
+      "advertiser": "Manduka Europe",
+      "source_country": "LT",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1990558048585102",
+      "landing_url": "https://eu.manduka.com/",
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/848090917_2087045248679004_5194249723422779406_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=NUI33nYq2_kQ7kNvwFswT9a&_nc_oc=AdpIskDdea6oVbQZ5ac5ytu5ZI11KWotfcyX8yxjAOMECwoqurjqTCOiGoI9O2X6TgU&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=p46rqls-z9SfxfZALDxY9g&_nc_ss=7d389&oh=00_AQY6cDD5hWm9BQzaVbDmQCgo9grQTXriGgK9X7PAN63UAQ&oe=6B375817",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT"
+      ]
+    },
+    {
+      "ad_id": "2242419642974177",
+      "product_name": "cold weather smart diabetes care",
+      "product_key": "title:cold weather smart diabetes care",
+      "category": "vehicle",
+      "advertiser": "Sinocare Global",
+      "source_country": "LT",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2242419642974177",
+      "landing_url": null,
+      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.35426-6/980302411_1568593308426820_7838561498112837505_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Es-0oBZgt-EQ7kNvwGMWqWa&_nc_oc=AdonDcHhsaz-N7Zjm6qWt3VAFVwsufPTOQZviQh8A9IW0DFx_qGLNPXFNAk4ScQQZJE&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=p46rqls-z9SfxfZALDxY9g&_nc_ss=7d389&oh=00_AQb9gnTNyM-X8nom_Dkg_yauyJ0Mn8l75qFyLXShOZoJHg&oe=6B37250E",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT"
+      ]
+    },
+    {
+      "ad_id": "29615308084785356",
+      "product_name": "cold weather smart diabetes care",
+      "product_key": "title:cold weather smart diabetes care",
+      "category": "vehicle",
+      "advertiser": "Sinocare Global",
+      "source_country": "LT",
+      "ad_url": "https://www.facebook.com/ads/library/?id=29615308084785356",
+      "landing_url": null,
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/982424574_1155505183918413_2269151590627906340_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=exxAUZKud28Q7kNvwFNbFYL&_nc_oc=AdoL51LmtCVGEtWD1yDvlyT7tUro9z8t9iVK7YgnQV4iOxBHebpAHyh4YgH4TOguXUQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=p46rqls-z9SfxfZALDxY9g&_nc_ss=7d389&oh=00_AQbtNjWlejDhYtMYml6HBSzyD-dfQha0b3om8-o7sgZpIQ&oe=6B372F12",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT"
+      ]
+    },
+    {
+      "ad_id": "2080385915974458",
+      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "sport",
+      "advertiser": "Alibaba.com",
+      "source_country": "LT",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2080385915974458",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.35426-6/868417268_1131035266184628_6528923429157407112_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TjPgXHhkWigQ7kNvwGcEhm6&_nc_oc=AdpFKbqY9B6ZT4gSm_7m5ReA0zS27sVvme67y9Ggrr2LLN06lMXpHf-ejCYQmnLR2oQ&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=p46rqls-z9SfxfZALDxY9g&_nc_ss=7d389&oh=00_AQYMDUggKAupXYzs3MqOyGX-mZMD2Vclgr9U8UwtRIhf_g&oe=6B37271A",
+      "video_url": null,
+      "first_seen": "2026-12-27T19:38:49.321591+00:00",
+      "last_seen": "2026-12-27T19:38:49.321591+00:00",
+      "active_checked_at": "2026-12-27T19:38:49.321591+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "LT"
+      ]
+    },
     {
       "ad_id": "2139084513359547",
       "product_name": "đăng nhập tặng 1000 vé quay",
@@ -1348,69 +2509,6 @@
       "is_active_observed": true,
       "source_countries": [
         "FR"
-      ]
-    },
-    {
-      "ad_id": "1006247668834341",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1006247668834341",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1sWPnDoDXFwkHX9L-SixSTFLQUdzvaY46Twk08IbrNsGLff1w60G9ztxO5-49_mrwJgQ1j7OPJ3jf21pwdjXTaMzvrplzQrglb597ekYEl69jS67klHmvm06FM&oh=00_AQWh5U8mCxYLu6M1aKR-4DRqS6xqQvzA-nOBwjqUqNNVlA&oe=6B337768",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T07:52:18.167310+00:00",
-      "active_checked_at": "2026-12-27T07:52:18.167310+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA",
-        "ZA"
-      ]
-    },
-    {
-      "ad_id": "1950436729455742",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1950436729455742",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b24d43796e5d5ac4a5cadb8",
-      "image_url": null,
-      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3OQ-NWaOsGul3kSqgU3En76zTr76nJsBU23J8JSsxjj9DVnMukUHvbgn3uwDQ4fAZl4XqYHbk9YFnuvQHjjBwLVdXVJ4ZHEVtsIDGGmUfqXCDLsJBVnkN9EvBY&oh=00_AQU4nykVHCDma8IsfjTJ09oGV1e-r5t-8YY6Sk7dKG-Zrw&oe=6B337768",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T07:52:18.167310+00:00",
-      "active_checked_at": "2026-12-27T07:52:18.167310+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA",
-        "ZA"
-      ]
-    },
-    {
-      "ad_id": "1150745387790193",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1150745387790193",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3O0UiGTjizyjFYWzdvTmlmnBWp0Q_-3QaccFUjagkDHpF13rTwiysErJLiKeSIQkun8KVLvVlhlNr10i3DJ5wGOdD9MuLT_YgesfIDZdE3pIugETkvW_49NFu8&oh=00_AQVqAgWNyI4Y1exEnGuaXrlvVudAbVvFfEUl_KHL1wQFvw&oe=6B337768",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T07:52:18.167310+00:00",
-      "active_checked_at": "2026-12-27T07:52:18.167310+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA",
-        "ZA"
       ]
     },
     {
@@ -3205,46 +4303,6 @@
       ]
     },
     {
-      "ad_id": "1179568835008692",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1179568835008692",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMdQhlqwbSJmNfcPEd0xq5HbGxKBz8ZvZRuDCxuEwC2iJpXaebu51no9MUWMHNrGw-Q-DDXN60r4JAmxXHronxzkt5z5T-zTwsr4UamrElBrg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=riVyvok_w_YQ7kNvwEvWif2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODQzMjEwNDU4NzUyMzQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4NjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7cfc3655a529809b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTk0MkY2QjE5QTM0NjYxQjgzNjY0Mjc2NDAxMTFFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY3N0JCMTA2OEIyMDQ3ODQ4MEU2QzFERDQxMDZDNTIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEqPrw166GBxUCKAJDMywXQJ00IcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5XZlbF0PpQsibeMsGlj2m7TMWs1gANdnp-WRX5l1hVuMuBLQ-Rg3jagl_Y6XEOXo4esi_Cow0Q9RfqfQRWdRPU385grP0dfHib64XmrCx5JJrNbZwddZnw-5FA&oh=00_AQUaJR4Xr2vHyjfe5FrBmqV88Cw9ROtESYKlWfOQKr-z2A&oe=6B3390E2",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
-      "ad_id": "1546265680648300",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1546265680648300",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b24d43796e5d5ac4a5cadb7",
-      "image_url": null,
-      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMdQhlqwbSJmNfcPEd0xq5HbGxKBz8ZvZRuDCxuEwC2iJpXaebu51no9MUWMHNrGw-Q-DDXN60r4JAmxXHronxzkt5z5T-zTwsr4UamrElBrg.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=riVyvok_w_YQ7kNvwEvWif2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5ODQzMjEwNDU4NzUyMzQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE4NjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7cfc3655a529809b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83OTk0MkY2QjE5QTM0NjYxQjgzNjY0Mjc2NDAxMTFFQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY3N0JCMTA2OEIyMDQ3ODQ4MEU2QzFERDQxMDZDNTIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEqPrw166GBxUCKAJDMywXQJ00IcrAgxIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uzn5keSIwNKal7233pv7SmCdOO_4bT1VsBfFREBm-PfQTup3GUafw93xeTveekN0J8HTDVIvKLmTVoeaZhHlBjkdiv0_bIIhBvG_vYqGDKeBy-a7RErYxHHuHhI&oh=00_AQXSAx7xtFvji_x2xPIH_Fo2bAB0SIErgEuFP7JQ4aWuPQ&oe=6B3390E2",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
       "ad_id": "1701068728407957",
       "product_name": "the strongest person alive is a cleaning lady",
       "product_key": "title:the strongest person alive is a cleaning lady",
@@ -3285,86 +4343,6 @@
       ]
     },
     {
-      "ad_id": "2798512583900882",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2798512583900882",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOozjzkr1HIQUUeKciCr4CAbtEcuHsXnLKgBpZs20QDRNKdoBWY_C0xqDpOGSzSeeEKgNGAyvPPRMiUhFNJa1ySI9aLwdwwijMVnl1P_okmoQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=1LgRTG7dVmwQ7kNvwGV38Fl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyNTE1NjUyODU3NTYzNDIsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3ODAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fed888681cffe9fa&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MDhGMkU5RTA1NTA0RUY3OUY0RTJBMkMwOTZCQUQzRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE5REZDRkE5NUZGMDQ1QjNBMjA3MEU4MDIwRjREQkVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbstt7QrPL_BxUCKAJDMywXQJvSzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0lX_Ie5nMN0FBU_aCge6VB9mxpKanOWsC4WuovWxYyFfZK4o44Q3pM1luhKlxcA5SOLeV-k9bc_LoRFRT8V7uluxxa77fj3qp-WS4BRwx7EDK-49QrblAQ0ERM&oh=00_AQWIelO7P-Y9ZEKoObPfCyblOElCWINrjntT_AfM4KyCbg&oe=6B339DC0",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
-      "ad_id": "4475519439429804",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Gavin Rogers",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=4475519439429804",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOdsb1Rvj5VWdgQvpiYDZ4XHm9Gf9dQA-480fNvMPstHGwi33fEu6NAKI86jilLMznBYgbP4qaCu0ynVhNp-mPO4RKV8RHE2_peSSwiVx_FwQ.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=yzjv5V79H1MQ7kNvwE6ctP3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDg0NjYxODMwNjc5ODIsImFzc2V0X2FnZV9kYXlzIjoxNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE3MDcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7672e147d37f6fb2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80MzU3Q0I0QTAwN0U0MTM1OTY4NEQ0NEU4Q0M3OEY5RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlENjZCQjA2OERDOTQyNDI4OEZCRDFDNzNDRDAxMEJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACac5cSj8srIBhUCKAJDMywXQJqtdsi0OVgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0k7xqlvaU_K5pIuO6n_1s3WKACOYmXcsReUQFntnqSOPevFYhOV4PICfILqWGsIjIdlw7nsUf0dM8xJa-peZ__nqWmT4wDillT2KLXT9Q0QEswmf7Fd60BPgss&oh=00_AQV2AbdCBA04mBzC74xcU8mIrIxH4s0lGcBmgClixCYFnA&oe=6B33730C",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
-      "ad_id": "3211686209030726",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Rebecca Clara Perez",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=3211686209030726",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b29f569d91ece2150668bd8",
-      "image_url": null,
-      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux063Ug6TPmttcXJMReT_9In_vjSGut5iix4XsjYSW8_75ZpzcUzhSFYRyR2OVjMbETuRe86ZIGrycPobC8lH0xFS90kADONmgUn6zwCSGxEzLKmYruR8KmvZ3w&oh=00_AQW0lou3sELKdaEZs5lQDc97M0xNNcCH9z-TYti6UYnNYQ&oe=6B337768",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
-      "ad_id": "1153882580970090",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Leah Phillips",
-      "source_country": "UA",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1153882580970090",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid={{cms.atid}}",
-      "image_url": null,
-      "video_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=4qxjC7X8F5YQ7kNvwH2VyNX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zSbT6iovJ20QUqfVf0Ql0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7fR09dmgvatceJBf6-Fzzxkg6uAq3FFdq54mVdg0x2qIPI_8uExGd3TK6uJMJNPa3dSpr7aCO4h6MfMdWMrvlR6jccmr4664sd6A6X5jDtnKR3RaXE-VV5juc8&oh=00_AQVF086RC4LuLyahjDgkXPi7sSK_R3sD-n7Gk2VpEEdiEg&oe=6B337768",
-      "first_seen": "2026-12-25T00:44:06.466083+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE",
-        "UA"
-      ]
-    },
-    {
       "ad_id": "4547330492163938",
       "product_name": "unidentified product",
       "product_key": "unverified:4547330492163938",
@@ -3374,25 +4352,6 @@
       "ad_url": "https://www.facebook.com/ads/library/?id=4547330492163938",
       "landing_url": null,
       "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "940939855283285",
-      "product_name": "source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
-      "product_key": "title:source personal care household cleaning on alibaba com alibaba com-world s leading b2b marketplac",
-      "category": "home",
-      "advertiser": "Alibaba.com",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=940939855283285",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&cid=201951502",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/371073839_609774564663020_236545064580478677_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=OvoriMRr4lkQ7kNvwHWJA5R&_nc_oc=AdrbFGq_B-MzqxxGJAUh_RHdLw5Qs5iW-jjlMXkF6qrNsKEpCNB5Yj_n0yhIfl9TY1Y&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=ZfDdh6_4uRsm-fU_hMV7oQ&_nc_ss=7d389&oh=00_AQZbq6zWB_5k30lawXp4NtkmaoKvsZXJiIs0qEv1j20ooQ&oe=6B363071",
       "video_url": null,
       "first_seen": "2026-12-27T01:42:19.445747+00:00",
       "last_seen": "2026-12-27T01:42:19.445747+00:00",
@@ -3707,25 +4666,6 @@
       ]
     },
     {
-      "ad_id": "1835938797612524",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1835938797612524",
-      "category": "other",
-      "advertiser": "iHerb",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1835938797612524",
-      "landing_url": "https://www.iherb.com/",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMtCm4ppgDJqN8EOfFM8QhHs14fwX306gnWnDpxEhAN5yQnWMHgjdJ-I5O2RuMu8YXlJm25ADzDJAnrqTL9Qa_v1LyTrK1ugyk0uY-UlffXZQ.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=YpSScbLe05cQ7kNvwGS_w-v&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3ODAxOTY5MDI5MjcxMzAsImFzc2V0X2FnZV9kYXlzIjo1MzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ce9d434abc8a384e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RTQ0NUM3NkJCNjUyOEQwRjU5MUY1Qjg2MjU3MTNBMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQxNDhDNEE3QzNEQjRFNjBDMDcyRDI3Q0ZBNkNFMUE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07LvAjMWpBhUCKAJDMywXQCXwIMSbpeMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=ZfDdh6_4uRsm-fU_hMV7oQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U347ZEvzh9sgGiKAAQugMsFOhOG4Imw1QAn8cus_8pUBMhmnVFaNfWpZZRRX2mP5kKKGJK1Uv4KRkAZICoKkJ9oQgqmAdN3E7XUvzwcSx-Ef9MDAamy82uL0NFA&oh=00_AQYO7GKc_HuCtwFUxqeZb5QEZW2yJaXlpM1jSDc7aXwWsw&oe=6B364352",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
       "ad_id": "2179749539594125",
       "product_name": "prescribing information",
       "product_key": "unverified:2179749539594125",
@@ -4008,329 +4948,6 @@
       "is_active_observed": true,
       "source_countries": [
         "CZ"
-      ]
-    },
-    {
-      "ad_id": "4440214929528908",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:4440214929528908",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=4440214929528908",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0Go_cHoh35Hs-pOrPa45N6yyy_H_zicyKkY5M6qjMSXAFnGSzYTn17BOIJPjGp3UpIlDXkiWjNPTySbSnqo__x96vzuCnpwFz3xfxvYxLbHs5wOwkJ0jin8-xE&oh=00_AQbEsPjyVWNXNyYGX_JXVy_0Tk2ELTgwYa5crM8dl6m53Q&oe=6B36450C",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1345858650664910",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:1345858650664910",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1345858650664910",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3eXoHhMu_oKUXuZLZRuTKm17rwSsxgkmKeIj3yXeNOzTDmmdLVLbY4cBkl-L78J3e-OT-fm-Cm3hAlU4L3-61gqYbfr3k8pP7ipxRV-qe6gqIopAhT_V4TCm_s&oh=00_AQZ9_JADIz3IH9ye5jpCzC4Q_YOJMpxZ-ntU__8nn7slJQ&oe=6B36450C",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "954313893590454",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:954313893590454",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=954313893590454",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwZXeLFKwzMj6w4rs8J000n3ZtrDGn9pzuFdsyJWhGLI765gMNkZnK5HkFmeSslxBQ9FXhI92Bv0vwmUXdNDs6ruOc6KBRo5vtoO0Zri3lB5yE5wI40SpsMJrmY&oh=00_AQbkMF-_-x2_A3TXFBTDy0u0lDp7iN2cUbjnFSG9ZKzytw&oe=6B36450C",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "2314611546004338",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:2314611546004338",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2314611546004338",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMGZeb66xOYKBxsdWmX1Sq65riQ3ShtAfrwm5fE2z9xVEL-JEbp4eYkk-JkSoZptszY3N23KfSUaks8Ss_ICqj09tnyob9dV4vU7nkQgxgRFA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=RT7wUg9-aKYQ7kNvwEaVpH-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMTI3MjQ3MTQyNzgyODQsImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1bf8512e0d752271&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GNDQyMUIxNTA0QTk4NTlCMDJDOTg5REFDM0NEMTk5N19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y0NDE1MEQ4RDg5MEQ2RTFGRTg1NkRGRjYyQUIwODk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYtvCc772nBBUCKAJDMywXQDqUOVgQYk4YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-8EZthmU_YQ1DOmlPeQh8StfyxjA28f6yFTEc2YvBzkF4SMeUDJXK8VdZfH4qyUrMpsHZKB72PlLg7ITg1_gfQinS9TEGXZYMK5s1S4q7MbN0Qbjf9PgXKv1eM&oh=00_AQZmVZrYGXQZcw-yP_x9UZdw3xAWueVsgK3bwP3LpGDSaA&oe=6B36450C",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1101659782211363",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:1101659782211363",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1101659782211363",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=4h_x_L4lR3oQ7kNvwElr3LP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoyMTgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8yTau7UV4O1h5y8mejm90M9Dbvyk7r3AY8XP7d-7EW0L3K7a6-ravX1VlGO86nriMZRsvs63cXsFx0OeGojO8gz_eaiztr1rP9VYOvoeWiaC_bY2Dksl-BZj8E&oh=00_AQZrobHcLxLEGcR8sIo9t1yeb0FDnN32gcZVbe4TOMfTXw&oe=6B36306E",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1389133515882737",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:1389133515882737",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1389133515882737",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOW4VwBjgbOhNhSNj_XE4rHF-OCvVm-ckOiWe-hkU4s62pASol3RZWR2jmxI-1n9YYMSqbHs-6yYgaP4cBwDS7Z2irrJ4221UK6mubN4lVKdw.mp4?_nc_cat=102&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=4h_x_L4lR3oQ7kNvwElr3LP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ4MTAzMzg5OTI1MjY1MzEsImFzc2V0X2FnZV9kYXlzIjoyMTgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=51b56c7da738415&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDQ0REExQTdDODFGQjBDRDNFNjZCNzk2RkZFMzBCOF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdENDEwNTdCQzc1Q0VCOUM2RDI1RTFCNEU4MkZEMzk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG07Cuyr6LERUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8qeCPSMopDcHHByIvgsccr6VoQuELyxzAFnbLYeE9X1zxzwjGXe1OPjRmUITN_AHMn6EMFISOirZWaJk3_2bW59i6iIKSGSKvo1Ys7DUQK46ZyAwCE2DRGGO0Y&oh=00_AQagmpwggj9rALGActR7DrQL7Q7_ojBE6wEq-Yu70II1Qg&oe=6B36306E",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1449622317090610",
-      "product_name": "maldives resorts special offers early booker deal huvafen fushi",
-      "product_key": "unverified:1449622317090610",
-      "category": "other",
-      "advertiser": "Huvafen Fushi Maldives",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1449622317090610",
-      "landing_url": "https://www.huvafenfushi.com/offer/early-booker-deal/?utm_source=facebook&utm_medium=social&utm_campaign=eme-earlybooker-june22",
-      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.35426-6/722224814_2167149360728919_5035253090572642673_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=C9ZndbKYa9sQ7kNvwGkBw_O&_nc_oc=AdqouLC41eCARKuDeSjaZks2baCs0dSqrdqD9NGFLq_YU7Eq_v4QouPg1MebrqxzOFQ&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_ss=7d389&oh=00_AQatx_deMXcg5sweb9u29mK8qINVCfRHz7qCJInfPzzbPw&oe=6B365821",
-      "video_url": null,
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1193745806639165",
-      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
-      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
-      "category": "sport",
-      "advertiser": "FCW2 0918",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1193745806639165",
-      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOw62wm7aEqQ94IUlFLNeZqJwGBTs6V1EFHlZmJzZoQDDHcmFF6_hXRUUJ2tCAOiptdeoKfMRg8_ABAObBLYJQlz1U6xL2ug5tlLBVaviQfUQ.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=ZTrcYMyibEwQ7kNvwGT1Nhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5Mzg5NTg5ODc0ODYxMDYsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8751aab7e2cf940e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BQ0U5MUNBODZGN0E0NzkxODcwOTkyQkRGQjE3QTBCMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0IwNjM3QjlDRDBBMzQ2NjBCQ0Y0RkY0NjUwRDE5RjIzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0jveaot7xBhUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyIKJqqmsJOneRDzKF2OqaSqPp27S2PH1CZPvHCMSFV0Esuze8SMn3cDa6sOZm0-zWflO9wPSdTAvYgTC0mGoeqqQd4KdRD5-wrljn0SapGoWO5kbervQz8aRNg&oh=00_AQZml_VDuyj2zBAsyZHYocYodMdJu3QFSiF7GuOfcY-THg&oe=6B364CB4",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "2119251579463355",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:2119251579463355",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2119251579463355",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMnbcKNDqqGuaC5w8f8ACo5TRS3G-TmVt6jKOKbPwEA1_3sPYizJvhRcFOi6mYFyJngCLDdHJUew5YWoJrH0hHmib1Sj4zq8HJ0v2Xm0HZSBA.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=vjxC9YQFbDoQ7kNvwERSTPW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxNzk0NDk1Mzk1NDQ1NzUsImFzc2V0X2FnZV9kYXlzIjoyMjUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=59b06b8b41de1b0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QTQwNkM2OTY4MTc5RDgyNzE0MEU2NTM1OEU0NjI4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzkyNDEzOTU3QUNFNDRBNzRFMDg3OUNERTUwQjcxQTg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-l-K51IzfBxUCKAJDMywXQDqQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxkLRNwUlPsOpwjR_cbs_wzFjBA1tAkyTphGbXty7nGvOro0Uv-1JrqBSG0D-waOVJz34rnp7OyRCi2sSd3YvRLwObCeNkaS2_xYQOWfdzd7JcfYropccUI_UlA&oh=00_AQbOXcVmVC5KztsN7-El-ueEXfxI5w-h_2p9iMz44N6WXw&oe=6B3645FB",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "4134993996803101",
-      "product_name": "look strong again",
-      "product_key": "unverified:4134993996803101",
-      "category": "other",
-      "advertiser": "Michaelll Fitness",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=4134993996803101",
-      "landing_url": "https://betterme-chair-yoga.com/first-page-generated?flow=4190&utm_source=facebook&utm_medium=cpm&utm_campaign={{campaign.name}}&utm_content={{ad.name}}&utm_campaign_id=120253222815930072&utm_content_id={{ad.id}}",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO4I6WPjjg3K_ttWKsfAPtRJVgT7czH1XNSM1rQFU83-aJ0iN2GsAkcXahWlCezi_b5tWvpshf_nvFhxmUD5-Iz-wUxcoHkuNXKFV46-en9fg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Qh5wrAE5EiYQ7kNvwHOeybL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjM5MzAzNDM5ODcxMDY2MzAsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6c2901329e2362f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83Nzc2RDU3RUU0QzQ0OTQ1OUVEMUUzMUUwNDU1NUJBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2ODE1QjkwMTA5NTQ2QzA4MDcxRjJFOTAzREQ2RUMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaMzZLTkKj7DRUCKAJDMywXQEGMzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2yPeo--unsfxi4lnGIWRolg9Zmp4PaRgpx7oLL1_Ng1e-lYq0ZY5HH1_2tFtkcMIdxE2L4yEc72YAJli6NYSRGGEOvIH39D0VsTF95Nmmx2Isjo3rhx-vag79s&oh=00_AQaCI-qkfOHmrhaOvhkgMN6BooGjCiTcrDfSoCwMgyiKgw&oe=6B364DDD",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "2475323149940028",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:2475323149940028",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2475323149940028",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNWamY5SbNeHCac54P6oGjmlamlqdUKgYPmzVe5TvwqD7WKfhMAdvqG6W6O0Yk8kVoJaIAvpV5JEqqibN2bhjB1llv0Q3EhlmJu7kVgz-a4FQ.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=z-j4rfOg2DYQ7kNvwG_t6i0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTg4NDI4OTgwMDc3MjksImFzc2V0X2FnZV9kYXlzIjoxMjMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b06ff1875b0c613f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NTRCOEZFNUY1MUUxMzlEMUU1MjRBNTYwNjgwOTFCN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY0NDY3QTlFMTBDMDg0MUY0MjQzNDZDMEQzMDc0Qzk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbimrj31cWEBhUCKAJDMywXQDZhBiTdLxsYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1bAMF8kF9n242o1RsHBa2a8-kzOC7T4c2Qu7qcAaoDI7BOk4XHlZJ_lzbrlUKWIffehcrOFgMPdnJm5KPlDpaUkaeq8QxzwHjRh_MZbIeuyzg869jPCuKyBc1I&oh=00_AQb5HqFe4ngUEU9tgjSpo2MIOXbLLPdkZslAhQhfigGhlg&oe=6B36322D",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "954967484346960",
-      "product_name": "unidentified product",
-      "product_key": "unverified:954967484346960",
-      "category": "other",
-      "advertiser": "Huvafen Fushi Maldives",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=954967484346960",
-      "landing_url": "https://be.synxis.com/?_ga=2.250861318.1253160976.1713419575-144917172.1691990842&_gl=1*gv0dmh*_ga*MTQ0OTE3MTcyLjE2OTE5OTA4NDI.*_ga_SGYWRW7BG6*MTcxMzQzODA5MC4xMTguMC4xNzEzNDM4MDkwLjYwLjAuMA..&adult=2&agencyid=44444444&arrive=2024-09-29&chain=16065&child=0&currency=USD&depart=2024-10-09&hotel=75445&level=hotel&locale=en-US&productcurrency=USD&rooms=1&theme=RBE&utm_source=facebook&utm_medium=social&utm_campaign=eme-huvafenlongstay-sep24",
-      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.35426-6/724958268_1534072108069744_3691699925116194095_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LXZ888x3w8sQ7kNvwG5mNSY&_nc_oc=AdoI8BQNI7g1hv4C3OSM8zq3-qm9fDXjzG63Kf_5DyPGRsbFdEdCms4eGb8DsPhvOu8&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_ss=7d389&oh=00_AQadrSzT_9IyNZsRgZm7oanRlKv8ADPOC8ujLYvGFI4Odw&oe=6B36470A",
-      "video_url": null,
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1063693246530283",
-      "product_name": "tone your body with pilates",
-      "product_key": "unverified:1063693246530283",
-      "category": "other",
-      "advertiser": "PilatesJoy",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1063693246530283",
-      "landing_url": "http://play.google.com/store/apps/details?id=pilatesworkouts.loseweight.dailyyoga",
-      "image_url": null,
-      "video_url": "https://video-sjc3-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNNlRN70bOMd3Xca8VzwuQZklg4B6oOfRMrnBLTdGkWQzJ98oZ9H_igA6N66HwWUAwR7jsAiEkJejc9qWURsaw7eCmkmhIutd1a2pywVhyjYg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc3-1.xx.fbcdn.net&_nc_ohc=bV1mTtaUUeMQ7kNvwH7C8Q2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjY3NDMyOTM2MjMzNzg3MSwiYXNzZXRfYWdlX2RheXMiOjM0MSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=4813ae7c5d5d1e3f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QTQ5Nzc3NDhFRjgwODRFOEJBMkRBMEQ3RTI2NkNBRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVCNDVGNENDRjM5NUEzMzFDQTMwODNCRTQ4QTlBRkJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaewdShkdOyAhUCKAJDMywXQDfdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Y6_2OPvakujuU52e6n5KAMiiaJU7VVXS20t12hmhGRJVqnzKl06YNhmz9CdgyxK9X5i_FLRLq_XVHqnjdvVirNi7ata655jPYgohIC-2TIl-4EfDl6Esn0v5M&oh=00_AQaNi4aKbtdfSwrAcS0WtdUS-JWTNjjDGZZwum522tkPpQ&oe=6B36437A",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "2344165346153398",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Alexander Lee",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2344165346153398",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b2cc9ba6b9f53063acf34cb",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=9bMNBwjHe5sQ7kNvwHZ9K-P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-wdXJKDEEI7_A3mxeycAozpB47z8A--qz1g0BeTd_gFBKgF5BHzYqJc2jEbwE_5-gBqv3YhO0gZWvppWl6Ia5zBNGAvsTA8WKYPd-_ZVaKyCHgfBOUHo6XNGDM&oh=00_AQZuflN4LXgWaZ1u7gL5jGESml0ys_3seJi2qQj5l5bi2w&oe=6B3652A8",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1914604269713063",
-      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
-      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
-      "category": "sport",
-      "advertiser": "FCW2 0918",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1914604269713063",
-      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN4BVyrmNijRtTv8F0M4mYlQ8qFWaPOyTXYUggvM-KCE11IYwgylSDZnHiPJUDE6zytaj5wndnmNQR4OjEGdAnyRRN-4viij_PxSI3kE1VyBw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=Jf_paCQk6DkQ7kNvwFu2C28&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIyMjk4NTU2MDc4ODYzMDksImFzc2V0X2FnZV9kYXlzIjoxMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=98c6b48a7628ec2b&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FNTdFMzU2MDY2MDg0MzA1Qjg1OTZGRkJGOEE3MURFRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JCRURGREYwN0YwMzRFMkFBNjAxMTRCQjJDQjZBODNGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKx8T21oL2BxUCKAJDMywXQEAmRaHKwIMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1SLPW-htYuhdOyoFqJ-hxaZkjtTC6nHV4E6NWFm85BUj-ASdo_5teZMKXj3I3Yrll1yNDnr68eYALVrCfGbav16W-dxVUPFMgae9czCoWfdJj86Mj9cbQ3zeTg&oh=00_AQZyZIG3MUGw9HGX89RaxEECpFN8_ZTpuAPmOzPyKasnZQ&oe=6B36596E",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "984765887830370",
-      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
-      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
-      "category": "sport",
-      "advertiser": "FCW2 0918",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=984765887830370",
-      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMZI-LvgpcXNk_SR0Hh2oY7k3UuylJkLPOrRyg2WkCEKNcnVUE_cEaVzvV2ZsGQURoe9_182MLg8ooB87xOBzx73-tuEIOtm4ShC2_tKkMUog.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=pYZCHfaqbJwQ7kNvwE-zkN1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MDg2MjI4MjQ2MTUwNjIsImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=eea99873a4b340fd&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NDM1OTRFMTI1RDA0NjEwQUYxNjQ2MkU5ODlEMTlEQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFFN0VBQTBFN0ZEMjQxNzlBRkMwRTZFQzY4MDU2MkI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasss-AlsLbBRUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5usY_vP4r4jwjgFVOOIhlbr4zoAT0yK_EEFMM7iT0w_5QX6ocYMMdpTIENmSuFzfPh_UGA2gMNI0clHd1qZgBCFtxwuABrJk0DiuF8qpJYHYGxS65aOD4T5Y0A&oh=00_AQbc1mKNQnuqy_GRfG014kqMQZIBefrNRYAw1JQhl5ApJQ&oe=6B364181",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1191068886836747",
-      "product_name": "easy fat-burning home workouts for women no equipment needed shape your body today",
-      "product_key": "title:easy fat-burning home workouts for women no equipment needed shape your body today",
-      "category": "sport",
-      "advertiser": "FCW2 0918",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1191068886836747",
-      "landing_url": "http://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight",
-      "image_url": null,
-      "video_url": "https://video-sjc6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOUIXK3gC-Bgf66N6_g1en8qKOKKtfapN6nxfUpLVPUnoVyOJykm2cmG8OwtW9vH9PfOd_Spj2a5i_RTR2MTSdz8ct6CPvRQ8P3CZNon3PcHw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-sjc6-1.xx.fbcdn.net&_nc_ohc=65Bvs_MagD8Q7kNvwGfptn_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzNjM4NDM5MTc3Mzg0NDksImFzc2V0X2FnZV9kYXlzIjozOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a184909d35ebb10a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FRTAzQjQwMjI0OEM0OTM5QjA3MDk3MEQwMTlFRDM4Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZCMzhENjg5MkYxODQ2Mzc5MDg2NDRBQzE4MzA5MkJFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaix6vQ6fmyCBUCKAJDMywXQD7mZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=mZSTTKtxsBI4L_EaoYWVPA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U61fV3Zavu2y7sKN1MlvCxXhTVuUN-2teJTlSzCYVa-RYPjJXHTlhLLlhs3wHHlvQBJ-wCKif1_TXIDJGNgwRQnrCe61YqSlmXxnhY2vEMLR1Jz5x_ITGh5WPv0&oh=00_AQbo55wA1RCpCccku6-7oDYuCbLPZIGrrkgQYc17lh5qWg&oe=6B3645D2",
-      "first_seen": "2026-12-27T01:42:19.445747+00:00",
-      "last_seen": "2026-12-27T01:42:19.445747+00:00",
-      "active_checked_at": "2026-12-27T01:42:19.445747+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
       ]
     },
     {
