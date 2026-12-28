@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-27T23:20:11.408345+00:00",
+  "timestamp_utc": "2026-12-28T02:59:20.430169+00:00",
   "attempts": [
     {
-      "country": "KR",
-      "keyword": "educational toy",
-      "category": "toys",
-      "found": 27
-    },
-    {
-      "country": "FI",
-      "keyword": "desk organizer",
-      "category": "office",
-      "found": 30
-    },
-    {
-      "country": "AR",
-      "keyword": "office supplies",
-      "category": "office",
+      "country": "CN",
+      "keyword": "duong toc",
+      "category": "beauty",
       "found": 28
     },
     {
-      "country": "IL",
-      "keyword": "garden tool",
-      "category": "garden",
+      "country": "CR",
+      "keyword": "dung cu nha bep",
+      "category": "kitchen",
+      "found": 6
+    },
+    {
+      "country": "IT",
+      "keyword": "organizador hogar",
+      "category": "home",
+      "found": 4
+    },
+    {
+      "country": "PL",
+      "keyword": "cuidado cabello",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 79,
-  "unique_active_ads_observed_last_48h": 807,
+  "new_ads": 42,
+  "unique_active_ads_observed_last_48h": 812,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 724,
+  "groups_below_threshold_or_unverified": 726,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
