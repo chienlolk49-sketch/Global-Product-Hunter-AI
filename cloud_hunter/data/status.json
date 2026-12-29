@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-29T12:20:58.532519+00:00",
+  "timestamp_utc": "2026-12-29T20:14:38.795562+00:00",
   "attempts": [
     {
+      "country": "IL",
+      "keyword": "travel organizer",
+      "category": "travel",
+      "found": 30
+    },
+    {
+      "country": "UA",
+      "keyword": "luggage accessory",
+      "category": "travel",
+      "found": 16
+    },
+    {
+      "country": "GB",
+      "keyword": "camping equipment",
+      "category": "travel",
+      "found": 29
+    },
+    {
       "country": "PT",
-      "keyword": "makeup tools",
-      "category": "beauty",
-      "found": 30
-    },
-    {
-      "country": "SK",
-      "keyword": "neck massager",
-      "category": "wellness",
-      "found": 30
-    },
-    {
-      "country": "ZA",
-      "keyword": "posture support",
-      "category": "wellness",
-      "found": 30
-    },
-    {
-      "country": "BD",
-      "keyword": "massage device",
-      "category": "wellness",
+      "keyword": "puzzle game",
+      "category": "toys",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 93,
-  "unique_active_ads_observed_last_48h": 589,
+  "new_ads": 61,
+  "unique_active_ads_observed_last_48h": 556,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 503,
+  "groups_below_threshold_or_unverified": 467,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
