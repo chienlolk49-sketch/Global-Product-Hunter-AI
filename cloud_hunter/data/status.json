@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-30T22:26:03.231873+00:00",
+  "timestamp_utc": "2026-12-31T03:00:38.467955+00:00",
   "attempts": [
     {
-      "country": "IL",
-      "keyword": "crossbody bag",
-      "category": "fashion",
+      "country": "KE",
+      "keyword": "hair serum",
+      "category": "beauty",
+      "found": 23
+    },
+    {
+      "country": "ID",
+      "keyword": "skincare serum",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "UA",
-      "keyword": "comfortable shoes",
-      "category": "fashion",
+      "country": "EE",
+      "keyword": "hair care",
+      "category": "beauty",
       "found": 30
     },
     {
-      "country": "GB",
-      "keyword": "jewelry",
-      "category": "fashion",
-      "found": 30
-    },
-    {
-      "country": "PT",
-      "keyword": "casual clothing",
-      "category": "fashion",
+      "country": "JP",
+      "keyword": "shampoo",
+      "category": "beauty",
       "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 16,
-  "unique_active_ads_observed_last_48h": 532,
+  "new_ads": 99,
+  "unique_active_ads_observed_last_48h": 631,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 492,
+  "groups_below_threshold_or_unverified": 587,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
