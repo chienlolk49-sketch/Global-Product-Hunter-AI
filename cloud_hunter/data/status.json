@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-31T18:11:00.687709+00:00",
+  "timestamp_utc": "2026-12-31T23:44:31.726698+00:00",
   "attempts": [
     {
-      "country": "IE",
-      "keyword": "hair serum",
-      "category": "beauty",
+      "country": "CO",
+      "keyword": "plant accessories",
+      "category": "garden",
+      "found": 14
+    },
+    {
+      "country": "TR",
+      "keyword": "coffee",
+      "category": "food",
+      "found": 29
+    },
+    {
+      "country": "KZ",
+      "keyword": "healthy snacks",
+      "category": "food",
       "found": 30
     },
     {
-      "country": "MA",
-      "keyword": "skincare serum",
-      "category": "beauty",
-      "found": 30
-    },
-    {
-      "country": "TW",
-      "keyword": "hair care",
-      "category": "beauty",
-      "found": 30
-    },
-    {
-      "country": "LT",
-      "keyword": "shampoo",
-      "category": "beauty",
-      "found": 30
+      "country": "US",
+      "keyword": "tea",
+      "category": "food",
+      "found": 23
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 85,
-  "unique_active_ads_observed_last_48h": 641,
+  "new_ads": 40,
+  "unique_active_ads_observed_last_48h": 587,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 586,
+  "groups_below_threshold_or_unverified": 542,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
