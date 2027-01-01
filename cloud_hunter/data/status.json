@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2027-01-01T04:07:31.999141+00:00",
+  "timestamp_utc": "2027-01-01T12:43:33.049115+00:00",
   "attempts": [
     {
-      "country": "PL",
-      "keyword": "phone accessory",
-      "category": "electronics",
+      "country": "LT",
+      "keyword": "cleaning tool",
+      "category": "home",
       "found": 30
     },
     {
-      "country": "CL",
-      "keyword": "wireless charger",
-      "category": "electronics",
+      "country": "CA",
+      "keyword": "home organizer",
+      "category": "home",
       "found": 30
     },
     {
-      "country": "IN",
-      "keyword": "smartwatch",
-      "category": "electronics",
+      "country": "DK",
+      "keyword": "storage solution",
+      "category": "home",
       "found": 30
     },
     {
-      "country": "BG",
-      "keyword": "bluetooth headphones",
-      "category": "electronics",
-      "found": 30
+      "country": "CO",
+      "keyword": "vacuum cleaner",
+      "category": "home",
+      "found": 29
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 117,
-  "unique_active_ads_observed_last_48h": 686,
+  "new_ads": 106,
+  "unique_active_ads_observed_last_48h": 730,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 622,
+  "groups_below_threshold_or_unverified": 653,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
