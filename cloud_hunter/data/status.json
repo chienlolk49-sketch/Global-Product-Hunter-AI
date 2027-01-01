@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2026-12-31T23:44:31.726698+00:00",
+  "timestamp_utc": "2027-01-01T04:07:31.999141+00:00",
   "attempts": [
     {
-      "country": "CO",
-      "keyword": "plant accessories",
-      "category": "garden",
-      "found": 14
-    },
-    {
-      "country": "TR",
-      "keyword": "coffee",
-      "category": "food",
-      "found": 29
-    },
-    {
-      "country": "KZ",
-      "keyword": "healthy snacks",
-      "category": "food",
+      "country": "PL",
+      "keyword": "phone accessory",
+      "category": "electronics",
       "found": 30
     },
     {
-      "country": "US",
-      "keyword": "tea",
-      "category": "food",
-      "found": 23
+      "country": "CL",
+      "keyword": "wireless charger",
+      "category": "electronics",
+      "found": 30
+    },
+    {
+      "country": "IN",
+      "keyword": "smartwatch",
+      "category": "electronics",
+      "found": 30
+    },
+    {
+      "country": "BG",
+      "keyword": "bluetooth headphones",
+      "category": "electronics",
+      "found": 30
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 40,
-  "unique_active_ads_observed_last_48h": 587,
+  "new_ads": 117,
+  "unique_active_ads_observed_last_48h": 686,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 542,
+  "groups_below_threshold_or_unverified": 622,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
