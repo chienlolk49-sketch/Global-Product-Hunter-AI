@@ -1,37 +1,37 @@
 {
-  "timestamp_utc": "2027-01-01T12:43:33.049115+00:00",
+  "timestamp_utc": "2027-01-01T20:34:46.897789+00:00",
   "attempts": [
     {
-      "country": "LT",
-      "keyword": "cleaning tool",
-      "category": "home",
-      "found": 30
-    },
-    {
-      "country": "CA",
-      "keyword": "home organizer",
-      "category": "home",
-      "found": 30
-    },
-    {
-      "country": "DK",
-      "keyword": "storage solution",
-      "category": "home",
-      "found": 30
-    },
-    {
       "country": "CO",
-      "keyword": "vacuum cleaner",
-      "category": "home",
+      "keyword": "plant accessories",
+      "category": "garden",
+      "found": 11
+    },
+    {
+      "country": "TR",
+      "keyword": "coffee",
+      "category": "food",
       "found": 29
+    },
+    {
+      "country": "KZ",
+      "keyword": "healthy snacks",
+      "category": "food",
+      "found": 30
+    },
+    {
+      "country": "US",
+      "keyword": "tea",
+      "category": "food",
+      "found": 25
     }
   ],
   "searches_succeeded": 4,
   "searches_attempted": 4,
-  "new_ads": 106,
-  "unique_active_ads_observed_last_48h": 730,
+  "new_ads": 12,
+  "unique_active_ads_observed_last_48h": 664,
   "qualifying_products": 0,
-  "groups_below_threshold_or_unverified": 653,
+  "groups_below_threshold_or_unverified": 595,
   "threshold_min_unique_active_ad_ids": 21,
   "state": "ok",
   "limitations": "Limited keyword/country samples; >20 observed ACTIVE ad IDs, not Meta ad sets or all products"
