@@ -1,6 +1,850 @@
 {
-  "updated_at": "2027-01-02T08:35:31.961100+00:00",
+  "updated_at": "2027-01-02T15:49:17.521635+00:00",
   "ads": [
+    {
+      "ad_id": "27086586400970202",
+      "product_name": "muse best reels maker",
+      "product_key": "unverified:27086586400970202",
+      "category": "other",
+      "advertiser": "Muse App",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=27086586400970202",
+      "landing_url": "http://itunes.apple.com/app/id1638320348",
+      "image_url": null,
+      "video_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVY5oW3uMBlSoihshn3IHc48DE3UU_LYZQw1ltgdXLwvVC0S6u59WGngaG2I756LJc4Fnw_94kkbmGV-9h3C6AyFQOl9FS7O4ru3GRVybApw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=QPVL4M7bG4AQ7kNvwEW4zUM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI0NTM5NzMwNDE3MzY0MTcsImFzc2V0X2FnZV9kYXlzIjoyMDMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=10989dfa18160c58&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82RDRFNUVBRUY3NDEzN0RDRUU4NTIxMEIyMTdERkQ5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlGNDdCRDMzRTVEODFFMzUzMzFFNEQxMkRERTJGQkE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCq4f3g_jbCBUCKAJDMywXQEAAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=KSzTx4FRx0eAZd83Jlw9Sg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VFwl_VWR0HtvSeRcFUxuMDOuTKG0TWN5sAX3dsEPevaFMXcg17_fvte2dCTwdlM062HbzP8SiKPzUYHw8KaQYmbqgxGpEJxDcuuiP77xIj9J23BDL9l30bkuDAQ&oh=00_AQY-X6WFD7GsD8b2A1O8IVZnNwKZxi_W_7wsephaQuFTog&oe=6B39030A",
+      "first_seen": "2026-12-29T03:59:04.588889+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BE",
+        "IL",
+        "JP",
+        "LV",
+        "TR"
+      ]
+    },
+    {
+      "ad_id": "1440028007970319",
+      "product_name": "muse best reels maker",
+      "product_key": "unverified:1440028007970319",
+      "category": "other",
+      "advertiser": "Muse App",
+      "source_country": "JP",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1440028007970319",
+      "landing_url": "http://itunes.apple.com/app/id1638320348",
+      "image_url": null,
+      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNX8G23iGQtF8jxIkbkSGG7m7L_eHdLHEAKF2hzbi8EI27U-vZxwK-Rrqzrks890ubiULp2OGCr2lf7dEBIz6I4Vkx0pB9nLASkFr-Ym1kH6g.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=fjv4X5tPXyYQ7kNvwE6J2jE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMDczNzM1MDIxODEyNTYsImFzc2V0X2FnZV9kYXlzIjoxNjUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b558af0227138b78&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRDQ5MzVBODhDMDdGRTA2NzI0OTg1M0FDQTZGMzU4OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MzNEQ0NTBBRUUwRTM1RjhGNUEzQzY5MjM0OTdDNEJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvoe87YzKAxUCKAJDMywXQD_3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=KSzTx4FRx0eAZd83Jlw9Sg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VBXmTCVtq68NbRLpMDc8x57QVBu3jy-k32AjmW75gfy5pU6CPO_oGlT8bhkSuIMap5BY0qolm5lG4rdTtXZkVLgNwb2FlqLxL6FFboZZpBL0_mqjgLtT2rc5bh4&oh=00_AQYa67IOpi_KK542BjWObSs0B92aBwnjGCKRoapLIOX3HQ&oe=6B3914C3",
+      "first_seen": "2026-12-29T03:59:04.588889+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "BE",
+        "IL",
+        "JP",
+        "LV",
+        "TR"
+      ]
+    },
+    {
+      "ad_id": "1650724026182024",
+      "product_name": "from fashion finds to everyday essentials discover something special at goodienook",
+      "product_key": "title:from fashion finds to everyday essentials discover something special at goodienook",
+      "category": "fashion",
+      "advertiser": "The Goodie Nook",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1650724026182024",
+      "landing_url": "http://www.goodienook.com/",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/984460416_943554935437002_4268141984585826131_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=huGPNjhSUdIQ7kNvwEvNGls&_nc_oc=AdooVpWApTthODTInv7qL0n4FzSt88syrgTsyjk0gfjxtu6CkfyUFLqllV6ekILQCXU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQbB4POMgh1VAgFzo2ux45vVw_TTRuvcshVdjBRuL9myqQ&oe=6B3EDB39",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1762559401698471",
+      "product_name": "one dicer the work of 25 people",
+      "product_key": "unverified:1762559401698471",
+      "category": "other",
+      "advertiser": "Kronitek - food processing machinery",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1762559401698471",
+      "landing_url": "https://kronitek.com/vegetable-fruit-dicing-machine-1500/",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMoM765fijfqzC9-XtEVtbeIvYNOHVXJM8_8q_neKXXxFSGrmBVFDN8CdasTBeM1PgOrnom5byN9FhIDyrbJORaq6ggviVTCe3erBGJfFKRKA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=yk0Mz89lTEsQ7kNvwHU8ye7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk0MzgxODU5ODQ2ODE2NCwiYXNzZXRfYWdlX2RheXMiOjczLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6NjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f712d05ab17e0fbb&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wNTQwQUJGRDIwMzQ0MUE0QjJBQTFDQjA1QzJCMzY0OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ0NTgwMjEyMkE2RDQzQ0FBMEQ2NEQ0MEU5NTdCOTJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaIqdrEvJmtAxUCKAJDMywXQE7MzMzMzM0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VDNpGYngNV4NsZN-3mpAulU95dfucWsvDYkm793L1DTVgJTh3OAfuOolXKr7is-vdy6I0ugxVJQ9VMnp5T-gdRDDk502lU-sChMk1RwWVdp8b-mUxvxiQeeULNY&oh=00_AQbkL2UnvnbqeKTaVa6VKoucEw1ZbbZ6WHlSHwOv4dAIWQ&oe=6B3EDF10",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1201285972386498",
+      "product_name": "source industrial machinery on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:1201285972386498",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1201285972386498",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&biz=aiWholeSite&field=P4P_BRAND_AD",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/935474689_1464620038521907_3478054059003070329_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=QEagFekxsdoQ7kNvwEEBuzN&_nc_oc=AdoKC_QkpblSbCnGVEl4deDGP1eLw7Mfkyp8w59fbOApmOdjKjI1pxMYKYF2Ih7lbrg&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQaDZffQr7RykE00G9-SQYMVhgIdKOwMqFtf3F728o6-WA&oe=6B3EF1F9",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "3298085477053449",
+      "product_name": "from cozy hoodies and trendy outfits to accessories jewelry and everyday essentials find somethin",
+      "product_key": "title:from cozy hoodies and trendy outfits to accessories jewelry and everyday essentials find somethin",
+      "category": "fashion",
+      "advertiser": "The Goodie Nook",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=3298085477053449",
+      "landing_url": "http://www.goodienook.com/",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/933410018_1041925325590212_6288679223170610029_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=j2494AIOLn8Q7kNvwHkY4_c&_nc_oc=Adrgj8f6n2FfUi3NyWzfRlJf5BSiwj6FsaFwzgRDpcHjGXvstO8MPHSvhgLMUPqmRQs&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQYvAmOtFwrFdQ6i_bdbdLl6SRV3NuigPZwebNxH8nioQw&oe=6B3ED8D0",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2871131809949310",
+      "product_name": "even carrot cubes 2 tonnes an hour",
+      "product_key": "title:even carrot cubes 2 tonnes an hour",
+      "category": "vehicle",
+      "advertiser": "Kronitek - food processing machinery",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2871131809949310",
+      "landing_url": "https://kronitek.com/vegetable-fruit-dicing-machine-1500/",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNUkArmVwoBRGsq3i1xAm6fAQDiA7z5laoWzCymLPUyWWnkiRb5_LwmXwSn5352PiZP2gzFL9-agYJMJHXqpOi58dDtywlxfQxANaY50lKzjw.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=Sk746NKE3g8Q7kNvwFp5AkF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NDM4Njk1NzQ0MTYxMTIsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cb60e584c4553af6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BMEE3NEUyNDEyM0M0MDk1QTMzMDMyRDkzQzVBRjBBNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzVCQjE0NTQ5MzQ5OTQ2OENCRkQ3RTBFRjJGNEEyRDk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgm6ToyIKZBhUCKAJDMywXQD8zMzMzMzMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VFbs2G4XHYT57MZUNWikXdvjB9bX4XmhCLiRifLdv_Xbs7xK95_pChIBxreFb_AbDELOfDaEkX1m6da8POoajitUn1_Xlvt9iV1iiYI9jKfnQXen6mMe1hTHfKs&oh=00_AQaTxBTFeIo54SdeL0btFxY-ygbvGq_qvKnWNCYF3VFAcg&oe=6B3EEC9F",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1476215150582141",
+      "product_name": "d1500 vegetable dicer up to 2 000 kg h",
+      "product_key": "unverified:1476215150582141",
+      "category": "other",
+      "advertiser": "Kronitek - food processing machinery",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1476215150582141",
+      "landing_url": "https://kronitek.com/vegetable-fruit-dicing-machine-1500/",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPrMdT0kkUeFpdpgp6sNx4GvAViay3xLBa1bffoipLNSO9kyFwe71oAd8tUBa1p-dGMJma4VXWU4N8PvIQd92ZJCOc2lONdBG_HsUCJ2UFEdA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=8FJ6Zo2clpoQ7kNvwHNBAIk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5ODYxMzA4NTcwMTMyMTkwLCJhc3NldF9hZ2VfZGF5cyI6MjIsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=af187fb0985a6075&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NTM1MjE2MDBEQUI0ODg2QTRDNUExMTk3MDczRjQ0M19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzNGNTg1NTk0MDU5RjQ2NzVCQTE5RTJBNEE3OTczNzY4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8-86d9qyLahUCKAJDMywXQD-4UeuFHrgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VNMJL6btfw4D2Gg3WwBzgbsxIWounmqaRVsZnCQey_Vj1BaxInUgX6SDiaqXjm-UjZUAeTeRsjXw0lBx8E-c_cjZgCl8Ev7fHBrppGpKC1l5_usDmBIYZHwywzo&oh=00_AQbTAZfDqtqclaYxsUFwwstxcLndIsUvTvTFnNFq2SbfZQ&oe=6B3EF894",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1191041496742345",
+      "product_name": "source industrial machinery on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:1191041496742345",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1191041496742345",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=57&src=cpm_fb&sub_channel=dpa&link_type=campaign&biz=aiWholeSite&field=P4P_BRAND_AD",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/937611879_1790357278724261_8618702650526679812_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=H0o70o1ZL3IQ7kNvwHRO7UW&_nc_oc=Adqkx1L42R14HKu5gWElypuyirABzoBv1VRJ5a8bbLWUTM5KFUCJOag-Ee78cz_O0h0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQbLML6BJJ0A76t5dphOOoyd4RHiRl_17ifEiBF27CFXGw&oe=6B3EF233",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1638158968174219",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter 3",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "HPSgoods-A",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1638158968174219",
+      "landing_url": "https://hpsgoods.com/products/%E2%9C%82%EF%B8%8F-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter-3",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOVb6n7GflOQgXC4NoB56xRykIsgOqahIQAYJu6gtUrZaj40fEVCtpfcE6pfFVWGHG2a8XPDl2nnL8DwU9AOXKI4VmwR2WDiFQRw_v9OIeM5Q.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=cQqKlbZW8fQQ7kNvwHdunRU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwNjA2Nzk3NzEyNzQ2MzIsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=dd7c6f75f3cdeac2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQTc2Qjc1RTA3RDY0QTYxQTdGMzdFNkJCRUI5QjJEN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMyMUM3MjJGMkNBMDQ1OTRCRjUxMUNBNkNFNTAwMTRFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQ9pncrIupBxUCKAJDMywXQDoiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VNp6R85wYLsO9iScHL3IeyA7ePgKYb_zSo5fI9CEow5gokUCE-DM4Zu9ffVsIIlBHsYC-bVCHqiANAzm7pLm4GuRdDTz7reYz6IiFoh8Je54UIwQhi7QrqAIH9E&oh=00_AQYjl7iK68TCqIQtCa9IxQ7ay9VJMU43HB9AsW1Jl0O40g&oe=6B3EE600",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1693884708860778",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter 3",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "HPSgoods-A",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1693884708860778",
+      "landing_url": "https://hpsgoods.com/products/%E2%9C%82%EF%B8%8F-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter-3",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOVb6n7GflOQgXC4NoB56xRykIsgOqahIQAYJu6gtUrZaj40fEVCtpfcE6pfFVWGHG2a8XPDl2nnL8DwU9AOXKI4VmwR2WDiFQRw_v9OIeM5Q.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=cQqKlbZW8fQQ7kNvwHdunRU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwNjA2Nzk3NzEyNzQ2MzIsImFzc2V0X2FnZV9kYXlzIjo3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=dd7c6f75f3cdeac2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQTc2Qjc1RTA3RDY0QTYxQTdGMzdFNkJCRUI5QjJEN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzMyMUM3MjJGMkNBMDQ1OTRCRjUxMUNBNkNFNTAwMTRFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQ9pncrIupBxUCKAJDMywXQDoiDEm6XjUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VK3uN5MY1FR8ce0MFe9HoNTUsc8cP5TILOnmQZeWR62EaU8M04QPfaFHZQHzcwob6tH9uPxmvXONq5NsIqZyfLRF6I5N4qROkA43Ywi8kR18Ck7CT6saYWeZqdY&oh=00_AQY4FE2QZ5OuZ9_5kD-2X8JvGBsULYyASDbiilwrGBxtmQ&oe=6B3EE600",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "41036092822671381",
+      "product_name": "watch the d1500 dice 5 5 mm cubes",
+      "product_key": "unverified:41036092822671381",
+      "category": "other",
+      "advertiser": "Kronitek - food processing machinery",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=41036092822671381",
+      "landing_url": "https://kronitek.com/vegetable-fruit-dicing-machine-1500/",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOb02yFnWc2D_Y3d1L8sgkXK27rqHsBU1yh93iXDdUqRjf6gmUzBbmGBnpH_718yzqoaTUfriUoK6NqmUULU88voDwxsnyD_5nhMRA_6GTm6w.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=K5s13msCTQUQ7kNvwGtnTKe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ0NDA5ODI5MDYyMTcwNDYsImFzc2V0X2FnZV9kYXlzIjoyMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=45d4b4db76c7a14a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BRTdGRDExRkQwOTc0MEVEOUUzNTIwMjc1RjM3MjVGMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U0NDA3NEY3RTZDQjRDNzZCRTA4MTE5MUMyRTdDQ0ZBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasiaGJncPjDxUCKAJDMywXQEAUWhysCDEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VB4JSe7IGgu_g2xzBWv9KI9z4G1fH_ItYCdMoafHBMSXBpPsVKvqXpQNnhkxsd_Cv67p55aaU_B8tPtCFfT3sq9NP_arC_0VNXqTsXaRfULSooEERhf5Z41xUkA&oh=00_AQYCnbGnJx4Px709FyP2B8HcZXy3KUREwTPHBogXL1wCHg&oe=6B3EFD49",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2732965723806315",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2732965723806315",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/876210288_1153659557221606_8252969946699980905_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=9BBUkDWfojoQ7kNvwEHAKIA&_nc_oc=AdpOQjBSyaDGES1kw6xTSOlLiPfszfiYwmnGPFD6pBJbB2LTT7DyHus-SlQRD0ElboA&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQayySRDcmICu8EAfgOfCgHMQ-dKx1qWydtgweCLkI-wfg&oe=6B3EE0F4",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1848301273169925",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Xlorehinory 9",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1848301273169925",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNnFB_8WEnOGxE92ExDAoLj2v8SxfSL3hPVor9axRicNhg2m3bd0DdDFKdq1X_plLKf1bJoUzvVDskMTiNOOGbxDtdS48ZmUy3ri78Uaiko2A.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=STUh_BpLbj4Q7kNvwEGDOcq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3NDIzMzAwMDA4MjA1NTEsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=dcd7877fe0ec4177&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BRkQxNjRBRjIxNDQ0M0NGQUQ2OUUzNTc2NTM1NUFGQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MwMzJEMjI0QUQyNzQ4MjE4Q0JDQUE3OEI1MTIyMkIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOpb6M-qiYBhUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VLkWPXgQ08bzYHZTlLFa1_QGrBlMePsfOuDhE7yCOvNEqPu2Kdw3SIWjMaoB0D-ad155Xq150ueRzn8GKy5VaA-U1-3-KZveWgNjl26CHpBqWB0FLwYC8ZUWF2w&oh=00_AQbWMeaXMa3KvEvuGrXW_0snu2zxHfqF-h97SyjZ9ukx2w&oe=6B3EEC93",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1826071711986241",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Treadcrck-U",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1826071711986241",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPNreOLBYt0_TYeYDun79AOjWR3UZpJZ0VrSiHs3r0jpWyc_rD85Ca5KKWNuE_Be-xOvrfbrXtTZjbxkRqqTa35Etg9ewrgsAAyfhihb5YB-Q.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=QFZczXbzCcoQ7kNvwFdezTR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2Mzk2MTgxNjA4MDkxMzksImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fc39632fe2d198c2&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CNDcwNTgyRjgwM0I0REIyODRBNjlENDYwN0M5OUU4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JFMUJFNEVGRDk2MTQzRTlCNDY1NkRFMzY2OUQ1QzlBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbm0tagq87pBRUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VGJxY-H3Fe9_R5sFj1CDXbBrjdNrrQqmlq2o1VcPQ8slWbjdrc2h4o3e6BMb3ieGlh8n3gsKHsYHcj09mAJbNtyOjfx-YN3VvD6RgTxxv60GnmD66Vx2lv5YT0Y&oh=00_AQY1-Sbb1B8C-Fl6Av-Qy_pohW-IrwoYv_pnNO4mRvyr_g&oe=6B3EDD08",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1155122834112791",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1155122834112791",
+      "category": "kitchen",
+      "advertiser": "Visulong.VG11",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1155122834112791",
+      "landing_url": "https://www.booksoftmind.com/pages/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPnG-neRII7qpTbUN7A45MAbE7IBvwFHgjQ9F--0SLwgFHJrmwYgzwhXHkDrzpL0K383BOUr95_vu46hm1IxQ_zaAlzqCyurdXSXgDI-hGrBA.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=cxyJ2F9qvzkQ7kNvwFWiAVg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NDQ0MjY1MTEwMTIyODcsImFzc2V0X2FnZV9kYXlzIjoyMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=263ce295e76e70b6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84QzM0MEU3OTVFNjE0RTYzOTU3N0UwRUI3QTI2NTgyMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZFNzQ0NTIzOTQ2MjQwMkY4MjI4M0Q1NjUzM0M0MzkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-xr6R2OyQBRUCKAJDMywXQD0ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VNwKqrigFqg4rfrzQBQpmvk1RkAB6ofk4Spsj33d5Eof9nIsDSAD-A4oKvyGPuGsEvsOGrtnzKuQwqFLz27JIzeml7vip0ZLk0vTFC9tOBr5btMveHNPeRJ_kOg&oh=00_AQY67e2N94td_eAFHEHhYT2zZiDtZBmeo3Nxrl-EeTQD-A&oe=6B3EEE14",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1452487199987757",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter 1",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Scrutinyofit\\J",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1452487199987757",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter-1",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOaogaZE3lGFFgvXnu5PSTBcL4qFn-RxS700pM7x6QtaWQAEv-1s_53Z2kMkeLUYMrzejA4Rzez7pswx-WbSftYQvg0dJaaBrUGTnpPCP-1JA.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=0TRz80_hVVgQ7kNvwEYVsBb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4ODM3MzUxMTkzMTMyNDMsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=222cc278c08b1136&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EREVDMjg0RTQ5MDY0ODlCOUNCNTI1RDYzN0VFN0M4M19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0E4RTc4Qzc2MEM5RDQxQzNCQkVDMkM3QjQxRDE0NUM4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa25Zmq6M_YBhUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VNr00dYmFG2NvFgxOFtg2hcdrT1YQlRVDUBdxDjBQNgi0LmM6h8M94YH5CKjUAnGywXiuj3U8fom690trLN9CglI3T-j5ysC5iylxqSUXWZUZ4urIvbUwN1eGtQ&oh=00_AQY-nkkJgb2ygQKOujAc7URGv1eM5pjAIn9UyBCWjLS_-A&oe=6B3ED97C",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2251311368793017",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Xlorehinory",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2251311368793017",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQN26uUiZ4hy4EXN9kh7GE3UpyXcXye6MhYLD1WfuUGBpi84ZuWUv5JHukfsBhJlrxy1xLPuWO178LQC06GsAi3d6yI-eYQRg_MzAdWnWv5nvw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=cwLDwZG9nO0Q7kNvwEa-ul5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4Njg2OTA5MDc2NjU4NjUsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e57e540da8ab6df0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85NDQxQUU2MTQ3QTU0OTc0QkIyQTQ1RjdDQ0QzM0Y3Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJDMTY3QjZBMEM1MjQzNEVBM0U4MjEzRUIxMDc3OUJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaS1_ibkOTRBhUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VH6EP-1LZn-F0n2zyjCe_zpJLDfF4zfKPOIb2bP71Va6TII0slkCjFkXt0mFqoyPknJRdYgYW68Bxbnc9cajSR776yxeiF2Ro-OOwiU_8QYBCyvUSueAHag9Emk&oh=00_AQamZ3gLGx_x2ELyADXK912Gsja_ox11cYY7L3lX9pTlQw&oe=6B3EE085",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1210203818095842",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1210203818095842",
+      "category": "kitchen",
+      "advertiser": "Visulong.VS01",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1210203818095842",
+      "landing_url": "https://www.booksoftmind.com/pages/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMFir2O52gG-Eavz3B22WCF8fZHFp6sLrP6eWXcir5xZcutqYChh58EMT4xv8zqw1EkGIh3RTbjchSS47xxdejvrlNKEaKVTHDzGHc_h4G1iQ.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=gd-eZW2x-kMQ7kNvwG-E4ev&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NTkwODAyMjE5NzIwODIsImFzc2V0X2FnZV9kYXlzIjoxMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=afefa067d24ba542&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82Q0E5RjAxNDU3Qjg0NzIyQUMzRENDODU4NDZENEU1RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzc1RjEyQ0ZEMDk0MTQ1ODY5N0U3NDY2RUI0MUZDQkM3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbk2eqD27TNBhUCKAJDMywXQD0ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VDRxNorvET_zVyyw_2TbmMIAq5rOP7R9fpcEhzy77n05zxakvBZoGsYPzBY126KAT0lauVo-JwdXCrcsgKftkhF0xgqxsZWl11uZ2wIQe6BoZIgbUC-REpBJtPM&oh=00_AQaDYtok1CDh5_zSXk3I_XlBfoXYiD9dQOZ9RSCFM-Euqw&oe=6B3EFC51",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2458404754693657",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter 1",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Hencethus-G",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2458404754693657",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter-1",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOCOXSO6LXZrxWgyF_74kSlNiHYXPyhqTpIyjemoc5wokXM9krmGHVVG-lOPnfO5Fg3yiirrfgL27QXveR8rtdmfJDwBG-QctnOkN_b_IxXPQ.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=xUEPUPtRid4Q7kNvwE_lgON&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0ODk1NDE0NjMyNjY5NDcsImFzc2V0X2FnZV9kYXlzIjo4LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e3ac879278e4d2e6&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BRkUxNUM1NjczRDU0MENEOEQ5M0FGQjQxQjczQzkzMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFCOTg3QTMwMjZBNTRBN0ZCQUE1OTk2OEZCNTUwQjJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG2t7c3K6lBRUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VLf1R_mSpwHgzsx5b9E4EKpw791t5v-WHIjZxQ17_YCViVutbr3-0gfROXWnKSnpu5XpvSRXfLxKhS3xB2LGBukIwSPQRGgn22sEr-tgQVkvnE0rpNU6wa3NWx0&oh=00_AQYRyoaVuDZQDFkzxVoBDKeJvuFE3hAlwUqjTK2CJriMYA&oe=6B3EFB9D",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2705500176597102",
+      "product_name": "multi layer herb scissors quick chopping green onion vegetable cutter",
+      "product_key": "sku:multi layer herb scissors quick chopping green onion vegetable cutter",
+      "category": "kitchen",
+      "advertiser": "Treadcrck·j",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2705500176597102",
+      "landing_url": "https://www.taveriax.com/products/-multi-layer-herb-scissors-quick-chopping-green-onion-vegetable-cutter",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQP87QScZvpk-emCFeyKIpyQDuSo8CqMcjvqvvzE4JAoU1IP50jpoGKTxkhsOmTaqv1hzXI6vQ35HTPuany1ZaIZjzuvl86gEWXUgMSOJQiD1w.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=zGIWXc20ficQ7kNvwHu9-5p&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI5NjU4MjY2NDMzODI2MTk0LCJhc3NldF9hZ2VfZGF5cyI6OCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjIyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=864eae08ba3005a4&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MDFFOUJFRkIzMDU0RjMzOEYwQzk3Q0QwMkEwNkREQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA2NzJCM0NBNUFENzRDOEJCQThGQjVFMUNBMzcwODEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaktom3qIKvaRUCKAJDMywXQDbdsi0OVgQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VF3g0L4kfw-dxemlVkYYf7tN0DUPJ_5KgA0QuIM6EKqNbkhE8O_InKHdRP2Pnr2yJDRk9l9YjusPDrIoj0M6FdGmPwqWiHaFiRToT7CK5SBSeZQvDEYMcjSu-3w&oh=00_AQaaEksGWFy3B5VFDISR2IofVWDKuCgMIniaBVSxIcT1og&oe=6B3EF43A",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "30079500668352598",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=30079500668352598",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/930081744_1002559792540204_6880275266025112722_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Uba4y0EqkaMQ7kNvwFCxPhm&_nc_oc=Adr-nNyXnJryAGIwWvcIK1SN-5A1CXcDO0NZoc5MWFoKItDpkDu3ZAZI6GpfrO6Jppk&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_ss=7d389&oh=00_AQbm5NPKjjsEkyY4Rzr0tkkGElvzAnUF6dUCxrS3DGkJLA&oe=6B3EDE40",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "2248793219355524",
+      "product_name": "hand press garlic chopper stainless steel veggie mincer easy chop onion chili kitchen helper",
+      "product_key": "sku:hand press garlic chopper stainless steel veggie mincer easy chop onion chili kitchen helper",
+      "category": "kitchen",
+      "advertiser": "Emily Parker",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2248793219355524",
+      "landing_url": "https://jovqelo.com/products/hand-press-garlic-chopper-%E2%9C%A8-stainless-steel-veggie-mincer-easy-chop-onion-chili-kitchen-helper%E2%9C%A8",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQN7GfjpmcexGXHJAk6xaKmtwUYhJ0TdJt5gZauhrfw034tLBwWSZv7uwVPEF3KZT-56Qwuadl-R1MS4uacq5hmKm18wxN6qsSYTcp5LFP-wQA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=o0qWC02-lkwQ7kNvwGlVrEN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI0ODAyNDg2NDk0NzUwMjIsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bc61a4274a545376&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85MzRGREUyN0I5ODc0MjIxODg4MkExRjE5RDIwNjVEMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0ZFREVBNDg3OTk3OTQ1NTRBODAzRTZGQTg1ODBBNTE3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACacj6e7vPHnCBUCKAJDMywXQCWZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VAvVkvCvs3ayAurF8jeAG0zd1-nNif5PGh5UtR8ROOLlwEZP0wr6y9RRPLSVVFgQlBn7ZjKEuekU4oIGXdHHECt4o9S8Jnvu52ejxETnQXPGd58lSx6WiX37gzo&oh=00_AQazERyl8qAAYHh4iZ1hc_mXGXIf42e30qLWHTAAVY5rrg&oe=6B3EE99B",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1864247954723823",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1864247954723823",
+      "category": "kitchen",
+      "advertiser": "Victoriousact/77",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1864247954723823",
+      "landing_url": "https://www.aurorawyn.com/funnel/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMFgjA-7gHmAworMCdvx8WPYqhNXIR8KrVul-8ZjdHULNWNJF2vAWIe6yHDtLh-yj6QdHMIjNRPvmmwDpOfGexnxcooqudxC_o2Hu2GnvM2CQ.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=Uu2zPS5IF4sQ7kNvwH01N0u&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNjAzMjU2MzY4NzU1ODUsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6c1c02fe4d63c0d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9EODZEMzU5OEExRjM0NkFGQTMzNDVENzhBOTJFNzUxNF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzhGMDA0NDk0RUJGQTRBQ0RBQzU5RjI3NEZGMjYwMDBEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaClcfW69OPBBUCKAJDMywXQD0ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VBLyof9sboWqv48Phr4yuUcGZ0kpjoIdrUP7lRTCyjg8WL4DCVznBoALLmhUKBU9_jQsb4sjFuWe7-pSsAem6SMjFtI2RHWRuJqk4vtj5LCzpG6zLr8vrUUgCeg&oh=00_AQbQuSC9JxUhEe_rB1OWLI9sA0alzwrJO0PVT6-SlgxKmw&oe=6B3EE9E8",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1322956536681283",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1322956536681283",
+      "category": "kitchen",
+      "advertiser": "Visulong.VO09",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1322956536681283",
+      "landing_url": "https://www.booksoftmind.com/pages/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMhaubCLy19qkCOFx7k3Bp-aaHs16gKMCnHeepBmqXEuseyLPri-Ld0UugSQqs8P2AFTPrTJ-tONwlQa-eKJz2X-9wHbaYCGpJz8n3mcj39rQ.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=fa7sF-_YrcYQ7kNvwECWgNm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExNzM0MzI0NDg5ODk4NTUsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cf80b03064ed95a0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DMDFCOUJGRDg0N0M0QzBEQTBEQUY5QkIxODAzNDRFRl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE3MTQyRDNBQzYxMTQzRThBQjNENTgwQjI5NEYzQjYwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-6tGE4c6VBBUCKAJDMywXQDv3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VNAEGd7eFu8tTtLhd0cmGMVqvHECqMJHoBsNtb9-QDiS82zyDFNZUOEASoKhpzniR2Np8HYzkjHVowZPLgct0TyJI8eWrf-N_Sfl15K2s6ysrYoh5mhxd9cY72E&oh=00_AQarPQFxH4H0oqXQBYxLR8xd6UCODspSx9eB5eE2nPk1sQ&oe=6B3EFCCB",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1215774164728237",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1215774164728237",
+      "category": "kitchen",
+      "advertiser": "Un.Possiblemay",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1215774164728237",
+      "landing_url": "https://m.possiblemay.com/funnel/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNznWl4rvzIZOl_Q5CROr5QsibJehI_LVBJggvGm45T7esg-ZyPLcjpQt7FMmZSRuudh0eYbK98_SyXICumll_D43fjZHBTsVWoN2eMSPOICQ.mp4?_nc_cat=107&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=964bZGPM7FAQ7kNvwHoknS_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1NDU2MjcxNTI5MTAyMjgsImFzc2V0X2FnZV9kYXlzIjoxMSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2f9de14e9ddd4c8d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81RDE3QjRBODVBMUM0MkREOTk4M0I5MEI3OEM5Rjc2NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0JCRTFGN0IwOUYxRTQzMzZBMUNGRjUzOTAyNTk5RjUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaonvCigM-FCRUCKAJDMywXQD0ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VFwEfxWi4Rf8VcZUVJuyemiJUwdK_GvGazWnYo3uP30xCQdWOgDB_zREzt9uvMxgkZ2VIxFFC024IU_WoShj-iIj1JCnvN6hjcQCx8XNfEG9DsGORe6TdI6t8JQ&oh=00_AQZBxhdS9KoeCZJxleihDvT2aoY6rs6A1nPr6CmA0z5yVA&oe=6B3EE4A5",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1134198246120786",
+      "product_name": "wireless vegetable cutter",
+      "product_key": "unverified:1134198246120786",
+      "category": "kitchen",
+      "advertiser": "Visulong.VS01",
+      "source_country": "FI",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1134198246120786",
+      "landing_url": "https://www.booksoftmind.com/pages/news-professional-instant-precision-wireless-food-chopper-m",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNGb2YLRDyOsH7yuMxOi5o5xZIAvdqkjPiA2bJ1qa0EGU12JpEMKtcNf0222WMK096fh8d8MdOAHe6g8S7m0uQJnsCItYt0f8c8Ww7SCMTNag.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=dtir09RF56AQ7kNvwGtWbes&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1MDY4NzQ4MzMxNzc4OTcsImFzc2V0X2FnZV9kYXlzIjoxNywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d85cfa95af354a7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9GQTlBNEU4Qjk1NTY0RTBGOTIwQzk4NkMxRDJFQTlBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0M4QzhEMzc5RUY3NTRCRjE4N0QxM0U2M0VDQzg2MDJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbStOz-qP_zCBUCKAJDMywXQD0ZmZmZmZoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=RpPmZIG7K2jhq7fGY0nFmw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VBGAhkMTSbVmcSZ9D5xLFfkyM3Ejet2aQJPYeNoRASrEnz1T3H-R3gA0DSVLCIywxzbelB-G5Nx3duUBBnO5MgmWqFRADiP9o0-sXeAHIxUfZtQCG368VnU_BeY&oh=00_AQby0U7_FiCHh_ssB5j-MUR3KTHy4cZU_jTF96ueW9dW8A&oe=6B3EDFFC",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "FI"
+      ]
+    },
+    {
+      "ad_id": "1752364203135554",
+      "product_name": "what s the secret behind a perfect panettone",
+      "product_key": "unverified:1752364203135554",
+      "category": "other",
+      "advertiser": "Worldchefs - World Association of Chefs Societies",
+      "source_country": "AR",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1752364203135554",
+      "landing_url": null,
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOBxyyKTGvhvoB0wkSL6ye6vjMsWfYl0v-jUvwP-mJ3vCItIBbpNzLhzr1cr8wVDkvtgpjeq3JjhP2qbrs31bGU3x_LYbQtFxDCJkkcUsH5ow.mp4?_nc_cat=105&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=03FiqSENEB0Q7kNvwHPhZl_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMTI4MC5kYXNoX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMDUwODU2MjkzOTcwMjk3LCJhc3NldF9hZ2VfZGF5cyI6MTEsInZpX3VzZWNhc2VfaWQiOjEyMzczLCJkdXJhdGlvbl9zIjoyNTEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=782a7e3868e5df2c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xQUJENzJGMEVBOTg0NUFEOTAxNjMzNkQyOEJBRTczQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzFCNzhBQzM3OUQ2QzQwNkY4RURGOTUyMzAxMDQwODkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyxeXB8e_dAxUCKAJDMywXQKOdCj1wo9cYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZarBAQA&_nc_gid=QaDvMRy3PyE4MiFyTxikEA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VB_2o80-oaJTxIbpq7xNQUGMfyUTecYWx7uEt8nG73w7NoNUeAmANpWnQ_ygo4sO-vBGNE2LEVknL8Vu3LbJJLvGJKATZILGhc6iCRCETrIFqRx6X5Q3Bfv7K9Q&oh=00_AQbR8Es8WtCDUVyTImcXMcgcL_KbXGNOmPVYO1MGjUYXbg&oe=6B3EF7F7",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AR"
+      ]
+    },
+    {
+      "ad_id": "1025757757093511",
+      "product_name": "multiple kamado grill models ready to supply",
+      "product_key": "unverified:1025757757093511",
+      "category": "other",
+      "advertiser": "Yixing Mingkai Kamado Technology Co., Ltd",
+      "source_country": "AR",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1025757757093511",
+      "landing_url": "https://api.whatsapp.com/send",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMdLJ4Z91PqbIEeK2FFzzDclBBylR3IZ3dylYsn2bR_jAS-uovvwdUDkJBwrq-f38SaEirkbnHILz7cxMpUHh0ZAM63U3iYq-TgQIKb3Zk4_g.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=-S3n2qzmkRYQ7kNvwGwnaqJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0OTA0NDc3MzU3MTA5OTgsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=2f3cc982893c8bbe&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BRjRCRjAwOTc2MDkyMTQ5QThDNzg1Qjg3OTQ0NDM5MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk1NDRFN0Q4NjA2MUFGQzlEQzAyM0REMjlCRURBNjlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaslL_9vOOlBRUCKAJDMywXQEKmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=QaDvMRy3PyE4MiFyTxikEA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VOGJ5943mB8Wir7E-_cO4rRAtjP3r4A3jI5a6bGb3_PW-CqqxuFXTr4j1wjflAolXABICJkq5k83eDzskSVnwQJGQlbP7bbn-39yuHwi510fcceNEcdGobqPUZM&oh=00_AQacoioVt0gSNmnVaz8ACSDqjGy_Vm0OeF_IDzjpFMjjDQ&oe=6B3EFAE7",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AR"
+      ]
+    },
+    {
+      "ad_id": "1911938473013621",
+      "product_name": "customized music fridge magnet personalized photo fridge magnet can play songs and adjust volume",
+      "product_key": "unverified:1911938473013621",
+      "category": "other",
+      "advertiser": "Soufeel",
+      "source_country": "AR",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1911938473013621",
+      "landing_url": "https://soufeel.com/products/customized-music-fridge-magnet-personalized-photo-fridge-magnet-can-play-songs-and-adjust-volume?sku=18066215829729139845580845&utm_source=Facebook&utm_medium=us&utm_content=MYBK&utm_term=MYBKYFZ0925&utm_campaign=FB-Vicky",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO0LEX1LMVv35TZNxoJ-EbJzgFDn-W99pCofZDwrDh4-2bou6xXs-Lpi9nuYV-EQP8WjwP9c5iHYEcE0QaFlin0uSMNMeNAnvX0q16vReMIOw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=kFlLk7soKawQ7kNvwFP_G_H&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjYwMzQ3MjQyNTM2NzU1MywiYXNzZXRfYWdlX2RheXMiOjc2NCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b76a636779f92ab&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80NzQyQzUxRTNCNEU1NTk4NTExOEE4RUQ2MjE1MjBCMF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg6cGFzc3Rocm91Z2hfZXZlcnN0b3JlL0dFenQ4QnZ4dEdGRHQyNERBTFo0bTVtR1NhNExidjRHQUFBRhUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaC4N3427aSAhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=QaDvMRy3PyE4MiFyTxikEA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VFWvL-qJwhO5rYx-xe3gjL9uojbMPCuZLLAIogMMmrU8LNmrXHayQyUliRu_9UVWZZESMvQpYD79iXofUmeNYQdzxnp-VrNF1dY4fT2D8a-i0KWjraieM65m6TQ&oh=00_AQZCVXRnD314FFJ5ZcS5HInwU05UOBicIIsKlWTZl8LZUw&oe=6B3EF1D9",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AR"
+      ]
+    },
+    {
+      "ad_id": "2276701019653331",
+      "product_name": "source home appliances on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "unverified:2276701019653331",
+      "category": "other",
+      "advertiser": "Alibaba.com",
+      "source_country": "AR",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2276701019653331",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/864230018_1427266846157234_278447129606525083_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=EUKbpcsFowkQ7kNvwGkASL8&_nc_oc=Adp37X7V_BFC3H1sOgUHpEBJxqDptahay40g_J4uGGfh7XeJwqs1ENkqg43I7lqlkFo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=QaDvMRy3PyE4MiFyTxikEA&_nc_ss=7d389&oh=00_AQYmPuXg8K9HtNYcd1-cui4cfZRkFzUNlfR0Z0hdJjUHTg&oe=6B3ED671",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AR"
+      ]
+    },
+    {
+      "ad_id": "2140285589996254",
+      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
+      "category": "garden",
+      "advertiser": "Alibaba.com",
+      "source_country": "AR",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2140285589996254",
+      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/864003262_1428636818795210_834645909350315625_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-VXqAENraFUQ7kNvwFQYUFD&_nc_oc=AdqpJ3mdk3tmGm8PNgvDcsJtQfZufeN5jRc5iu5snpCZ0DVkYwf-nOBvK7H4bOS_Tls&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=QaDvMRy3PyE4MiFyTxikEA&_nc_ss=7d389&oh=00_AQYZSSwkloFxZP1tETT35yfdZM45dnye7agbqopICc9fow&oe=6B3EE210",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "AR"
+      ]
+    },
+    {
+      "ad_id": "1727137498755196",
+      "product_name": "support stamina and heart health every day",
+      "product_key": "title:support stamina and heart health every day",
+      "category": "wellness",
+      "advertiser": "Rosabella",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1727137498755196",
+      "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/812064865_2084949562119538_6997509101945808748_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6PHWuzbuwpYQ7kNvwEiztGb&_nc_oc=AdpqYEyC8bo2jbNi7EWTG1f_x0BT4Zg22SCbybo6Ydr4K67iPGbAbrFtH-d5jZwe7l4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQZZqZS7-CKME8NgL4wf0zHjdsF98hTirUiqqCItlHQxxQ&oe=6B3F0A07",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "884553190788021",
+      "product_name": "morning commute office desk or mountain summit - outin nano makes your coffee ritual possible anyw",
+      "product_key": "title:morning commute office desk or mountain summit - outin nano makes your coffee ritual possible anyw",
+      "category": "office",
+      "advertiser": "KRUVE",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=884553190788021",
+      "landing_url": "https://www.kruveinc.com/pages/shop",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/564574595_1363540578820991_2033333259423668641_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aeWfpbkw4N0Q7kNvwF2uk2M&_nc_oc=Ado3epajvRVNijBwd_1ZhONe_L9CFxEaJ0gQOiXV-I4rmlF98jmBMY2LWpVydb4Zhi8&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQYVJ2IDSRAR7pW7xUYD1vFdJVoZf0k14HjJrFmoQg_XhQ&oe=6B3EDE31",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "2905515323177368",
+      "product_name": "be the smartest in the room",
+      "product_key": "unverified:2905515323177368",
+      "category": "other",
+      "advertiser": "Deepstash",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2905515323177368",
+      "landing_url": "https://smartheads.app/growth-plan",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMiENxT8X_8vG8-qSyUKHaS5Rxhy7hPXN0VdwGiUQjFmUHAKEDhYCuNSHN9TcZZ8RXA0EFeVCShl9nLz-wsiNkVJrBy3TMG3pWJ0EvnZNxFXg.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=I7Z_ariMcV4Q7kNvwH22zaO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExOTM1ODg2NjAyODg5NTMsImFzc2V0X2FnZV9kYXlzIjoyOCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjUwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5d17e3f49d9c30e3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83RDBBN0EzQzkzMkM0N0YzOEVGQkE4MzQ3QUMzM0M1Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwQTg2RTY1Rjg2QzRERTNBNUQ2ODJERDEwRTJBMzdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACby9tXBgOSeBBUCKAJDMywXQEklP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VD_v-Mt5Z1reu2gvAC8NKjyfqXVqvHqmNqA7w1K7rrfrbQXHPt7pD5XqKwgGC27oicd941NRarUPNboz2x6K-SiIFZazTHLFIAvlrChZ-is7vEWTS1KfqgU7354&oh=00_AQY_roAAj4cFE4RG6SIEP6C6nU7hdI9sZgTxYcFhnWaUmw&oe=6B3F05F0",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1457726729727648",
+      "product_name": "muse best reels maker",
+      "product_key": "unverified:1457726729727648",
+      "category": "other",
+      "advertiser": "Muse App",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1457726729727648",
+      "landing_url": "http://itunes.apple.com/app/id1638320348",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPSPD1kki9tjjk7JsjkmUoxS08xvpmTihaUlerPRwxlSM47JhNPornwXemV5G--GERn-oFCD8YDGhSz-wbPtHI5DamjzqEN0pV2k6S4rmDwjA.mp4?_nc_cat=101&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=dTT5dAZgYP0Q7kNvwHDLtJy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4Mzc4NzQ4NTY1NzQwNDksImFzc2V0X2FnZV9kYXlzIjoxNzAsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=c354f5e2e7b3264f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NjRFNDFCODk0RTc2MjgzRjdFRjU4NTc0Nzc3Mzg4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzk0NEYwMDc3M0QwRERFNTYxMjk2REQxQTIzNUQ3NUFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC8fGrh8KKChUCKAJDMywXQD_3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VPZKBwTUCIfZSPuTvb7EOHr2P4y73p_N6ou4-Rripq6rXP0cjKoVKtrIdoMa8VZS3UrMXUIfi_5Z9Lcg1dH3bIMNKZvmw7CYkwBhXHH1GI9t3Q7D2W11KfMOeH4&oh=00_AQbblqmSlQFWzuTZkJDXw6Hp9m8bCzQSBOgBlkCzeHrQvQ&oe=6B3EDCCB",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1718503133239148",
+      "product_name": "support stamina and heart health every day",
+      "product_key": "title:support stamina and heart health every day",
+      "category": "wellness",
+      "advertiser": "The Heart Health Project",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1718503133239148",
+      "landing_url": "https://track.tryrosabella.com/8ae97cac-2146-42d6-af75-de0e59d15644",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/811830930_1396049951947368_8727536700436820138_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8-q7qCnHvgcQ7kNvwGiiKMR&_nc_oc=AdoCq114DuvITb0lewBBpEV82WyHA-5A3ZfxAlc8mNegJPnT97e9MixUQB7CaAGD0qo&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQY_AiNU_sh8OtZBNvLzQ7WiOrHJeQ1LR1vOSTYrsrZDYg&oe=6B3EFE7E",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1735521654806328",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1735521654806328",
+      "category": "other",
+      "advertiser": "Langla: Your AI Tutor",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1735521654806328",
+      "landing_url": "https://play.google.com/store/apps/details?id=aitutor.ailanguagelearn.ailearning&pli=1",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m412/AQPQl2McUWY3xfVb5ziO-oqpsDO4LQGkNcb5f1w016HyIGD5-IJFa-xeiKPSeaUiXIqql9Dp9GHiEWFy-fJq_DfllvKKBEV0DrivaNvHbw.mp4?_nc_cat=106&_nc_sid=ef5aa3&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Occrn_6T-_IQ7kNvwFieXJI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMzYwLnN2ZV9zZCIsInhwdl9hc3NldF9pZCI6MTcwMTI0MTU5NDk3MzEyMiwiYXNzZXRfYWdlX2RheXMiOjU0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MzExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=VOzNXAaMR_UG3dYRZxJc1P-qPg3r0zBj3RXIFZBY14C4TL5pML6cCxsdDXHuMF07tpcHkmE-pqVawLVmga1H-R-9qlGHEk5qNMlb54vBDaB8gVI7ZK1hrem2p4o&oh=00_AQbabPuPbX1STosMAn8XpsJU2HIcXvEtuLqnRA60IpHi7A&oe=6B3EE568",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1897616637911647",
+      "product_name": "vespa inspired coffee maker",
+      "product_key": "sku:vespa inspired coffee maker",
+      "category": "food",
+      "advertiser": "Martsybox",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1897616637911647",
+      "landing_url": "https://online.martsybox.com/products/vespa-inspired-coffee-maker",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQOknCGFr4xAtHE-zoihMp9jhaMNIl4xf44BAQN7-e7JaW11pQS_wB6cAtjMqRMiAgaL36UL9JgUEs1M2EUe1nNAIOdYv-N1fbNzfwdgoV76xQ.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=PvrL0d5vRx8Q7kNvwFNtmY6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjgzODYwNjIzNTc4ODg1MywiYXNzZXRfYWdlX2RheXMiOjQxNCwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=6a7335ed72ac04e8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81NDQyQTdENDQ2MzBFQjQ3RTUzMDAzQkRDOUU5OUZCRV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM2NDlGNzU0NERBQkE3MDBFMjNDNjM4NDA1MDJGMUJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqmNOsp639AhUCKAJDMywXQDNEGJN0vGoYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VElSYfXAyt8kSdKaZ1K9iVJg7vPCRIQmdgRQFCbhRZpM33KGY5H8o-PDnWQ-WRbgKWKp2FxqfoJTZcfwIRYCA__0nrLfWeQA0iRfMaAIRWajXfXGlTUtFlc9OBw&oh=00_AQbPz5mZm8-72ant1BwsXdXlsW7sg-ufJ5F5-Wmnv-hh4g&oe=6B3EEFBB",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1601405627874741",
+      "product_name": "unidentified product",
+      "product_key": "unverified:1601405627874741",
+      "category": "other",
+      "advertiser": "Langla: Learn Any Language",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1601405627874741",
+      "landing_url": "https://play.google.com/store/apps/details?id=aitutor.ailanguagelearn.ailearning&pli=1",
+      "image_url": null,
+      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNJV1DxRlyAGtlOdIwYBbTwjCaiAl6Gh8s9k2jxcyQiM74CUd1CWEuIGh-5Hnb1mHFFixyFvWidpZpXNm3LoeU0AFKSb0DUOj3AZN9c8I9sCg.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=8KsWp6UR4k0Q7kNvwGWSXTP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2NTU1MDE5MDYzMDc0MTgsImFzc2V0X2FnZV9kYXlzIjo1MiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjczLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=28099ddf05e8565e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NUY2QkM3RUMyNEM0RTkwQjI1RTBDMTJGNDcwNUM4RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MxQzlFQ0MyQzE4MjRDRkQ5QkZBOEYxMzBERkFEQUMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa0peew8urwBRUCKAJDMywXQFJmZmZmZmYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VDOpvO2tL1GaG7c1Ij3RUJod_6Ruf6I6CESTudbaY-E2O-JkDVvn9Iwj7ri_z-aJP_FbkRCYVv04hBdVsMT-6KZaS6DDgwV2qu6YkoeM8efce6BROt-IIZlf7oA&oh=00_AQbE6O051t5o-lfVvxuTvC_cT21DTzZmeDUkNfB5gpP_iA&oe=6B3F08E8",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "2302898540273131",
+      "product_name": "support stamina and heart health every day",
+      "product_key": "title:support stamina and heart health every day",
+      "category": "wellness",
+      "advertiser": "Rosabella",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=2302898540273131",
+      "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/811028536_992822047225213_9171339498181570728_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fsN2t0Hk6fEQ7kNvwFUaP6E&_nc_oc=AdrcpWZfyxCQPk-pUAT_VnhXkzykKPSMDuQrd3fxNs3e_vN_GsweCYnlwD9rXFUeErM&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQZRfLQAEE96twCXoccKwCByFvdVP-z54P25-rNyxhhDbQ&oe=6B3EE2C3",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "1869770614387617",
+      "product_name": "psalms in blues timeless words soulful music",
+      "product_key": "unverified:1869770614387617",
+      "category": "other",
+      "advertiser": "Mark Peterson",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=1869770614387617",
+      "landing_url": "https://bibleinsongs.com/psalms-in-blues/",
+      "image_url": null,
+      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPxsVNDUJBNlYZ-NBJycFVjN5L9riQLdbJUlvcp4bMVCgc9MRn0A5IjvBVxR_znQgWoKy1z9SSC07RTqaoGtAOxeHz6l_lweCC9NuKpQShWPw.mp4?_nc_cat=108&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=IKTVwJ2nDBMQ7kNvwH0QMeQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NzcxNTI4OTA5NzUwNzQsImFzc2V0X2FnZV9kYXlzIjo2NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjg0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d79454be501c2f97&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81MzgzRTI1MUI2OEM0OUVCQTRBRUQ4NzZFRUY5MUE3NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQyRDE1N0ZFRUZCNjQ3RjU5OEFCQjhCRjA1NkI1NUE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbEzcPVzt2fBRUCKAJDMywXQFUAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VCwXPM3ay6myNpx07LyODMRktV2-dXwLhWx7Hf6Yl5-C5aNro-WMzz0pnrU8f0f2i0XQNXL7sxoOaqo-AF6jshJZ11MOEnEyb2bQvfkrlT7svop87Ep6Wg7EEY0&oh=00_AQYXVWXwafkZolK97JesgRpSK3tgtf-7MN0atkPK6w2Zxw&oe=6B3EF8B4",
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "4076226446019988",
+      "product_name": "support stamina and heart health every day",
+      "product_key": "title:support stamina and heart health every day",
+      "category": "wellness",
+      "advertiser": "Rosabella",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=4076226446019988",
+      "landing_url": "https://track.tryrosabella.com/cdc16426-3e48-40a7-9fad-21098084f6cf",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/795777070_1635866701240819_5193122022771916519_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=2CcKauRtKMkQ7kNvwHil1Q-&_nc_oc=AdpbdWagHyicuUsiCwf2dKXNXOjGcfv9v6uc60t7wTctdKl1E8OTKI9LWoAcSHpEQZE&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQZZ6ZN8--oZZEe65lvX_wfMGCVrerYrocYZFqBr4b05Vw&oe=6B3F0630",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
+    {
+      "ad_id": "981163078129134",
+      "product_name": "خصومات الجمعه البيضاء بتوصل ل 65",
+      "product_key": "unverified:981163078129134",
+      "category": "other",
+      "advertiser": "Indoor",
+      "source_country": "IL",
+      "ad_url": "https://www.facebook.com/ads/library/?id=981163078129134",
+      "landing_url": null,
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/925852559_1120199537517332_6410780409021560792_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=LsEIQuRB6N0Q7kNvwFUN8B3&_nc_oc=AdoJ1FuUOVbHULXmLbIYL8pwNqQhqQmEeEwU5lAXHZEQV9-2QylJa3fNJMuzSMLynp4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=7halblKiK8Lg_MzrPUcIlQ&_nc_ss=7d389&oh=00_AQZkgw3Ndso9IwWugK40BaDl-UoKkFuMRAt2NnNLnKwzdQ&oe=6B3F0601",
+      "video_url": null,
+      "first_seen": "2027-01-02T15:49:17.521635+00:00",
+      "last_seen": "2027-01-02T15:49:17.521635+00:00",
+      "active_checked_at": "2027-01-02T15:49:17.521635+00:00",
+      "is_active_observed": true,
+      "source_countries": [
+        "IL"
+      ]
+    },
     {
       "ad_id": "1348487279976503",
       "product_name": "shop smarter with the alibaba b2b app access millions of products connect with global suppliers a",
@@ -49,50 +893,6 @@
         "LV",
         "NO",
         "US"
-      ]
-    },
-    {
-      "ad_id": "27086586400970202",
-      "product_name": "muse best reels maker",
-      "product_key": "unverified:27086586400970202",
-      "category": "other",
-      "advertiser": "Muse App",
-      "source_country": "JP",
-      "ad_url": "https://www.facebook.com/ads/library/?id=27086586400970202",
-      "landing_url": "http://itunes.apple.com/app/id1638320348",
-      "image_url": null,
-      "video_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVY5oW3uMBlSoihshn3IHc48DE3UU_LYZQw1ltgdXLwvVC0S6u59WGngaG2I756LJc4Fnw_94kkbmGV-9h3C6AyFQOl9FS7O4ru3GRVybApw.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=QPVL4M7bG4AQ7kNvwEW4zUM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI0NTM5NzMwNDE3MzY0MTcsImFzc2V0X2FnZV9kYXlzIjoyMDMsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=10989dfa18160c58&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82RDRFNUVBRUY3NDEzN0RDRUU4NTIxMEIyMTdERkQ5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzlGNDdCRDMzRTVEODFFMzUzMzFFNEQxMkRERTJGQkE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCq4f3g_jbCBUCKAJDMywXQEAAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=KSzTx4FRx0eAZd83Jlw9Sg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VFwl_VWR0HtvSeRcFUxuMDOuTKG0TWN5sAX3dsEPevaFMXcg17_fvte2dCTwdlM062HbzP8SiKPzUYHw8KaQYmbqgxGpEJxDcuuiP77xIj9J23BDL9l30bkuDAQ&oh=00_AQY-X6WFD7GsD8b2A1O8IVZnNwKZxi_W_7wsephaQuFTog&oe=6B39030A",
-      "first_seen": "2026-12-29T03:59:04.588889+00:00",
-      "last_seen": "2027-01-02T08:35:31.961100+00:00",
-      "active_checked_at": "2027-01-02T08:35:31.961100+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "BE",
-        "JP",
-        "LV",
-        "TR"
-      ]
-    },
-    {
-      "ad_id": "1440028007970319",
-      "product_name": "muse best reels maker",
-      "product_key": "unverified:1440028007970319",
-      "category": "other",
-      "advertiser": "Muse App",
-      "source_country": "JP",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1440028007970319",
-      "landing_url": "http://itunes.apple.com/app/id1638320348",
-      "image_url": null,
-      "video_url": "https://video-iad3-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQNX8G23iGQtF8jxIkbkSGG7m7L_eHdLHEAKF2hzbi8EI27U-vZxwK-Rrqzrks890ubiULp2OGCr2lf7dEBIz6I4Vkx0pB9nLASkFr-Ym1kH6g.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-iad3-2.xx.fbcdn.net&_nc_ohc=fjv4X5tPXyYQ7kNvwE6J2jE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMDczNzM1MDIxODEyNTYsImFzc2V0X2FnZV9kYXlzIjoxNjUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjozMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b558af0227138b78&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CRDQ5MzVBODhDMDdGRTA2NzI0OTg1M0FDQTZGMzU4OF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0MzNEQ0NTBBRUUwRTM1RjhGNUEzQzY5MjM0OTdDNEJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQvoe87YzKAxUCKAJDMywXQD_3S8an754YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=KSzTx4FRx0eAZd83Jlw9Sg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VBXmTCVtq68NbRLpMDc8x57QVBu3jy-k32AjmW75gfy5pU6CPO_oGlT8bhkSuIMap5BY0qolm5lG4rdTtXZkVLgNwb2FlqLxL6FFboZZpBL0_mqjgLtT2rc5bh4&oh=00_AQYa67IOpi_KK542BjWObSs0B92aBwnjGCKRoapLIOX3HQ&oe=6B3914C3",
-      "first_seen": "2026-12-29T03:59:04.588889+00:00",
-      "last_seen": "2027-01-02T08:35:31.961100+00:00",
-      "active_checked_at": "2027-01-02T08:35:31.961100+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "BE",
-        "JP",
-        "LV",
-        "TR"
       ]
     },
     {
@@ -10264,633 +11064,6 @@
       "is_active_observed": true,
       "source_countries": [
         "LT"
-      ]
-    },
-    {
-      "ad_id": "4547330492163938",
-      "product_name": "unidentified product",
-      "product_key": "unverified:4547330492163938",
-      "category": "other",
-      "advertiser": "KESIMPTA® (ofatumumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=4547330492163938",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1080280598378818",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1080280598378818",
-      "category": "other",
-      "advertiser": "COSENTYX (secukinumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1080280598378818",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1673207377756992",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1673207377756992",
-      "category": "other",
-      "advertiser": "COSENTYX (secukinumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1673207377756992",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2024376195629646",
-      "product_name": "prescribing information",
-      "product_key": "unverified:2024376195629646",
-      "category": "other",
-      "advertiser": "KISQALI (ribociclib)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2024376195629646",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2454086081750517",
-      "product_name": "unidentified product",
-      "product_key": "unverified:2454086081750517",
-      "category": "other",
-      "advertiser": "COSENTYX (secukinumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2454086081750517",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1836455097372684",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1836455097372684",
-      "category": "other",
-      "advertiser": "COSENTYX (secukinumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1836455097372684",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2146607929594569",
-      "product_name": "unidentified product",
-      "product_key": "unverified:2146607929594569",
-      "category": "other",
-      "advertiser": "KESIMPTA® (ofatumumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2146607929594569",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1072735722143785",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1072735722143785",
-      "category": "other",
-      "advertiser": "KESIMPTA® (ofatumumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1072735722143785",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2351919995593999",
-      "product_name": "nature made prenatal multi dha softgels",
-      "product_key": "unverified:2351919995593999",
-      "category": "other",
-      "advertiser": "Nature Made",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2351919995593999",
-      "landing_url": "https://www.naturemade.com/products/nature-made-prenatal-multi-dha-softgels?&p=1&queryID=3efc60d2dba63cee0246991dbb963180?utm_source=fbig&utm_medium=staticsocial&utm_campaign=Q4Prenatal&utm_content=gettingthenutrientsyouneed",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/911617328_2363819711066565_655124486226976987_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ZmauNL96BjoQ7kNvwES0uvL&_nc_oc=AdooulqRRT62AoYWMCmVj11BBbLKekm2WtM5wcaO5Q3Vbk0hZBiElY9vWowrbTzg6AU&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ffjNcKnPowSnyYwqwg6ktA&_nc_ss=7d389&oh=00_AQacUsyLP8jGXvQkZOO1oREkEhNwzU-p4MZIE5ON5YdG3A&oe=6B3C1C50",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1635680557564128",
-      "product_name": "prescribing information",
-      "product_key": "unverified:1635680557564128",
-      "category": "other",
-      "advertiser": "Walgreens Wellness",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1635680557564128",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1077791668611663",
-      "product_name": "see important safety information patient information and full prescribing information for voquezna",
-      "product_key": "unverified:1077791668611663",
-      "category": "other",
-      "advertiser": "VOQUEZNA® (vonoprazan)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1077791668611663",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2336687527176770",
-      "product_name": "hair growth essentials",
-      "product_key": "sku:hair growth essentials",
-      "category": "beauty",
-      "advertiser": "Kitsch",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2336687527176770",
-      "landing_url": "https://www.mykitsch.com/products/hair-growth-essentials?trybe=03aff6ae",
-      "image_url": null,
-      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQOp4lRyuykx3DO_5zYNy2fVDbUfGbH25yJpQWxkTIblXFF5b_TawdlQg3mw4p7YEgFFewl6kaj8giyMhq_YsXkrXrg_WTuXbVRtTmA65_VRHg.mp4?_nc_cat=111&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=Gvat5EKyTsEQ7kNvwFcldJD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4MDMxNzQ2MDc0Njg1MTUsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjk0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=d49e605a7c431f5d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85MDg2QjM0M0QwQ0E0REVCOUNFRDA5RDcxQzUyMzEwMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg0RTI4MzY5RDFERjQ4OTBCOTIwQzQyMjVEOEJERDgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbG35Hfyf6zBhUCKAJDMywXQFeuuFHrhR8YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=ffjNcKnPowSnyYwqwg6ktA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VBSv5ZTc7huf_NpPUfB2XwFacLmC2R9YDOZp5K3zcR2O7vL0prj4RCxGKeD1xmerEZrint_CGDKWr4UNlLG4T5TbVD0Zv6S26ZHqdebsYm96aguAzENQT2uQikk&oh=00_AQYItBcGUHO5RQlO251X5vxi6XVlMSNj3xsNZZcDHS8Fsw&oe=6B3BFEB9",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "2179749539594125",
-      "product_name": "prescribing information",
-      "product_key": "unverified:2179749539594125",
-      "category": "other",
-      "advertiser": "KISQALI (ribociclib)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2179749539594125",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1187985143481510",
-      "product_name": "personalized baby name bracelet",
-      "product_key": "sku:personalized baby name bracelet",
-      "category": "fashion",
-      "advertiser": "Instgifts",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1187985143481510",
-      "landing_url": "https://instgifts.com/products/personalized-baby-name-bracelet",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/596804407_1933452250569288_5601683990899564806_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=TmaMnX_jG28Q7kNvwECEGdR&_nc_oc=AdrRwZd_guF3TkFxHw_HW6XynC78qn2bKB4X4Kb_i48ex03v9g3knpINP-X0XbCYe7I&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=ffjNcKnPowSnyYwqwg6ktA&_nc_ss=7d389&oh=00_AQZ8uR0mCcs2kTglga5-PhQoBQqSZNF-uuU8ZEEGosa-Pw&oe=6B3C1D1F",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1381492241714494",
-      "product_name": "for ali the choice was clear when it came to her rms treatment",
-      "product_key": "unverified:1381492241714494",
-      "category": "other",
-      "advertiser": "KESIMPTA® (ofatumumab)",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1381492241714494",
-      "landing_url": null,
-      "image_url": null,
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "1291815733097049",
-      "product_name": "unidentified product",
-      "product_key": "unverified:1291815733097049",
-      "category": "other",
-      "advertiser": "Target",
-      "source_country": "US",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1291815733097049",
-      "landing_url": "https://www.target.com/b/huggies/-/N-5vjer?type=products&ref=tgt_soc_pdl&afid=FB_br&fndsrc=tmntga&DFA={{campaign.id}}&cid={{ad.id}}",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/717497685_1669562704094604_5755810776449407185_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=k88oKBqM2YgQ7kNvwFZMCnK&_nc_oc=Ado3I51ayIHRfrJ_yNM-jaHjXYDXAaEB1iR9EXQ2KKWqEMXOSLoOSw0PoKv1wuHlgKo&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=ffjNcKnPowSnyYwqwg6ktA&_nc_ss=7d389&oh=00_AQZvgvdPp0CJcyIGlbjetnfa15StXXZWGPfmpeMeJ0pDOA&oe=6B3BEBB9",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "US"
-      ]
-    },
-    {
-      "ad_id": "3238939016296031",
-      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "sport",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=3238939016296031",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/867636825_1811534803203521_3678733955507927395_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=3lnZ1z4kOEMQ7kNvwGd-7Lw&_nc_oc=AdrGCcfrwutNIHNebiu6abDIoOkG-ypoGzrd1erVqejM79GWXsvE5ioEC0x6EZBKqp4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQacp4y6WxORMVyQdMyZIZcTIPvryDp5EBJGs2bsVt8u9w&oe=6B3C177E",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "3020548241633232",
-      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "sport",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=3020548241633232",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/875115242_2744093692715507_478154208791130066_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=PyHDo1zTFgkQ7kNvwF5j-rO&_nc_oc=Adrrj55IY12PIoKGy4GCXV8AO5MlhYVjl3R5UvKwEBZpg2CuNvfuNK-l4RYizhiP3lE&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQYwtb9zIe9lH2GpbwyBH74LBQf37CskOgBG28yTlGL87w&oe=6B3C1A4C",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "925548183588578",
-      "product_name": "optimize your equipment",
-      "product_key": "unverified:925548183588578",
-      "category": "other",
-      "advertiser": "Uclips",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=925548183588578",
-      "landing_url": "https://uclips.co/products/uclips?variant=44564020396266",
-      "image_url": null,
-      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQNEoVoXoS_v1QrZwJZK5Uu91m2dZgEUdjt8D-_KQ4O0KE5Ai0DcjTWmF1Zv9DqWfejtTQpxP8FqwPsZirFmEU6sbDNXVRfFwVLHz-i77bf-6A.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=sXUpGR10siEQ7kNvwFubbhA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk1MjA4MDIyOTY3NjI2NiwiYXNzZXRfYWdlX2RheXMiOjc3NywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7308ba8c270abd2c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMzRCMTkxN0M3QTAyNzc5QkRDNDY3NjA1MTBFNUFCMl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhg0ZmJfcGVybWFuZW50LzU0OTY3NDg1NDQ4MTcyMl81ODM3MTIyODc5NzA3MDU3OTIwLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU05m-rvqwAxUCKAJDMywXQED7peNT988YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VHWL9WYcAPEKCzxH6S1vkRYXlNpJ_2Feq7xtWTmvDrWA1GUBZ3l7WGco0VhE2Z5oR3KJPEOo1MxQD3EgOFuf8crG2s37l7s3QeZ8awuBi8ws-ikznHzLUv4OTog&oh=00_AQZchtgTZ8lxPJv-kGKXHB_i4OtbS_Z2irKIp87HXxXkqg&oe=6B3C1581",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "2157419848196454",
-      "product_name": "request a custom gym proposal",
-      "product_key": "unverified:2157419848196454",
-      "category": "sport",
-      "advertiser": "Luxury Wooden Fittness-FOLIVA",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2157419848196454",
-      "landing_url": "http://fb.me/",
-      "image_url": null,
-      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQO-RHsEAjD6YvSuCvKi3KVRMTJg77BN8Bde7gYaFPeMjEXm6bw-FTY9AT95WwOSx8dxK4O-eO3y_2OGLwdDLtPu_aLziKHwBw57H_r2ON8QGw.mp4?_nc_cat=100&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=ZzvsqgcmK0MQ7kNvwF2QwhP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjQ1ODYyMDQzMzE1OTE4MjgsImFzc2V0X2FnZV9kYXlzIjozNCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjYzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f1211fe575664284&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENDk2QjU5RTk4RDg0NkYzOEYyQTQ5NjRGQkQ2M0NBQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE4MjFBNzY1NDhDNTQ4NzA5ODY5MzU2NzYzNEIyNjQ0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaoouqAncilEBUCKAJDMywXQE_VP3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VEhe-wpg83YH6n2hcEID0aALrioc_3SwUJbDga54cspJ2JWi_Ldi2xaVQDKYXKr-xBj5scwAAz1SVuhlCs3CKcfdaU5m7pkYb2WI0CaK7W0u26jWg-HkKgmbqJE&oh=00_AQZJEjOQ0UlGY6FaAmR-lSzVY25fggHKdMTWVOi6Wu-2Yg&oe=6B3C048C",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1671843217752511",
-      "product_name": "source luggage bags cases on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source luggage bags cases on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "fashion",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1671843217752511",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/868901782_4938669669680888_1309053202603708721_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=akwQObjjmFkQ7kNvwGXGpHx&_nc_oc=AdqcTMWBKfXa7owHOlLbHlA9lhUlh3a9koLQqbuIHePNFhJsNy3OLB39_h5ahCZHtHw&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQYtFLqhtJW_gDnlbhpTxja0P7y7pG8F8b6Hm5TNtglzpg&oe=6B3BE8F2",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "2913562115677466",
-      "product_name": "source home garden on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source home garden on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "garden",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2913562115677466",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/875352219_1620867228935258_9079234881521567604_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xvBrcWzziGsQ7kNvwFsZMd6&_nc_oc=Adrb024QYLmrq4nRb8bKX-uxM206joCIOncuGzBz0mTjDnNtZrYfLi_Jc0vB0idwmpg&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQYheb_ncg07P5fTsUJjXvFxEILEpg0lmugWADyVCCRBag&oe=6B3BF2D0",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "4587690468141582",
-      "product_name": "pepin adjustable dumbbell",
-      "product_key": "unverified:4587690468141582",
-      "category": "other",
-      "advertiser": "REP Fitness Europe",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=4587690468141582",
-      "landing_url": "https://de.repfitness.com/products/pepin-adjustable-dumbbell?variant=56674132689274",
-      "image_url": null,
-      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQMqu9nm7irTyVkF-82f3CnJe2QLLgxbRkps-yp8b5Qgx-I0VF_o4cuWBPcOT4F4rutcvdeBaLlCZB65lk4CuCAtZykXTvxMMY-xJNMb1DZ9fg.mp4?_nc_cat=110&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=VOrLaJAjZUsQ7kNvwFziVp_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1MjAzOTk2MjMzNDQxMDksImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=89adab66f8d20b0f&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC81M0U4MjYzOUJGNTk0QTkyOTI1RUI3NzkyMEI2QUYzNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM2NDA4MjBCRDNFMjQ5RDc5RDA1QTVGRTJCM0M5QTVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbav7r387KzBRUCKAJDMywXQEfCj1wo9cMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VJAuBqES5N1SHDCafIoO75zyV-UJKXBd_4vqplnsdfc1mhC_Fw9raVAtCXGHDuqFg0_ya8kpXty_OKkAAawwTXCDzFbOUfrWwkBt7F42POdMNElQopxVMoELAXI&oh=00_AQblqVxvSMcZ3lWpoZKPSIBPcxWuiNp4tky8_Jceja85qg&oe=6B3BFA3E",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1634181895102493",
-      "product_name": "source rubber plastics on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "unverified:1634181895102493",
-      "category": "other",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1634181895102493",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/866786882_1327801812691329_5643230081712293227_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=p1QV7fdfoskQ7kNvwHxSs7i&_nc_oc=AdrSdgdxGXIVsihzsXesYNBwSyMEaJuU39hHEYEszvxhULZw5cWDW848iVKsybtouIo&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQbuqLTWHXp9l5Jg26QVbCBXIlRz2EzNvOFegTs7GBaJbw&oe=6B3C1B65",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1485293936803695",
-      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "sport",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1485293936803695",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/873282346_1494340226089408_63614250332403435_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fRXfnqEdvCgQ7kNvwGLR27c&_nc_oc=AdpX-0JKCpCRqWgLC2YUNz06sws5MTNSCG7rJMfnnmfhwRO8RVeaweYOK9BAmE33dpc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQZna7sNgXq-BfksEEGkUgFFzpDmMY9B2e3wqiApOeH62A&oe=6B3C08DF",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1693395259159635",
-      "product_name": "pepin adjustable dumbbell",
-      "product_key": "unverified:1693395259159635",
-      "category": "other",
-      "advertiser": "REP Fitness Europe",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1693395259159635",
-      "landing_url": "https://de.repfitness.com/products/pepin-adjustable-dumbbell?variant=56674132689274",
-      "image_url": null,
-      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQPwdptX1rQiW2IjJmjlfL_G1Dj7vBEByPKQk11WcDyvJnM04waPdk2sEhDcAXBlx49G6XIIIIYfqI_pmn6MER7tNkFLCpHhQJebQn1Qkmb9pA.mp4?_nc_cat=109&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=rBw_3UK3VtwQ7kNvwH72DQn&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEyMDg0MzkyNTE2MTk0MjksImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=59833e83e979a3b3&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83QkM4ODkxNzczQkE0OEQxQjQ4MURBQ0FCNTRBQjBDNV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzA3MTE1M0I2ODQwNzQxMjA5QTQwMDQ4RjkyQUQ2RDgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKuZqFtsSlBBUCKAJDMywXQEaj1wo9cKQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VHtYKI9G-ZyZBANK5HnNx1KOQ3BrbowsgpCWimfV2OcKgpWQF02BGSs9zBR8WehRP63DLzQ5llxfOVDjHy3ILTihuFdywBJaRmmd7wvzXDZ07eb2kC1sqNTed_4&oh=00_AQZnV7TvJ8pcgx3gDGTE9oObn4RI6FXa6J-e8fuCHktRKw&oe=6B3C0CF3",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1388348463456638",
-      "product_name": "onyx pilates meet brown now",
-      "product_key": "unverified:1388348463456638",
-      "category": "other",
-      "advertiser": "Onyx UK",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1388348463456638",
-      "landing_url": "https://www.onyx-fitness.com/collections/pilates-ball",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/807727405_1085775507150004_6013373910235893763_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6TYpS59JnZoQ7kNvwFwDWCq&_nc_oc=Adq-2CA_imVnaG7-FdeYw7ZL1cQ4gyqzFl8CXZJLTVG6OEMmu9i7Fel5gL2uBzjLyi0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQaXGznNtFdK2ogJPsejofNBsfU_CPd6WcSLLIir3vKHfQ&oe=6B3BEBB2",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1606299294177528",
-      "product_name": "onyx pilates meet brown now",
-      "product_key": "unverified:1606299294177528",
-      "category": "other",
-      "advertiser": "Onyx UK",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1606299294177528",
-      "landing_url": "https://www.onyx-fitness.com/collections/yoga-blocks",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/809477310_1385556690431413_550740221323132296_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=u7_dFnfZ5z8Q7kNvwGHVqm0&_nc_oc=AdqVqL9Huv-iM4HVIqHVLFcv-cTImj0OAX5LSpzqVDstwKPVaX1WmUQLrz5TiMsGaP4&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQYFSqIoH59D7HudFRTthD0FbxSyc3_Drtc03zxvgiF9lg&oe=6B3C048B",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "1681235553053787",
-      "product_name": "source products on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "unverified:1681235553053787",
-      "category": "other",
-      "advertiser": "Alibaba.com",
-      "source_country": "CZ",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1681235553053787",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.35426-6/938590919_1034973306324849_1339203006938886353_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=48pflPiKLaQQ7kNvwGmNUjb&_nc_oc=AdptfKurttp2SPRD1QBuN91IBscLnr20ASHIOHB57I3TLr-nJaHRThkHNN_qwIRjrj0&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=NkKw-iRaFoeXLaRiz8ahuQ&_nc_ss=7d389&oh=00_AQYWfXHHL-pqDQC6gPS4cHnWuZdODsaW1QpshpLbqOa2YQ&oe=6B3BFAC0",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "CZ"
-      ]
-    },
-    {
-      "ad_id": "2071712970163916",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Meswondglu Nevenurint",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2071712970163916",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b2b8e27a9b6841461442e09",
-      "image_url": null,
-      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=s3Gd55t0uGcQ7kNvwERyboM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=HfGqNQbnANlnUfB3d2xPJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VJxrH8ObvWzbeOkm2O_2aVBnWJAGopu_7V3YvsnfuZT3JpRHE-cOd9RqQYnL89b0C36WBGeyVdYsdFmBtirlc4XXRfEiLw4LWg5M4hYMH28hkyBtSZlPplV_Gjk&oh=00_AQbqYQiv8Qi9Td11E5SxwdZXDoqVG3ZHjAWRDKUpXZaHFQ&oe=6B3C0928",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "1915106059841292",
-      "product_name": "total body 2 0 - end of season special",
-      "product_key": "unverified:1915106059841292",
-      "category": "other",
-      "advertiser": "YOGA BURN",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=1915106059841292",
-      "landing_url": "https://yoga-burn.net/total-body-20-rm-end-of-season-special",
-      "image_url": null,
-      "video_url": "https://video-ord5-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQONTrZtBQaLahd2KxgO2phZ4SY7SNI_h-kmgimCEv4dAkNtozG08zr26PMQJLwO-217OVGNTMBkM7fGm7xm1_VmZ5KSRO6P25_KYgqTJ3Uozw.mp4?_nc_cat=103&_nc_sid=b66105&_nc_ht=video-ord5-1.xx.fbcdn.net&_nc_ohc=HQCZXfA97wwQ7kNvwHuOwEm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0Nzc2NjQ5NzExMDAwNjAsImFzc2V0X2FnZV9kYXlzIjoxNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjgwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=90200f06f2e7a34c&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MjA5NTE5MjUyMjU0NzIzOUE5NzJDNkY3N0JFOTlEQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzE3N0JCOTBFQTRCNzRCQTlBNUY2MDU4Q0VCMzdGNzk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4vpj7tfufBRUCKAJDMywXQFQO6XjU_fQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=HfGqNQbnANlnUfB3d2xPJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VHZwWhdHzowITlTC5h2MfMjFObJpTVdfcBx9xI5Z75ytJLxp-WZurUcvy23Wtx_pwl7UFTsoYtLBBrRh8OSXv3srU9CEe5r0Uz3nd00bhxkvTqTLpbddg5n1N58&oh=00_AQbnmdJc13OQ2ACwqRuz-77DO5Gi7TTtYK8PrOxqYVKArA&oe=6B3C0B1D",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "3921720867969074",
-      "product_name": "the strongest person alive is a cleaning lady",
-      "product_key": "title:the strongest person alive is a cleaning lady",
-      "category": "home",
-      "advertiser": "Rebecca Clara Perez",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=3921720867969074",
-      "landing_url": "http://play.google.com/store/apps/details?id=com.newleaf.app.android.victor&cms_atid=6b29f562d91ece2150668bae",
-      "image_url": null,
-      "video_url": "https://video-ord5-2.xx.fbcdn.net/o1/v/t2/f2/m366/AQMVJgnR5UNYr624v5EuwHVgiKwoa3vxVpd-Uma8zaRVH-01dYNgb7GIkjPCDwjJiGQMdwaQVTZx1x06Sy9hGz_SWexzmEkiK9jcqRPccNJ-ag.mp4?_nc_cat=104&_nc_sid=b66105&_nc_ht=video-ord5-2.xx.fbcdn.net&_nc_ohc=s3Gd55t0uGcQ7kNvwERyboM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEwMzc1ODE1OTI3MTg1MjQsImFzc2V0X2FnZV9kYXlzIjoxOSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE2OTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=87d3a4f84775cc7d&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wRjBEQkI2RTQxRjE0NzgxQkMxNDhGNzgxQUMxQ0RCQl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NGRkYxNzdFODJDOTQ1RDlCRThFNENENDgyRUNGNTUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb4spOkmevXAxUCKAJDMywXQJptu2RaHKwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=HfGqNQbnANlnUfB3d2xPJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VOESqNzJBX6BrsDVr9pYhFgxBKm7oFpcaoDWVoyrMQ4dOUZzbhSikKwz7ndBnP4cHZ-8yGIlgHxWjtJcMhRyDzHgOcWzbLyvl-ciqFAUtjDYJTANnS5NhsPjaCs&oh=00_AQYb-ovTOCsGG2InDXPNk1xFSbAiDSJ0b72r-GpmhhI-lg&oe=6B3C0928",
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
-      ]
-    },
-    {
-      "ad_id": "2216481415580262",
-      "product_name": "source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "product_key": "title:source sports entertainment on alibaba com alibaba com-world s leading b2b marketplace",
-      "category": "sport",
-      "advertiser": "Alibaba.com",
-      "source_country": "PE",
-      "ad_url": "https://www.facebook.com/ads/library/?id=2216481415580262",
-      "landing_url": "https://m.alibaba.com/lp/group?group_id=95&src=cpm_fb&sub_channel=dpa&link_type=campaign",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.35426-6/864717429_1535294388430763_3699390379209355190_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-p18qn_xl_QQ7kNvwHYHCT0&_nc_oc=AdoFMjJjHxmPWJMrSwNvJY-uXYXSmDTEHjpnJe7DsfBlhDSv5oD0yACH3-kT0qTi3bc&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=HfGqNQbnANlnUfB3d2xPJg&_nc_ss=7d389&oh=00_AQYLMDS47cgglCfk3GtRGCbeMbJgYLJLrxukMlR1x95Ikg&oe=6B3C1C2D",
-      "video_url": null,
-      "first_seen": "2026-12-31T10:37:00.843191+00:00",
-      "last_seen": "2026-12-31T10:37:00.843191+00:00",
-      "active_checked_at": "2026-12-31T10:37:00.843191+00:00",
-      "is_active_observed": true,
-      "source_countries": [
-        "PE"
       ]
     }
   ]
